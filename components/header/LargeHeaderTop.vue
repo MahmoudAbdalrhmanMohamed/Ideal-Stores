@@ -1,0 +1,142 @@
+<template>
+  <div
+    class="containerClass items-center py-2 z-10 justify-between bg-two5/35 shadow-topBlack"
+  >
+    <div class="flex items-center gap-2 xl:gap-4">
+      <div class="flex items-center gap-1 text-white">
+        <Icon name="material-symbols:call" size="1.5rem" />
+        <p class="text-base font-medium">+966 05562423</p>
+      </div>
+      <NuxtLink
+        external
+        :to="`mailto:info@company.com`"
+        aria-label="link"
+        class="flex items-center gap-1 text-white px-2 xl:px-4 border-x border-x-white"
+      >
+        <Icon name="material-symbols:mail" size="1.5rem" />
+        <p class="text-base font-medium">info@company.com</p>
+      </NuxtLink>
+      <div ref="dropdownRef" class="relative">
+        <div
+          @click="show = !show"
+          class="flex cursor-pointer items-center gap-1 text-white"
+        >
+          <img
+            :src="locale === 'en' ? eg : us"
+            class="w-[40px] h-[30px] object-contain"
+            alt="img"
+          />
+          <p class="text-base font-medium">
+            {{ locale === "en" ? $t("egypt") : $t("us") }}
+          </p>
+          <Icon name="material-symbols:keyboard-arrow-down" />
+        </div>
+        <transition name="fade">
+          <NuxtLink
+            :to="switchLocalePath($t('locale'))"
+            v-if="show"
+            @click="toggleLanguage"
+            class="absolute hover:bg-gray-400 transition-all duration-300 -bottom-14 z-20 rounded-lg px-4 py-3 left-1/2 -translate-x-1/2 flex bg-white cursor-pointer items-center gap-1 text-black"
+          >
+            <img
+              :src="locale === 'en' ? us : eg"
+              class="w-[40px] h-[30px] object-contain"
+              alt="img"
+            />
+            <p class="text-base font-medium">
+              {{ locale === "ar" ? $t("egypt") : $t("us") }}
+            </p>
+            <Icon name="material-symbols:keyboard-arrow-down" />
+          </NuxtLink>
+        </transition>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2 xl:gap-4">
+      <div class="flex items-center gap-1 text-white">
+        <p class="text-base font-[300]">
+          {{ locale === "en" ? "العربية" : "English" }}
+        </p>
+      </div>
+
+      <div
+        class="flex items-center gap-1 text-white"
+        :class="
+          locale === 'en'
+            ? 'pl-4 border-l border-l-white'
+            : 'pr-4 border-r border-r-white'
+        "
+      >
+        <Icon
+          name="mdi:facebook-box"
+          size="1.5rem"
+          class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
+        />
+        <Icon
+          name="mingcute:instagram-fill"
+          size="1.5rem"
+          class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
+        />
+        <Icon
+          name="cib:linkedin"
+          size="1.25rem"
+          class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
+        />
+        <Icon
+          name="uil:youtube"
+          size="1.5rem"
+          class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
+        />
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup>
+import { ref, onMounted, onUnmounted } from "vue";
+import eg from "@/assets/eg.svg";
+import us from "@/assets/us.svg";
+
+const active = ref("eg");
+const show = ref(false);
+const dropdownRef = ref(null);
+
+const toggleLanguage = () => {
+  active.value = active.value === "us" ? "eg" : "us";
+  show.value = false;
+};
+
+const handleClickOutside = (event) => {
+  if (dropdownRef.value && !dropdownRef.value.contains(event.target)) {
+    show.value = false;
+  }
+};
+
+onMounted(() => {
+  document.addEventListener("click", handleClickOutside);
+});
+
+onUnmounted(() => {
+  document.removeEventListener("click", handleClickOutside);
+});
+
+const switchLocalePath = useSwitchLocalePath();
+const { locale } = useI18n();
+</script>
+
+<style scoped>
+.fade-enter-from,
+.fade-leave-to {
+  filter: blur(1rem);
+  opacity: 0;
+}
+.fade-enter-to,
+.fade-leave-from {
+  filter: blur(0);
+  opacity: 1;
+}
+.fade-enter-active,
+.fade-leave-active {
+  transition: 0.5s;
+}
+</style>
