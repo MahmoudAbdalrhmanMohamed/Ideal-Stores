@@ -12,6 +12,7 @@ export default {
     extend: {
       screens: {
         tooSmall: "320px",
+        NotTooSmall: "360px",
       },
       backgroundImage: {
         "text-gradient":
@@ -65,6 +66,14 @@ export default {
         d9: "#D9D9D9",
         zero1: "#01D7CD",
         f6f: "#F6F6F6",
+        one67: "#167AD8",
+        two9: "#292D32",
+        three3: "#3396FD",
+        seven2: "#727272",
+        f0f: "#F0F8FF",
+        e6: "#E6F3FF",
+        one0: "#101828",
+        six6: "#667085",
       },
     },
   },

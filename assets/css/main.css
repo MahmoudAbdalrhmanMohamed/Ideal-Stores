@@ -78,3 +78,6 @@ header .router-link-active {
 .no.router-link-active::after {
   @apply w-0 h-0;
 }
+.custom-triangle {
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
