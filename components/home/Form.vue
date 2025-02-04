@@ -149,7 +149,7 @@
         {{ $t("Send message") }}
       </button>
       <div class="mx-0 self-start text-six6 font-normal text-lg md:text-xl">
-        {{ "You can reach us anytime via" }}
+        {{ $t("You can reach us anytime via") }}
         <NuxtLink
           class="inline-block font-medium text-three3 hover:opacity-50 transition-all duration-300"
           external

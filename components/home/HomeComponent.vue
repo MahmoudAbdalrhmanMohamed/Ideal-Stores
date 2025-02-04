@@ -35,10 +35,10 @@
       <h1
         class="mt-2 mb-8 text-white font-[300] text-center md:text-start text-lg md:text-2xl"
       >
-        Delivering high-quality pharmaceuticals, medical supplies, and<br
+        {{$t('Delivering high-quality pharmaceuticals, medical supplies, and')}}<br
           class="hidden md:block"
         />
-        innovative healthcare solutions across the MENA region.
+        {{$t('innovative healthcare solutions across the MENA region.')}}
       </h1>
 
       <NuxtLink

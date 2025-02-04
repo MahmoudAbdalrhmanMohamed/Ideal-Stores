@@ -21,24 +21,30 @@
         <Icon name="material-symbols:mail" size="1.5rem" />
         <p class="text-base font-medium">info@company.com</p>
       </NuxtLink>
-      <div ref="dropdownRef" class="relative">
-        <div
-          @click="show = !show"
-          class="flex cursor-pointer items-center gap-1 text-white"
-        >
-          <img
-            :src="locale === 'en' ? eg : us"
-            class="w-[40px] h-[30px] object-contain"
-            alt="img"
-          />
+      <div ref="dropdownRef" class="relative flex items-center gap-1">
+        <div class="flex cursor-pointer items-center gap-1 text-white">
+          <img :src="eg" class="w-[40px] h-[30px] object-contain" alt="img" />
           <p class="text-base font-medium">
-            {{ locale === "en" ? $t("egypt") : $t("us") }}
+            {{ $t("egypt") }}
           </p>
-          <Icon name="material-symbols:keyboard-arrow-down" />
+          <!-- <Icon name="material-symbols:keyboard-arrow-down" /> -->
+        </div>
+        <div class="flex cursor-pointer items-center gap-1 text-white">
+          <img :src="ua" class="w-[40px] h-[30px] object-contain" alt="img" />
+          <p class="text-base font-medium">
+            {{ $t("UAE") }}
+          </p>
+          <!-- <Icon name="material-symbols:keyboard-arrow-down" /> -->
+        </div>
+        <div class="flex cursor-pointer items-center gap-1 text-white">
+          <img :src="sa" class="w-[40px] h-[30px] object-contain" alt="img" />
+          <p class="text-base font-medium">
+            {{ $t("Saudi Arabia") }}
+          </p>
+          <!-- <Icon name="material-symbols:keyboard-arrow-down" /> -->
         </div>
         <transition name="fade">
-          <NuxtLink
-            :to="switchLocalePath($t('locale'))"
+          <div
             v-if="show"
             @click="toggleLanguage"
             class="absolute hover:bg-gray-400 transition-all duration-300 -bottom-14 z-20 rounded-lg px-4 py-3 left-1/2 -translate-x-1/2 flex bg-white cursor-pointer items-center gap-1 text-black"
@@ -52,16 +58,19 @@
               {{ locale === "ar" ? $t("egypt") : $t("us") }}
             </p>
             <Icon name="material-symbols:keyboard-arrow-down" />
-          </NuxtLink>
+          </div>
         </transition>
       </div>
     </div>
 
     <div class="flex items-center gap-2 xl:gap-4">
       <div class="flex items-center gap-1 text-white">
-        <p class="text-base font-[300] alx">
+        <NuxtLink
+          :to="switchLocalePath($t('locale'))"
+          class="text-base font-[300] alx block"
+        >
           {{ locale === "en" ? "العربية" : "English" }}
-        </p>
+        </NuxtLink>
       </div>
 
       <div
@@ -99,8 +108,10 @@
 
 <script setup>
 import { ref, onMounted, onUnmounted } from "vue";
-import eg from "@/assets/eg.svg";
-import us from "@/assets/us.svg";
+import eg from "@/assets/top/eg.svg";
+import us from "@/assets/top/us.svg";
+import ua from "@/assets/top/ua.svg";
+import sa from "@/assets/top/sa.svg";
 
 const active = ref("eg");
 const show = ref(false);
