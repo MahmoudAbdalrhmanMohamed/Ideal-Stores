@@ -1,14 +1,28 @@
 <template>
   <LazyPublicGarySetion>
-    <p class="text-center font-semibold text-2xl text-zero3 capitalize">
+    <p
+      data-aos="fade-down"
+      data-aos-duration="300"
+      data-aos-easing="ease-out-cubic"
+      data-aos-delay="200"
+      class="text-center font-semibold text-2xl text-zero3 capitalize"
+    >
       {{ $t("gallery") }}
     </p>
     <p
+      data-aos="fade-left"
+      data-aos-duration="300"
+      data-aos-easing="ease-out-cubic"
+      data-aos-delay="200"
       class="text-center capitalize text-two9 text-xl font-semibold pt-3 pb-2 md:text-3xl"
     >
       {{ $t("Discover Our Gallery") }}
     </p>
     <p
+      data-aos="fade-right"
+      data-aos-duration="300"
+      data-aos-easing="ease-out-cubic"
+      data-aos-delay="200"
       class="text-center capitalize text-six6 max-w-[768px] mx-auto text-base font-[400] pt-3 pb-6 md:text-lg"
     >
       {{ $t("desdes3") }}
@@ -39,7 +53,13 @@
       :modules="[Navigation]"
     >
       <SwiperSlide v-for="(slide, index) in 8" :key="index">
-        <div class="grid place-items-center place-content-center">
+        <div
+          data-aos="fade-down"
+          :data-aos-duration="index * 100"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
+          class="grid place-items-center place-content-center"
+        >
           <v-lazy-image
             :src="al"
             alt="slide"

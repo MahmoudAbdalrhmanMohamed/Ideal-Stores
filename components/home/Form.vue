@@ -1,11 +1,19 @@
 <template>
   <LazyPublicWhiteSetion>
     <p
+      data-aos="fade-up"
+      data-aos-duration="300"
+      data-aos-easing="ease-out-cubic"
+      data-aos-delay="200"
       class="text-one0 text-xl font-semibold tracking-[-2%] text-center md:text-3xl"
     >
       {{ $t("Get in touch") }}
     </p>
     <p
+      data-aos="fade-down"
+      data-aos-duration="300"
+      data-aos-easing="ease-out-cubic"
+      data-aos-delay="200"
       class="text-six6 text-sm font-[400] tracking-[-2%] text-center md:text-xl my-4"
     >
       {{ $t("Our friendly team would love to hear from you") }}
@@ -21,11 +29,19 @@
       >
         <div v-auto-animate class="w-full space-y-2">
           <label
+            data-aos="fade-right"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
             for="name"
             class="text-three4 text-sm font-medium capitalize"
             >{{ $t("First name") }}</label
           >
           <VeeField
+            data-aos="fade-left"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
             :placeholder="$t('First name')"
             rules="required|alphaSpaces|min:4|max:50"
             name="name"
@@ -37,11 +53,19 @@
         </div>
         <div v-auto-animate class="w-full space-y-2">
           <label
+            data-aos="fade-up"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
             for="last"
             class="text-three4 text-sm font-medium capitalize"
             >{{ $t("Last name") }}</label
           >
           <VeeField
+            data-aos="fade-down"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
             :placeholder="$t('Last name')"
             rules="required|alphaSpaces|min:4|max:50"
             name="last"
@@ -54,10 +78,20 @@
       </div>
 
       <div v-auto-animate class="w-full space-y-2">
-        <label for="Email" class="text-three4 text-sm font-medium capitalize">{{
-          $t("Email")
-        }}</label>
+        <label
+          data-aos="fade-left"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
+          for="Email"
+          class="text-three4 text-sm font-medium capitalize"
+          >{{ $t("Email") }}</label
+        >
         <VeeField
+          data-aos="fade-right"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
           :placeholder="$t('Email')"
           rules="required|email|min:4|max:70"
           name="Email"
@@ -70,10 +104,22 @@
 
       <!-- Phone Number Input with Country Code Dropdown -->
       <div v-auto-animate class="w-full space-y-2">
-        <label for="phone" class="text-three4 text-sm font-medium capitalize">{{
-          $t("Phone Number")
-        }}</label>
-        <div class="flex gap-2">
+        <label
+          data-aos="fade-right"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
+          for="phone"
+          class="text-three4 text-sm font-medium capitalize"
+          >{{ $t("Phone Number") }}</label
+        >
+        <div
+          data-aos="fade-left"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
+          class="flex gap-2"
+        >
           <!-- Country Code Dropdown -->
           <div class="relative w-1/3">
             <button
@@ -115,6 +161,10 @@
           </div>
           <!-- Phone Number Input -->
           <VeeField
+            data-aos="fade-right"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
             :placeholder="selectedCountry.placeholder"
             rules="required|numeric|min:8|max:15"
             name="phone"
@@ -126,11 +176,22 @@
         <VeeErrorMessage name="phone" class="text-red-600 text-lg" />
       </div>
 
-      <div v-auto-animate class="w-full space-y-2">
+      <div
+        data-aos="fade-down"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="200"
+        v-auto-animate
+        class="w-full space-y-2"
+      >
         <label for="mess" class="text-three4 text-sm font-medium capitalize">{{
           $t("Message")
         }}</label>
         <VeeField
+          data-aos="fade-left"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
           as="textarea"
           rules="required|alphaSpaces|min:4|max:70"
           name="mess"
@@ -142,13 +203,23 @@
       </div>
 
       <button
+        data-aos="fade-up"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="200"
         :disabled="isSubmitting"
         class="block w-full bg-three3 shadow-lg hover:shadow-3xl text-white capitalize py-3 px-5 rounded-lg hover:bg-zero3 transition-all duration-300"
         type="submit"
       >
         {{ $t("Send message") }}
       </button>
-      <div class="mx-0 self-start text-six6 font-normal text-lg md:text-xl">
+      <div
+        data-aos="fade-down"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="200"
+        class="mx-0 self-start text-six6 font-normal text-lg md:text-xl"
+      >
         {{ $t("You can reach us anytime via") }}
         <NuxtLink
           class="inline-block font-medium text-three3 hover:opacity-50 transition-all duration-300"

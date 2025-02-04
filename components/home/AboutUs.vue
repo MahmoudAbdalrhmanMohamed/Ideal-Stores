@@ -5,11 +5,19 @@
     >
       <div class="relative">
         <v-lazy-image
+          data-aos="fade-down-left"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
           :src="one"
           alt="img"
           class="rounded-[12px] tooSmall:w-[300px] tooSmall:h-[250px] md:w-[400px] lg:w-[500px] md:h-[350px] lg:h-[514px]"
         />
         <v-lazy-image
+          data-aos="fade-down-right"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
           :src="two"
           alt="img"
           :class="
@@ -21,16 +29,40 @@
         />
       </div>
       <div class="space-y-2 md:space-y-4">
-        <p class="text-one67 font-[400] text-lg">{{ $t("footer.aboutUs") }}</p>
-        <p class="text-xl font-medium text-two9 md:text-3xl">
+        <p
+          class="text-one67 font-[400] text-lg"
+          data-aos="fade-up"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+        >
+          {{ $t("footer.aboutUs") }}
+        </p>
+        <p
+          data-aos="fade-left"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="text-xl font-medium text-two9 md:text-3xl"
+        >
           {{ $t("Healthcare Innovation Leader") }}
         </p>
         <div class="max-w-[650px] max-h-[315px] truncate text-wrap">
-          <p class="inline-block font-[300] text-two9 text-lg md:text-2xl">
+          <p
+            data-aos="fade-right"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="100"
+            class="inline-block font-[300] text-two9 text-lg md:text-2xl"
+          >
             {{ $t(`test`) }}
           </p>
         </div>
         <nuxt-link
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
           :to="localePath('/about-us')"
           class="rounded-lg w-fit block border border-three3 text-three3 text-base font-medium hover:bg-three3 transition-all duration-300 hover:text-white py-4 px-6 md:px-8"
           >{{ $t("Learn More") }}</nuxt-link

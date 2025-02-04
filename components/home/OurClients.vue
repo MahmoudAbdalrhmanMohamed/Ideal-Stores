@@ -31,6 +31,10 @@
     >
       <SwiperSlide v-for="(slide, index) in data" :key="index">
         <div
+          data-aos="fade-up"
+          :data-aos-duration="index * 100"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
           class="bg-white h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
         >
           <v-lazy-image

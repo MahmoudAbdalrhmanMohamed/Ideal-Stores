@@ -3,11 +3,19 @@
     class="w-full my-16 md:h-[542px] rounded-2xl relative grid place-items-center"
   >
     <v-lazy-image
+      data-aos="zoom-out-up"
+      data-aos-duration="300"
+      data-aos-easing="ease-out-cubic"
+      data-aos-delay="200"
       :src="img"
       alt="img"
       class="absolute w-full h-full top-0 left-0 object-cover rounded-2xl"
     />
     <div
+      data-aos="zoom-in-down"
+      data-aos-duration="300"
+      data-aos-easing="ease-out-cubic"
+      data-aos-delay="200"
       class="w-full h-full containerClass py-8 bg-three3/80 relative z-10 justify-center items-center flex flex-col gap-8 rounded-2xl"
     >
       <div
