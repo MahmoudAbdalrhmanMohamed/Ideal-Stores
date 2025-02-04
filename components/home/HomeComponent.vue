@@ -35,17 +35,16 @@
       <h1
         class="mt-2 mb-8 text-white font-[300] text-center md:text-start text-lg md:text-2xl"
       >
-        {{$t('Delivering high-quality pharmaceuticals, medical supplies, and')}}<br
-          class="hidden md:block"
-        />
-        {{$t('innovative healthcare solutions across the MENA region.')}}
+        {{ $t("Delivering high-quality pharmaceuticals, medical supplies, and")
+        }}<br class="hidden md:block" />
+        {{ $t("innovative healthcare solutions across the MENA region.") }}
       </h1>
 
       <NuxtLink
         :to="localePath('/contact-us')"
         class="bg-zero3 hover:bg-transparent border border-zero3 hover:border-white transition-all duration-300 hover:text-white rounded py-4 px-6 md:px-8"
       >
-        {{ $t("footer.contactUs") }}
+        {{ $t("herocontactUs") }}
       </NuxtLink>
     </div>
   </section>

@@ -21,7 +21,7 @@
         <Icon name="material-symbols:mail" size="1.5rem" />
         <p class="text-base font-medium">info@company.com</p>
       </NuxtLink>
-      <div ref="dropdownRef" class="relative flex items-center gap-1">
+      <div class="relative hidden xl:flex items-center gap-1">
         <div class="flex cursor-pointer items-center gap-1 text-white">
           <img :src="eg" class="w-[40px] h-[30px] object-contain" alt="img" />
           <p class="text-base font-medium">
@@ -58,6 +58,43 @@
               {{ locale === "ar" ? $t("egypt") : $t("us") }}
             </p>
             <Icon name="material-symbols:keyboard-arrow-down" />
+          </div>
+        </transition>
+      </div>
+      <div ref="dropdownRef" class="relative flex xl:hidden items-center gap-1">
+        <div
+          class="flex cursor-pointer items-center gap-1 text-white"
+          @click="toggleDropdown"
+        >
+          <img
+            :src="countries[active].flag"
+            class="w-[40px] h-[30px] object-contain"
+            alt="flag"
+          />
+          <p class="text-base font-medium">{{ countries[active].name }}</p>
+          <Icon name="material-symbols:keyboard-arrow-down" />
+        </div>
+
+        <transition name="fade">
+          <div
+            v-if="show"
+            class="absolute w-40 bg-white top-full shadow-lg rounded-lg mt-2 z-20"
+          >
+            <ul class="py-2">
+              <li
+                v-for="(country, key) in countries"
+                :key="key"
+                @click="setActiveCountry(key)"
+                class="flex items-center gap-2 px-4 py-2 cursor-pointer hover:bg-gray-200"
+              >
+                <img
+                  :src="country.flag"
+                  class="w-[30px] h-[20px] object-contain"
+                  alt="flag"
+                />
+                <span>{{ country.name }}</span>
+              </li>
+            </ul>
           </div>
         </transition>
       </div>
@@ -113,13 +150,12 @@ import us from "@/assets/top/us.svg";
 import ua from "@/assets/top/ua.svg";
 import sa from "@/assets/top/sa.svg";
 
-const active = ref("eg");
+const active = ref("sa");
 const show = ref(false);
 const dropdownRef = ref(null);
 
-const toggleLanguage = () => {
-  active.value = active.value === "us" ? "eg" : "us";
-  show.value = false;
+const toggleDropdown = () => {
+  show.value = !show.value;
 };
 
 const handleClickOutside = (event) => {
@@ -138,6 +174,16 @@ onUnmounted(() => {
 
 const switchLocalePath = useSwitchLocalePath();
 const { locale } = useI18n();
+
+const countries = {
+  eg: { name: "Egypt", flag: eg },
+  ua: { name: "UAE", flag: ua },
+  sa: { name: "Saudi Arabia", flag: sa },
+};
+const setActiveCountry = (key) => {
+  active.value = key;
+  show.value = false;
+};
 </script>
 
 <style scoped>
