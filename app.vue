@@ -26,7 +26,7 @@ body {
   font-family: Inter;
 }
 
-/* .page-enter-active,
+.page-enter-active,
 .page-leave-active {
   transition: all 0.3s;
 }
@@ -41,5 +41,5 @@ body {
   opacity: 1;
   filter: blur(0);
   transform: translateY(0);
-}  */
+}
 </style>

@@ -26,9 +26,32 @@ export default defineNuxtConfig({
     "@formkit/auto-animate/nuxt",
     "nuxt-delay-hydration",
     "@nuxt/icon",
+    "@nuxt/ui",
+    "nuxt-aos",
   ],
 
   devServer: {
     port: 6534,
+  },
+
+  app: {
+    head: {
+      link: [
+        { rel: "icon", type: "image/webp", href: "/logo.webp" },
+        {
+          rel: "apple-touch-icon",
+          href: "/logo.webp",
+          type: "image/webp",
+        },
+      ],
+    },
+    pageTransition: { name: "page", mode: "out-in" },
+  },
+
+  colorMode: {
+    preference: "light",
+  },
+  delayHydration: {
+    mode: "init",
   },
 });

@@ -3,10 +3,15 @@
     class="containerClass items-center py-2 z-10 justify-between bg-two5/35 shadow-topBlack"
   >
     <div class="flex items-center gap-2 xl:gap-4">
-      <div class="flex items-center gap-1 text-white">
+      <NuxtLink
+        external
+        aria-labe="link"
+        :to="`tel:+966 05562423`"
+        class="flex items-center gap-1 text-white"
+      >
         <Icon name="material-symbols:call" size="1.5rem" />
         <p class="text-base font-medium">+966 05562423</p>
-      </div>
+      </NuxtLink>
       <NuxtLink
         external
         :to="`mailto:info@company.com`"
@@ -54,7 +59,7 @@
 
     <div class="flex items-center gap-2 xl:gap-4">
       <div class="flex items-center gap-1 text-white">
-        <p class="text-base font-[300]">
+        <p class="text-base font-[300] alx">
           {{ locale === "en" ? "العربية" : "English" }}
         </p>
       </div>
@@ -138,5 +143,8 @@ const { locale } = useI18n();
 .fade-enter-active,
 .fade-leave-active {
   transition: 0.5s;
+}
+.alx {
+  font-family: Alexandria;
 }
 </style>

@@ -73,23 +73,7 @@
   "confirmPassword": "Confirm Password",
   "lang": "Ar",
   "locale": "ar",
-  "seoMega": {
-    "home": {
-      "title": "Read Comic Book PDFs Online Free | YSK Comics",
-      "description": "Explore a vast collection of free comic book PDFs online at YSK Comics. Dive into Marvel, DC, and other comics without any cost.",
-      "ogTitle": "Read Comic Book PDFs Online Free | YSK Comics",
-      "ogDescription": "Explore a vast collection of free comic book PDFs online at YSK Comics. Dive into Marvel, DC, and other comics without any cost.",
-      "ogUrl": "https://www.ysk-comics.com/en",
-      "ogImage": "https://www.ysk-comics.com/logo.svg",
-      "ogImageAlt": "YSK Comics Logo",
-      "ogSiteName": "YSK Comics",
-      "ogType": "website",
-      "twitterTitle": "Read Comic Book PDFs Online Free | YSK Comics",
-      "twitterDescription": "Explore a vast collection of free comic book PDFs online at YSK Comics. Dive into Marvel, DC, and other comics without any cost.",
-      "twitterImage": "https://www.ysk-comics.com/logo.svg",
-      "twitterCard": "summary"
-    }
-  },
+
   "dirDate": "right-0",
   "required": "this field is required",
   "invalid": "this field is invalid",
@@ -584,5 +568,69 @@
   "imgdes": "Delivering quality healthcare solutions with a global network of trusted partners.",
   "offerdes1": "Deliver high quality pharmaceuticals & medical supplies efficiently to private and government sectors",
   "We are committed to revolutionizing healthcare in MENA": "We are committed to revolutionizing healthcare in MENA",
-  "Technological Integrations": "Technological Integrations"
+  "Technological Integrations": "Technological Integrations",
+  "Our Clients": "Our Clients",
+  "desdes2": "Our most popular medical supplies, trusted by professionals.",
+  "Trusted Medical Supplies": "Trusted Medical Supplies",
+  "Product Name": "Product Name",
+  "Product Description should be written here": "Product Description should be written here",
+  "View All": "View All",
+  "gallery": "Gallery",
+  "desdes3": "Discover a wide range of pharmaceutical supplies, each selected for its quality and reliability in the healthcare field",
+  "Get in touch": "Get in touch",
+  "Our friendly team would love to hear from you": "Our friendly team would love to hear from you.",
+  "First name": "First name",
+  "You can reach us anytime via": "You can reach us anytime via",
+  "Send message": "Send message",
+  "United Arab Emirates": "United Arab Emirates",
+  "Saudi Arabia": "Saudi Arabia",
+  "pp": "Home > Clients & Partners",
+  "Clients & Partners": "Clients & Partners",
+  "pp2": "Home > Products",
+  "pp3": "Home > About Us",
+  "pp4": "Home > Contact Us",
+  "Discover Our Gallery": "Discover Our Gallery",
+  "Last name": "Last name",
+  "Email": "Email",
+  "Links": "Links",
+  "Phone Number": "Phone Number",
+  "Message": "Message",
+  "desthre": "Founded in 2018, Ideal Stores Pharmaceutical Company (ISP) has emerged as a trusted provider of pharmaceuticals, medical supplies, and innovative healthcare solutions across Saudi Arabia, Egypt, and the UAE. Headquartered in Riyadh, KSA, ISP serves both private and governmental healthcare sectors, ensuring access to high-quality, non-registered medications and cutting-edge medical technologies. As a key player in the MENA region, ISP is committed to meeting the growing healthcare demands driven by an aging population and rising chronic diseases such as cardiovascular conditions, diabetes, and hypertension. Our focus on excellence, strategic partnerships with world-class manufacturers, and alignment with Saudi Vision 2030 position us as a leader in advancing healthcare standards. ISP continues to deliver value through innovation, sustainability, and exceptional service, ensuring the well-being of communities and the success of our clients and partners.",
+  "desdes54": "We are a dedicated team with extensive experience in the medical field, focused on innovating and creating impactful pharmaceutical products.",
+  "Meet the team behind ISP": "Meet the team behind ISP",
+  "Our Team": "Our Team",
+  "Founder & CEO": "Founder & CEO",
+  "desabout": "Former co-founder of Opendoor. Early staff at Spotify and Clearbit.",
+
+  "seoMega": {
+    "home": {
+      "title": "Innovating Healthcare Solutions | Ideal Stores",
+      "description": "Ideal Stores is a trusted provider of pharmaceuticals, medical supplies, and innovative healthcare solutions across Saudi Arabia, Egypt, and the UAE.",
+      "ogImageAlt": "Ideal Stores - Innovating Healthcare"
+    },
+    "about": {
+      "title": "About Us | Pioneering the Future of Healthcare",
+      "description": "Founded in 2018, Ideal Stores is committed to revolutionizing healthcare in the MENA region through innovation and excellence."
+    },
+    "products": {
+      "title": "Trusted Medical Supplies | Ideal Stores",
+      "description": "Discover our range of high-quality medical supplies, trusted by professionals across the MENA region."
+    },
+    "gallery": {
+      "title": "Discover Our Gallery | Ideal Stores",
+      "description": "Explore our gallery of pharmaceutical supplies and medical solutions, curated for quality and reliability."
+    },
+    "contact": {
+      "title": "Contact Us | Ideal Stores",
+      "description": "Get in touch with our friendly team for inquiries, partnerships, or support."
+    }
+  },
+  "altText": {
+    "logo": "Ideal Stores Logo - Leading Healthcare Innovation",
+    "galleryImage1": "Pharmaceutical supplies showcased by Ideal Stores",
+    "galleryImage2": "Innovative medical solutions by Ideal Stores",
+    "teamPhoto": "Ideal Stores Team - Experts in Healthcare Innovation"
+  },
+
+  "Load more": "Load more"
 }

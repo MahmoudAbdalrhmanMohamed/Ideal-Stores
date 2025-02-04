@@ -9,7 +9,7 @@
       {{ $t("Our Commitment to Excellence") }}
     </p>
     <p
-      class="text-center capitalize text-six6 max-w-[768px] mx-auto text-base font-[400] pt-4 pb-8 md:text-lg"
+      class="text-center capitalize text-six6 max-w-[768px] mx-auto text-base font-[400] pb-8 md:text-lg"
     >
       {{ $t("desdes") }}
     </p>

@@ -1,5 +1,5 @@
 <template>
-  <div class="">
+  <div>
     <p class="text-center text-three3 font-semibold text-lg md:text-2xl">
       {{ $t("Our Partners") }}
     </p>

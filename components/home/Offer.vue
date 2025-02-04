@@ -1,6 +1,6 @@
 <template>
   <LazyPublicGarySetion>
-    <p class="text-center font-[400] text-2xl text-zero3 capitalize">
+    <p class="text-center alx font-[400] text-2xl text-zero3 capitalize">
       {{ $t("What We Offer") }}
     </p>
     <p
@@ -21,7 +21,7 @@
           />
         </div>
         <p
-          class="text-one0 text-center font-semibold text-base -tracking-[-2%]"
+          class="text-one0 alx text-center font-semibold text-base -tracking-[-2%]"
         >
           {{ $t("offerdes1") }}
         </p>
@@ -38,7 +38,7 @@
           />
         </div>
         <p
-          class="text-one0 text-center font-semibold text-base -tracking-[-2%]"
+          class="text-one0 alx text-center font-semibold text-base -tracking-[-2%]"
         >
           {{ $t("offerdes2") }}
         </p>
@@ -55,7 +55,7 @@
           />
         </div>
         <p
-          class="text-one0 text-center font-semibold text-base -tracking-[-2%]"
+          class="text-one0 alx text-center font-semibold text-base -tracking-[-2%]"
         >
           {{ $t("offerdes3") }}
         </p>
@@ -72,7 +72,7 @@
           />
         </div>
         <p
-          class="text-one0 text-center font-semibold text-base -tracking-[-2%]"
+          class="text-one0 alx text-center font-semibold text-base -tracking-[-2%]"
         >
           {{ $t("offerdes4") }}
         </p>
@@ -82,3 +82,8 @@
     <LazyHomePartners />
   </LazyPublicGarySetion>
 </template>
+<style>
+.alx {
+  font-family: Alexandria;
+}
+</style>

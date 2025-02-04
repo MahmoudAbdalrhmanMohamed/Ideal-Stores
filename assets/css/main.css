@@ -81,3 +81,7 @@ header .router-link-active {
 .custom-triangle {
   clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
 }
+
+/* body {
+  @apply bg-gray-950;
+} */

@@ -1,11 +1,15 @@
 <template>
-  <header class="w-full absolute z-10">
+  <header class="w-full absolute z-20">
     <HeaderLargeHeaderTop class="hidden md:flex" />
     <nav class="containerClass">
       <div
         class="border-b border-b-d9 pb-2 w-full flex items-center justify-between"
       >
-        <NuxtLink class="flex gap-1 items-center" :to="localePath('/')">
+        <NuxtLink
+          class="flex gap-1 items-center"
+          :class="locale === 'ar' ? 'flex-row-reverse text-left' : ''"
+          :to="localePath('/')"
+        >
           <img
             :src="logo"
             class="w-[40px] h-[100px] object-contain"
@@ -48,4 +52,5 @@ useHead({
     },
   ],
 });
+const { locale } = useI18n();
 </script>
