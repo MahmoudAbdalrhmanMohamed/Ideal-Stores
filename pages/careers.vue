@@ -775,7 +775,7 @@
         />
 
         <div
-          v-if="file"
+          v-if="fileToShow"
           class="px-4 py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
         >
           <p class="text-lg font-medium text-three3">{{ file.name }}</p>
@@ -809,15 +809,20 @@
           name="file"
           id="resume2"
         />
-        <div
-          v-if="file2"
-          class="px-4 py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
-        >
-          <p class="text-lg font-medium text-three3">{{ file2.name }}</p>
-          <p class="text-lg cursor-pointer text-seven2" @click="file2 = ''">
-            x
-          </p>
-        </div>
+        <template v-if="fileToShow2.length">
+          <div
+            v-for="file in fileToShow2"
+            class="px-4 py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
+          >
+            <p class="text-lg font-medium text-three3">{{ file }}</p>
+            <p
+              class="text-lg cursor-pointer text-seven2"
+              @click="fileToShow2 = fileToShow2.filter((f) => f !== file)"
+            >
+              x
+            </p>
+          </div>
+        </template>
 
         <button
           data-aos="fade-up"
@@ -1004,13 +1009,13 @@ const changeImg2 = (event) => {
   const file = event.target.files;
   const test = event.target.files[0];
   if (test) {
-    if(file.length > 5){
+    if (file.length > 5) {
       toast.add({
-      title: $t("can add up to 5 files"),
-      type: "error",
-      icon: "i-icon-park-outline-error",
-      color: "red",
-    });
+        title: $t("can add up to 5 files"),
+        type: "error",
+        icon: "i-icon-park-outline-error",
+        color: "red",
+      });
       return;
     }
     file.forEach((f) => {
