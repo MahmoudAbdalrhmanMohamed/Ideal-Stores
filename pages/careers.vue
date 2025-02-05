@@ -24,7 +24,13 @@
         v-slot="{ isSubmitting }"
         class="flex flex-col items-center mx-auto my-8 justify-center w-full gap-4 lg:gap-6 lg:max-w-[730px]"
       >
-        <p class="text-seven2 flex w-full font-medium text-lg">
+        <p
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
+          class="text-seven2 flex w-full font-medium text-lg"
+        >
           {{ $t("Personal Information") }}:
         </p>
 
@@ -33,7 +39,7 @@
         >
           <div v-auto-animate class="w-full space-y-2">
             <label
-              data-aos="fade-right"
+              data-aos="fade-left"
               data-aos-duration="300"
               data-aos-easing="ease-out-cubic"
               data-aos-delay="200"
@@ -42,7 +48,7 @@
               >{{ $t("First name") }}</label
             >
             <VeeField
-              data-aos="fade-left"
+              data-aos="fade-up"
               data-aos-duration="300"
               data-aos-easing="ease-out-cubic"
               data-aos-delay="200"
@@ -773,9 +779,7 @@
           class="px-4 py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
         >
           <p class="text-lg font-medium text-three3">{{ file.name }}</p>
-          <p class="text-lg cursor-pointer text-seven2" @click="file = ''">
-            x
-          </p>
+          <p class="text-lg cursor-pointer text-seven2" @click="file = ''">x</p>
         </div>
         <label
           class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
@@ -937,7 +941,7 @@ const handleSkills = (event) => {
   console.log(Skills.value, event);
   if (SkillsToAdd.value.findIndex((skill) => skill === Skills.value) !== -1) {
     toast.add({
-      title: $t("Value already excited"),
+      title: $t("Value Already Exists"),
       type: "error",
       icon: "i-icon-park-outline-error",
       color: "red",
@@ -966,7 +970,7 @@ const handleQualifications = (event) => {
     ) !== -1
   ) {
     toast.add({
-      title: $t("Value already excited"),
+      title: $t("Value Already Exists"),
       type: "error",
       icon: "i-icon-park-outline-error",
       color: "red",

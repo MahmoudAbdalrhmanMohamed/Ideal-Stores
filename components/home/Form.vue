@@ -77,6 +77,73 @@
         </div>
       </div>
 
+      <div
+        class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
+      >
+        <div
+          data-aos="fade-right"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          v-auto-animate
+          class="w-full space-y-2"
+        >
+          <label
+            data-aos="fade-right"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            for="Suffix"
+            class="text-three4 text-sm font-medium capitalize"
+            >{{ $t("Suffix") }}</label
+          >
+          <VeeField
+            rules="required"
+            id="Suffix"
+            v-slot="{ field }"
+            name="Suffix"
+          >
+            <USelectMenu
+              v-bind="field"
+              class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
+              searchable
+              :placeholder="$t('Mr')"
+              :popper="{ placement: 'bottom' }"
+              size="xl"
+              :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
+              v-model="selectedSuffixes"
+              :options="Suffixes"
+            />
+          </VeeField>
+          <VeeErrorMessage name="Suffix" class="text-red-600 text-lg" />
+        </div>
+
+        <div v-auto-animate class="w-full space-y-2">
+          <label
+            data-aos="fade-up"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            for="Company"
+            class="text-three4 text-sm font-medium capitalize"
+            >{{ $t("Company") }}</label
+          >
+          <VeeField
+            data-aos="fade-down"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            :placeholder="$t('Company')"
+            rules="required|alphaSpaces|min:4|max:50"
+            name="Company"
+            id="Company"
+            type="text"
+            class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+          />
+          <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
+        </div>
+      </div>
+
       <div v-auto-animate class="w-full space-y-2">
         <label
           data-aos="fade-left"
@@ -145,7 +212,7 @@
             </button>
             <div
               v-if="isDropdownOpen"
-              class="absolute z-10 mt-1 w-full bg-white border border-d0 shadow-form rounded-lg"
+              class="absolute z-50 mt-1 w-full bg-white border border-d0 shadow-form rounded-lg"
             >
               <ul>
                 <li
@@ -176,13 +243,125 @@
         <VeeErrorMessage name="phone" class="text-red-600 text-lg" />
       </div>
 
+      <p class="text-one2 w-full flex text-sm font-medium">
+        {{ $t("Are you interested in") }}
+      </p>
+      <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
+        <label
+          for="checkbox"
+          :class="
+            !checkboxValue ? 'border-three3 bg-three3/10' : 'border-e9 bg-white'
+          "
+          class="relative md:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+        >
+          <VeeField
+            name="checkbox"
+            id="checkbox"
+            type="checkbox"
+            v-model="checkboxValue"
+            class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+          />
+          <span
+            v-if="!checkboxValue"
+            class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+          >
+            <Icon name="icon-park-solid:correct" size="1rem" />
+          </span>
+
+          <p class="font-noraml text-sm text-one2">
+            {{ $t("Pharmaceuticals") }}
+          </p>
+        </label>
+        <label
+          for="checkbox2"
+          :class="
+            !checkboxValue2
+              ? 'border-three3 bg-three3/10'
+              : 'border-e9 bg-white'
+          "
+          class="w-full md:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+        >
+          <VeeField
+            name="checkbox2"
+            id="checkbox2"
+            type="checkbox"
+            v-model="checkboxValue2"
+            class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+          />
+          <span
+            v-if="!checkboxValue2"
+            class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+          >
+            <Icon name="icon-park-solid:correct" size="1rem" />
+          </span>
+
+          <p class="font-noraml text-sm text-one2">
+            {{ $t("Dental Line") }}
+          </p>
+        </label>
+        <label
+          for="checkbox3"
+          :class="
+            !checkboxValue3
+              ? 'border-three3 bg-three3/10'
+              : 'border-e9 bg-white'
+          "
+          class="w-full md:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+        >
+          <VeeField
+            name="checkbox3"
+            id="checkbox3"
+            type="checkbox"
+            v-model="checkboxValue3"
+            class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+          />
+          <span
+            v-if="!checkboxValue3"
+            class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+          >
+            <Icon name="icon-park-solid:correct" size="1rem" />
+          </span>
+
+          <p class="font-noraml text-sm text-one2">
+            {{ $t("Supplements") }}
+          </p>
+        </label>
+        <label
+          for="checkbox4"
+          :class="
+            !checkboxValue4
+              ? 'border-three3 bg-three3/10'
+              : 'border-e9 bg-white'
+          "
+          class="w-full md:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+        >
+          <VeeField
+            name="checkbox4"
+            id="checkbox4"
+            type="checkbox"
+            v-model="checkboxValue4"
+            class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+          />
+          <span
+            v-if="!checkboxValue4"
+            class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+          >
+            <Icon name="icon-park-solid:correct" size="1rem" />
+          </span>
+
+          <p class="font-noraml text-sm text-one2">
+            {{ $t("Medical Devices") }}
+          </p>
+        </label>
+      </div>
+
       <div
         data-aos="fade-down"
         data-aos-duration="300"
         data-aos-easing="ease-out-cubic"
         data-aos-delay="200"
         v-auto-animate
-        class="w-full space-y-2"
+        class="w-full space-y-2 relative z-0"
       >
         <label for="mess" class="text-three4 text-sm font-medium capitalize">{{
           $t("Message")
@@ -290,4 +469,12 @@ const submit = (values) => {
 const toggleDropdown = () => {
   isDropdownOpen.value = !isDropdownOpen.value;
 };
+
+const Suffixes = ref(["Mr", "Mis"]);
+const selectedSuffixes = ref(Suffixes.value[0]);
+
+const checkboxValue = ref(true);
+const checkboxValue2 = ref(true);
+const checkboxValue3 = ref(true);
+const checkboxValue4 = ref(true);
 </script>
