@@ -387,7 +387,7 @@
         data-aos-easing="ease-out-cubic"
         data-aos-delay="200"
         :disabled="isSubmitting"
-        class="block w-full bg-three3 shadow-lg hover:shadow-3xl text-white capitalize py-3 px-5 rounded-lg hover:bg-zero3 transition-all duration-300"
+        class="block w-full bg-three3 shadow-lg hover:shadow-3xl text-white capitalize py-3 px-5 rounded-lg hover:bg-zero3 transition-all duration-500"
         type="submit"
       >
         {{ $t("Send message") }}

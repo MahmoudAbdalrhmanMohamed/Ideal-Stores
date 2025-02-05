@@ -71,7 +71,7 @@
             <div
               class="text-fiveb transition-all duration-300 hover:opacity-50 font-[300] text-base"
             >
-              {{ $t("Egypt") }}
+              {{ $t("Saudi Arabia") }}
             </div>
             <div
               class="text-fiveb transition-all duration-300 hover:opacity-50 font-[300] text-base"
@@ -81,7 +81,7 @@
             <div
               class="text-fiveb transition-all duration-300 hover:opacity-50 font-[300] text-base"
             >
-              {{ $t("Saudi Arabia") }}
+              {{ $t("Egypt") }}
             </div>
           </div>
         </div>
