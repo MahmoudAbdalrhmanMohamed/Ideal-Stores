@@ -90,6 +90,8 @@ export default {
         fc: "#FCFCFC",
         seven8: "#78829D",
         nine9: "#99A1B7",
+        a8: "#8A8AA3",
+        sevenE: "#7E8299",
       },
     },
   },

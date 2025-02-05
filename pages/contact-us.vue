@@ -12,7 +12,7 @@
             {{ $t("pp4") }}
           </p>
           <p class="font-[500] text-white text-3xl md:text-5xl tracking-[-1%]">
-            {{ $t("footer.contactUs") }}
+            {{ $t("herocontactUs") }}
           </p>
         </div>
       </div>
@@ -29,7 +29,7 @@ useSeoMeta({
   description: t("seoMega.contact.description"), // Dynamically set based on language
   ogTitle: t("seoMega.contact.title"),
   ogDescription: t("seoMega.contact.description"),
-  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}`,
+  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}/contact-us`,
   ogImage: "https://medical-lake-pi.vercel.app/logo.png",
   ogImageAlt: t("altText.logo"),
   ogSiteName: t("seoMega.contact.title"),

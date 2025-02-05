@@ -92,7 +92,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="200"
-          :placeholder="$t('Email')"
+          :placeholder="'you@example.com'"
           rules="required|email|min:4|max:70"
           name="Email"
           id="Email"

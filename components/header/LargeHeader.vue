@@ -1,8 +1,8 @@
 <template>
-  <div v-auto-animate class="md:contents hidden">
+  <div v-auto-animate class="lg:contents hidden">
     <div
       v-auto-animate
-      class="flex w-full flex-grow-1 gap-6 lg:gap-10 xl:gap-14 justify-end items-center"
+      class="flex w-full flex-grow-1 lg:gap-8 xl:gap-14 justify-end items-center"
     >
       <NuxtLink
         :to="localePath('/')"
@@ -29,10 +29,16 @@
         {{ $t("Clients & Partners") }}
       </NuxtLink>
       <NuxtLink
+        :to="localePath('/careers')"
+        class="linkClass font-medium text-base text-white"
+      >
+        {{ $t("careers") }}
+      </NuxtLink>
+      <NuxtLink
         :to="localePath('/contact-us')"
         class="linkClass font-medium text-base text-white"
       >
-        {{ $t("footer.contactUs") }}
+        {{ $t("herocontactUs") }}
       </NuxtLink>
     </div>
   </div>

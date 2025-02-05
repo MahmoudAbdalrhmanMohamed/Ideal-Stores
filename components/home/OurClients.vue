@@ -8,6 +8,11 @@
 
     <Swiper
       :loop="true"
+      :autoplay="{
+        delay: 2000,
+        disableOnInteraction: false,
+      }"
+      :freeMode="true"
       :breakpoints="{
         0: {
           slidesPerView: 2,
@@ -27,7 +32,7 @@
         },
       }"
       :spaceBetween="20"
-      :modules="[Navigation]"
+      :modules="[Navigation, Autoplay, FreeMode]"
     >
       <SwiperSlide v-for="(slide, index) in data" :key="index">
         <div
@@ -57,7 +62,7 @@
 
 <script setup>
 import { Swiper, SwiperSlide } from "swiper/vue";
-import { Navigation } from "swiper/modules";
+import { Navigation, Autoplay, FreeMode } from "swiper/modules";
 import "swiper/css";
 
 import al from "@/assets/clients/al.webp";

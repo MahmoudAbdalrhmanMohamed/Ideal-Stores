@@ -1,5 +1,5 @@
 <template>
-  <div class="md:hidden">
+  <div class="lg:hidden">
     <!-- Hamburger Icon -->
     <transition name="fade">
       <svg
@@ -25,7 +25,7 @@
           <!-- Navigation Links -->
           <NuxtLink
             :to="localePath('/')"
-            class="py-2 px-4 text-white hover:text-d36 transition-all duration-300"
+            class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
             @click="toggleMenu"
           >
             {{ $t("footer.home") }}
@@ -33,38 +33,45 @@
 
           <NuxtLink
             :to="localePath('/about-us')"
-            class="py-2 px-4 text-white hover:text-d36 transition-all duration-300"
+            class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
             @click="toggleMenu"
           >
             {{ $t("footer.aboutUs") }}
           </NuxtLink>
           <NuxtLink
             :to="localePath('/products')"
-            class="py-2 px-4 text-white hover:text-d36 transition-all duration-300"
+            class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
             @click="toggleMenu"
           >
             {{ $t("products") }}
           </NuxtLink>
           <NuxtLink
             :to="localePath('/partners')"
-            class="py-2 px-4 text-white hover:text-d36 transition-all duration-300"
+            class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
             @click="toggleMenu"
           >
             {{ $t("partners") }}
           </NuxtLink>
+          <NuxtLink
+            :to="localePath('/careers')"
+            class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
+            @click="toggleMenu"
+          >
+            {{ $t("careers") }}
+          </NuxtLink>
 
           <NuxtLink
             :to="localePath('/contact-us')"
-            class="py-2 px-4 text-white hover:text-d36 transition-all duration-300"
+            class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
             @click="toggleMenu"
           >
-            {{ $t("footer.contactUs") }}
+            {{ $t("herocontactUs") }}
           </NuxtLink>
 
           <!-- Locale Switch -->
           <NuxtLink
             :to="switchLocalePath($t('locale'))"
-            class="py-2 px-4 text-white hover:text-d36 flex items-center transition-all duration-300"
+            class="py-2 px-4 text-white hover:text-zero3 flex items-center transition-all duration-300"
             @click="toggleMenu"
           >
             <p class="mr-2">{{ $t("lang") }}</p>

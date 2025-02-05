@@ -1,11 +1,19 @@
 <template>
   <LazyPublicGarySetion>
     <p
+      data-aos="fade-right"
+      data-aos-duration="300"
+      data-aos-easing="ease-out-cubic"
+      data-aos-delay="100"
       class="text-one0 text-xl font-semibold tracking-[-2%] text-center md:text-3xl"
     >
       {{ $t("Get in touch") }}
     </p>
     <p
+      data-aos="fade-left"
+      data-aos-duration="300"
+      data-aos-easing="ease-out-cubic"
+      data-aos-delay="100"
       class="text-six6 text-sm font-[400] tracking-[-2%] text-center md:text-xl my-4"
     >
       {{ $t("Our friendly team would love to hear from you") }}
@@ -19,7 +27,14 @@
       <div
         class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
       >
-        <div v-auto-animate class="w-full space-y-2">
+        <div
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          v-auto-animate
+          class="w-full space-y-2"
+        >
           <label
             for="name"
             class="text-three4 text-sm font-medium capitalize"
@@ -38,7 +53,14 @@
             class="font-Rubik text-red-600 text-lg"
           />
         </div>
-        <div v-auto-animate class="w-full space-y-2">
+        <div
+          data-aos="fade-up"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          v-auto-animate
+          class="w-full space-y-2"
+        >
           <label
             for="last"
             class="text-three4 text-sm font-medium capitalize"
@@ -59,7 +81,14 @@
         </div>
       </div>
 
-      <div v-auto-animate class="w-full space-y-2">
+      <div
+        data-aos="fade-right"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        v-auto-animate
+        class="w-full space-y-2"
+      >
         <label for="Email" class="text-three4 text-sm font-medium capitalize">{{
           $t("Email")
         }}</label>
@@ -75,7 +104,14 @@
       </div>
 
       <!-- Phone Number Input with Country Code Dropdown -->
-      <div v-auto-animate class="w-full space-y-2">
+      <div
+        data-aos="fade-left"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        v-auto-animate
+        class="w-full space-y-2"
+      >
         <label for="phone" class="text-three4 text-sm font-medium capitalize">{{
           $t("Phone Number")
         }}</label>
@@ -132,7 +168,14 @@
         <VeeErrorMessage name="phone" class="font-Rubik text-red-600 text-lg" />
       </div>
 
-      <div v-auto-animate class="w-full space-y-2">
+      <div
+        data-aos="fade-right"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        v-auto-animate
+        class="w-full space-y-2"
+      >
         <label for="mess" class="text-three4 text-sm font-medium capitalize">{{
           $t("Message")
         }}</label>
@@ -148,13 +191,23 @@
       </div>
 
       <button
+        data-aos="fade-down"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
         :disabled="isSubmitting"
         class="block w-full bg-three3 shadow-lg hover:shadow-3xl text-white capitalize py-3 px-5 rounded-lg hover:bg-zero3 transition-all duration-300"
         type="submit"
       >
         {{ $t("Send message") }}
       </button>
-      <div class="mx-0 self-start text-six6 font-normal text-lg md:text-xl">
+      <div
+        data-aos="fade-up"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="mx-0 self-start text-six6 font-normal text-lg md:text-xl"
+      >
         {{ "You can reach us anytime via" }}
         <NuxtLink
           class="inline-block font-medium text-three3 hover:opacity-50 transition-all duration-300"

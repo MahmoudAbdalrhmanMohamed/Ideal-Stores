@@ -1,6 +1,10 @@
 <template>
   <LazyPublicGarySetion>
     <p
+      data-aos="fade-up"
+      data-aos-duration="300"
+      data-aos-easing="ease-out-cubic"
+      data-aos-delay="100"
       class="text-center alx mb-4 md:mb-8 text-zero3 font-[400] text-xl md:text-2xl capitalize"
     >
       {{ $t("Our Clients") }}
@@ -10,7 +14,11 @@
       class="flex md:flex-row flex-col justify-center items-center flex-wrap gap-6 md:gap-8"
     >
       <div
-        class="bg-white md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
+        data-aos="fade-left"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
       >
         <v-lazy-image
           :src="al"
@@ -19,7 +27,11 @@
         />
       </div>
       <div
-        class="bg-white md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
+        data-aos="fade-right"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
       >
         <v-lazy-image
           :src="na"
@@ -28,7 +40,11 @@
         />
       </div>
       <div
-        class="bg-white md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
+        data-aos="fade-left"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
       >
         <v-lazy-image
           :src="ta"
@@ -37,7 +53,11 @@
         />
       </div>
       <div
-        class="bg-white md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
+        data-aos="fade-right"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
       >
         <v-lazy-image
           :src="alm"
@@ -46,7 +66,11 @@
         />
       </div>
       <div
-        class="bg-white md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
+        data-aos="fade-left"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
       >
         <v-lazy-image
           :src="me"
@@ -55,7 +79,11 @@
         />
       </div>
       <div
-        class="bg-white md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
+        data-aos="fade-right"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
       >
         <v-lazy-image
           :src="et"
@@ -64,7 +92,11 @@
         />
       </div>
       <div
-        class="bg-white md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
+        data-aos="fade-left"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
       >
         <v-lazy-image
           :src="bo"
@@ -73,7 +105,11 @@
         />
       </div>
       <div
-        class="bg-white md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
+        data-aos="fade-right"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
       >
         <v-lazy-image
           :src="ald"

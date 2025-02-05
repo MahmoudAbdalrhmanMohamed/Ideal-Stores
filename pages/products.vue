@@ -116,7 +116,7 @@ useSeoMeta({
   description: t("seoMega.products.description"), // Dynamically set based on language
   ogTitle: t("seoMega.products.title"),
   ogDescription: t("seoMega.products.description"),
-  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}`,
+  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}/products`,
   ogImage: "https://medical-lake-pi.vercel.app/logo.png",
   ogImageAlt: t("altText.logo"),
   ogSiteName: t("seoMega.products.title"),

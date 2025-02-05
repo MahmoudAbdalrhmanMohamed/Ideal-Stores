@@ -589,7 +589,9 @@
   "Clients & Partners": "Clients & Partners",
   "pp2": "Home > Products",
   "pp3": "Home > About Us",
-  "pp4": "Home > Contact Us",
+  "pp5": "Home > Careers",
+  "careers": "Careers",
+  "pp4": "Home > Request Call Back",
   "Discover Our Gallery": "Explore our latest updates and a visual journey of our products, events, and community engagement",
   "Last name": "Last name",
   "Email": "Email",
@@ -624,6 +626,10 @@
     "contact": {
       "title": "Contact Us | Ideal Stores",
       "description": "Get in touch with our friendly team for inquiries, partnerships, or support."
+    },
+    "careers": {
+      "title": "Careers | Ideal Stores",
+      "description": "Get in touch with our friendly team for working, jobs, or career."
     }
   },
   "altText": {
@@ -632,9 +638,37 @@
     "galleryImage2": "Innovative medical solutions by Ideal Stores",
     "teamPhoto": "Ideal Stores Team - Experts in Healthcare Innovation"
   },
-
   "UAE": "UAE",
   "Load more": "Load more",
   "innovative healthcare solutions across the MENA region.": "innovative healthcare solutions across the MENA region.",
-  "Delivering high-quality pharmaceuticals, medical supplies, and": "Delivering high-quality pharmaceuticals, medical supplies, and"
+  "Delivering high-quality pharmaceuticals, medical supplies, and": "Delivering high-quality pharmaceuticals, medical supplies, and",
+
+  "city": "City",
+  "Country of Residence": "Country of Residence",
+  "select city": "select city",
+  "select country": "select country",
+  "Personal Information": "Personal Information",
+  "Educational Background": "Educational Background",
+  "Degree": "Degree",
+  "Faculty": "Faculty",
+  "select faculty": "select faculty",
+  "Institute": "Institute",
+  "Graduation year": "Graduation year",
+  "select year": "select year",
+  "Professional Experience": "Professional Experience",
+  "Most Recent Job Title": "Most Recent Job Title",
+  "Company": "Company",
+  "Department": "Department",
+  "Description of Responsibilities": "Description of Responsibilities",
+  "Skills & Qualifications": "Skills & Qualifications",
+  "optional": "optional",
+  "Skills": "Skills",
+  "Value already excited": "Value already excited",
+  "Qualifications": "Qualifications",
+  "Reference Endearment": "Reference Endearment",
+  "Position": "Position",
+  "Select Position": "Select Position",
+  "Supporting Documents": "Supporting Documents",
+  "Upload any additional Documents": "Upload any additional Documents",
+  "Drag & Drop or choose files from computer": "Drag & Drop or choose files from computer"
 }

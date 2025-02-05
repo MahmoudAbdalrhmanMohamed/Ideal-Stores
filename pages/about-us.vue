@@ -23,52 +23,88 @@
     <LazyPublicGarySetion class="mt-8">
       <div class="relative">
         <v-lazy-image
+          data-aos="fade-right"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
           :src="one"
           alt="img"
           class="rounded-[12px] w-full md:h-[350px] lg:h-[514px]"
         />
         <v-lazy-image
+          data-aos="fade-left"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
           :src="two"
           alt="img"
           class="rounded-r-[12px] absolute border-l-[10px] border-l-white -bottom-0 -right-0 border-t-[10px] border-t-white w-[200px] z-10 md:w-[302px] aspect-square"
         />
       </div>
       <p
+        data-aos="fade-up"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
         class="text-two9 font-medium text-xl pb-2 md:pb-4 pt-6 md:pt-8 md:text-3xl"
       >
         {{ $t("Healthcare Innovation Leader") }}
       </p>
-      <p class="max-w-[1280px] text-two9 font-[300] text-lg md:text-2xl">
+      <p
+        data-aos="fade-down"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="max-w-[1280px] text-two9 font-[300] text-lg md:text-2xl"
+      >
         {{ $t("desthre") }}
       </p>
     </LazyPublicGarySetion>
 
     <div class="bg-fb py-8 md:py-[104px]">
       <div class="containerClass">
-        <p class="text-center font-semibold text-2xl text-zero3 capitalize">
+        <p
+          data-aos="fade-left"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="text-center font-semibold text-2xl text-zero3 capitalize"
+        >
           {{ $t("Our Team") }}
         </p>
         <p
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
           class="text-center capitalize text-two9 text-xl font-semibold pt-4 pb-8 md:text-3xl"
         >
           {{ $t("Meet the team behind ISP") }}
         </p>
         <p
+          data-aos="fade-up"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
           class="text-center capitalize text-six6 max-w-[768px] mx-auto text-base font-[400] pb-8 md:text-lg"
         >
           {{ $t("desdes54") }}
         </p>
 
         <div
-          class="flex flex-warp md:flex-row justify-center items-center gap-4 md:gap-6"
+          class="flex flex-warp flex-col md:flex-row justify-center items-center gap-4 md:gap-6"
         >
           <div
+            data-aos="fade-down"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="100"
             class="space-y-4 md:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
           >
             <v-lazy-image
               :src="one1"
               alt="img"
-              class="rounded-t-md object-cover w-[405px] h-[296px]"
+              class="rounded-t-md object-cover w-full md:w-[405px] md:h-[296px]"
             />
             <div class="space-y-2">
               <p class="text-one0 font-semibold text-xl md:text-2xl">
@@ -88,12 +124,16 @@
             />
           </div>
           <div
+            data-aos="fade-up"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="100"
             class="space-y-4 md:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
           >
             <v-lazy-image
               :src="two2"
               alt="img"
-              class="rounded-t-md object-cover w-[405px] h-[296px]"
+              class="rounded-t-md object-cover w-full md:w-[405px] md:h-[296px]"
             />
             <div class="space-y-2">
               <p class="text-one0 font-semibold text-xl md:text-2xl">
@@ -113,12 +153,16 @@
             />
           </div>
           <div
+            data-aos="fade-left"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="100"
             class="space-y-4 md:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
           >
             <v-lazy-image
               :src="three3"
               alt="img"
-              class="rounded-t-md object-cover w-[405px] h-[296px]"
+              class="rounded-t-md object-cover w-full md:w-[405px] md:h-[296px]"
             />
             <div class="space-y-2">
               <p class="text-one0 font-semibold text-xl md:text-2xl">
@@ -160,7 +204,7 @@ useSeoMeta({
   description: t("seoMega.about.description"), // Dynamically set based on language
   ogTitle: t("seoMega.about.title"),
   ogDescription: t("seoMega.about.description"),
-  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}`,
+  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}/about-us`,
   ogImage: "https://medical-lake-pi.vercel.app/logo.png",
   ogImageAlt: t("altText.logo"),
   ogSiteName: t("seoMega.about.title"),

@@ -9,9 +9,7 @@
           class="flex gap-1 relative justify-center md:-top-4 items-center"
           :to="localePath('/')"
           :class="
-            locale === 'ar'
-              ? 'flex-row-reverse text-left'
-              : 'md:justify-start'
+            locale === 'ar' ? 'flex-row-reverse text-left' : 'md:justify-start'
           "
         >
           <img

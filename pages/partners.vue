@@ -30,7 +30,7 @@ useSeoMeta({
   description: t("seoMega.home.description"), // Dynamically set based on language
   ogTitle: t("seoMega.home.title"),
   ogDescription: t("seoMega.home.description"),
-  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}`,
+  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}/partners`,
   ogImage: "https://medical-lake-pi.vercel.app/logo.png",
   ogImageAlt: t("altText.logo"),
   ogSiteName: t("seoMega.home.title"),
