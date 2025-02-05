@@ -23,9 +23,9 @@
       </NuxtLink>
       <div class="relative hidden xl:flex items-center gap-1">
         <div class="flex cursor-pointer items-center gap-1 text-white">
-          <img :src="eg" class="w-[40px] h-[30px] object-contain" alt="img" />
+          <img :src="sa" class="w-[40px] h-[30px] object-contain" alt="img" />
           <p class="text-base font-medium">
-            {{ $t("egypt") }}
+            {{ $t("Saudi Arabia") }}
           </p>
           <!-- <Icon name="material-symbols:keyboard-arrow-down" /> -->
         </div>
@@ -37,13 +37,14 @@
           <!-- <Icon name="material-symbols:keyboard-arrow-down" /> -->
         </div>
         <div class="flex cursor-pointer items-center gap-1 text-white">
-          <img :src="sa" class="w-[40px] h-[30px] object-contain" alt="img" />
+          <img :src="eg" class="w-[40px] h-[30px] object-contain" alt="img" />
           <p class="text-base font-medium">
-            {{ $t("Saudi Arabia") }}
+            {{ $t("egypt") }}
           </p>
           <!-- <Icon name="material-symbols:keyboard-arrow-down" /> -->
         </div>
-        <transition name="fade">
+
+        <!-- <transition name="fade">
           <div
             v-if="show"
             @click="toggleLanguage"
@@ -59,7 +60,7 @@
             </p>
             <Icon name="material-symbols:keyboard-arrow-down" />
           </div>
-        </transition>
+        </transition> -->
       </div>
       <div ref="dropdownRef" class="relative flex xl:hidden items-center gap-1">
         <div
@@ -176,9 +177,9 @@ const switchLocalePath = useSwitchLocalePath();
 const { locale } = useI18n();
 
 const countries = {
-  eg: { name: "Egypt", flag: eg },
-  ua: { name: "UAE", flag: ua },
   sa: { name: "Saudi Arabia", flag: sa },
+  ua: { name: "UAE", flag: ua },
+  eg: { name: "Egypt", flag: eg },
 };
 const setActiveCountry = (key) => {
   active.value = key;

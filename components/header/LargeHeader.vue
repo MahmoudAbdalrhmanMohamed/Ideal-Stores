@@ -38,7 +38,7 @@
         :to="localePath('/contact-us')"
         class="linkClass font-medium text-base text-white"
       >
-        {{ $t("herocontactUs") }}
+        {{ $t("footer.contactUs") }}
       </NuxtLink>
     </div>
   </div>

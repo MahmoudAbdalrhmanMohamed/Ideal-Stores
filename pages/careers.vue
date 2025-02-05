@@ -804,6 +804,7 @@
           @change="changeImg2"
           v-model="file2"
           type="file"
+          multiple
           class="hidden"
           name="file"
           id="resume2"
@@ -991,8 +992,8 @@ const removeQualifications = (skillToRemove) => {
 
 const file = ref();
 const fileToShow = ref();
-const fileToShow2 = ref();
-const file2 = ref();
+const fileToShow2 = ref([]);
+const file2 = ref([]);
 const changeImg = (event) => {
   const file = event.target.files[0];
   if (file) {
@@ -1000,9 +1001,21 @@ const changeImg = (event) => {
   }
 };
 const changeImg2 = (event) => {
-  const file = event.target.files[0];
-  if (file) {
-    fileToShow2.value = file.name;
+  const file = event.target.files;
+  const test = event.target.files[0];
+  if (test) {
+    if(file.length > 5){
+      toast.add({
+      title: $t("can add up to 5 files"),
+      type: "error",
+      icon: "i-icon-park-outline-error",
+      color: "red",
+    });
+      return;
+    }
+    file.forEach((f) => {
+      fileToShow2.value.push(f.name);
+    });
   }
 };
 </script>
