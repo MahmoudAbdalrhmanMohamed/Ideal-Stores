@@ -31,26 +31,32 @@
     <Swiper
       class="mt-8 mb-4 md:my-8"
       :loop="true"
+      :speed="2000"
+      :autoplay="{
+        delay: 0,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: false,
+      }"
       :breakpoints="{
         0: {
-          slidesPerView: 1,
+          slidesPerView: 2,
           spaceBetween: 20,
         },
         789: {
-          slidesPerView: 1,
-          spaceBetween: 20,
-        },
-        1024: {
-          slidesPerView: 2,
-          spaceBetween: 30,
-        },
-        1280: {
           slidesPerView: 3,
           spaceBetween: 30,
         },
+        1024: {
+          slidesPerView: 4,
+          spaceBetween: 40,
+        },
+        1280: {
+          slidesPerView: 5,
+          spaceBetween: 50,
+        },
       }"
       :spaceBetween="20"
-      :modules="[Navigation]"
+      :modules="[Navigation,Autoplay]"
     >
       <SwiperSlide v-for="(slide, index) in 8" :key="index">
         <div
@@ -63,7 +69,7 @@
           <v-lazy-image
             :src="al"
             alt="slide"
-            class="object-cover rounded-lg w-[448px] h-[426px]"
+            class="object-cover rounded-lg h-full"
           />
         </div>
       </SwiperSlide>
@@ -73,7 +79,7 @@
 
 <script setup>
 import { Swiper, SwiperSlide } from "swiper/vue";
-import { Navigation } from "swiper/modules";
+import { Navigation,Autoplay } from "swiper/modules";
 import "swiper/css";
 
 import al from "@/assets/products/img.webp";
