@@ -59,6 +59,13 @@
           >
             {{ $t("careers") }}
           </NuxtLink>
+          <NuxtLink
+            :to="localePath('/invest-with-us')"
+            class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
+            @click="toggleMenu"
+          >
+            {{ $t("invest with us") }}
+          </NuxtLink>
 
           <NuxtLink
             :to="localePath('/contact-us')"

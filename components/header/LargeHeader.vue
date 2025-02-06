@@ -40,6 +40,12 @@
       >
         {{ $t("footer.contactUs") }}
       </NuxtLink>
+      <NuxtLink
+        :to="localePath('/invest-with-us')"
+        class="linkClass font-medium text-base text-white"
+      >
+        {{ $t("invest with us") }}
+      </NuxtLink>
     </div>
   </div>
 </template>

@@ -154,7 +154,14 @@
           <div
             class="text-white text-base font-medium flex gap-2 items-center flex-wrap"
           >
-            Made with ❤️ by <span class="underline">MegaTron</span>
+            Made with ❤️ by
+            <NuxtLink
+              to="https://www.megatron-soft.com/en"
+              external
+              aria-label="megatron"
+              class="underline inline-block transition-all duration-300 hover:text-three3"
+              >MegaTron</NuxtLink
+            >
             <svg
               width="1"
               height="17"
