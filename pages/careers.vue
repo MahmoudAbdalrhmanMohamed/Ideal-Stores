@@ -756,7 +756,7 @@
           <p class="text-lg cursor-pointer text-seven2" @click="file = ''">x</p>
         </div>
 
-        <div v-auto-animate class="flex flex-wrap item-center gap-4">
+        <div v-auto-animate class="flex flex-wrap xl:flex-nowrap item-center gap-4">
           <div
             @click="
               file3 = '';
