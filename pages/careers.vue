@@ -131,7 +131,7 @@
         </div>
 
         <!-- Phone Number Input with Country Code Dropdown -->
-        <div v-auto-animate class="w-full space-y-2">
+        <div v-auto-animate class="w-full relative z-50 space-y-2">
           <label
             data-aos="fade-right"
             data-aos-duration="300"
@@ -205,7 +205,7 @@
         </div>
 
         <div
-          class="flex relative z-0 justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
+          class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
         >
           <div
             data-aos="fade-right"
@@ -213,7 +213,7 @@
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
             v-auto-animate
-            class="w-full relative z-0 space-y-2"
+            class="w-full relative z-40 space-y-2"
           >
             <label
               data-aos="fade-right"
@@ -221,7 +221,7 @@
               data-aos-easing="ease-out-cubic"
               data-aos-delay="200"
               for="country"
-              class="text-three4 text-sm relative z-0 font-medium capitalize"
+              class="text-three4 text-sm relative z-50 font-medium capitalize"
               >{{ $t("Country of Residence") }}</label
             >
             <VeeField
@@ -251,7 +251,7 @@
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
             v-auto-animate
-            class="w-full space-y-2"
+            class="w-full relative z-30 space-y-2"
           >
             <label
               data-aos="fade-right"
@@ -318,7 +318,7 @@
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
             v-auto-animate
-            class="w-full space-y-2"
+            class="w-full relative z-50 space-y-2"
           >
             <label
               data-aos="fade-right"
@@ -683,7 +683,7 @@
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
           v-auto-animate
-          class="w-full space-y-2"
+          class="w-full relative z-50 space-y-2"
         >
           <label
             data-aos="fade-right"

@@ -86,7 +86,7 @@
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
           v-auto-animate
-          class="w-full space-y-2"
+          class="w-full relative z-50 space-y-2"
         >
           <label
             data-aos="fade-right"
@@ -118,14 +118,14 @@
           <VeeErrorMessage name="Suffix" class="text-red-600 text-lg" />
         </div>
 
-        <div v-auto-animate class="w-full space-y-2">
+        <div v-auto-animate class="w-full z-0 relative space-y-2">
           <label
             data-aos="fade-up"
             data-aos-duration="300"
             data-aos-easing="ease-out-cubic"
             data-aos-delay="200"
             for="Company"
-            class="text-three4 text-sm font-medium capitalize"
+            class="text-three4 z-0 relative text-sm font-medium capitalize"
             >{{ $t("Company") }}</label
           >
           <VeeField
@@ -138,13 +138,13 @@
             name="Company"
             id="Company"
             type="text"
-            class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+            class="w-full text-six6 z-0 relative font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
           <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
         </div>
       </div>
 
-      <div v-auto-animate class="w-full space-y-2">
+      <div v-auto-animate class="w-full relative z-0 space-y-2">
         <label
           data-aos="fade-left"
           data-aos-duration="300"
@@ -170,7 +170,7 @@
       </div>
 
       <!-- Phone Number Input with Country Code Dropdown -->
-      <div v-auto-animate class="w-full space-y-2">
+      <div v-auto-animate class="w-full relative z-50 space-y-2">
         <label
           data-aos="fade-right"
           data-aos-duration="300"
@@ -212,7 +212,7 @@
             </button>
             <div
               v-if="isDropdownOpen"
-              class="absolute z-50 mt-1 w-full bg-white border border-d0 shadow-form rounded-lg"
+              class="absolute z-[9999] mt-1 w-full bg-white border border-d0 shadow-form rounded-lg"
             >
               <ul>
                 <li

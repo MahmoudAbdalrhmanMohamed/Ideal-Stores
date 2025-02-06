@@ -24,8 +24,7 @@
       v-slot="{ isSubmitting }"
       class="flex flex-col items-center mx-auto my-8 justify-center w-full gap-4 lg:gap-6 lg:max-w-[730px]"
     >
-
-    <div
+      <div
         class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
       >
         <div
@@ -34,7 +33,7 @@
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
           v-auto-animate
-          class="w-full space-y-2"
+          class="w-full relative z-50 space-y-2"
         >
           <label
             data-aos="fade-right"
@@ -92,7 +91,6 @@
         </div>
       </div>
 
-
       <div
         class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
       >
@@ -146,7 +144,6 @@
         </div>
       </div>
 
-      
       <div v-auto-animate class="w-full space-y-2">
         <label
           data-aos="fade-up"
@@ -198,7 +195,7 @@
       </div>
 
       <!-- Phone Number Input with Country Code Dropdown -->
-      <div v-auto-animate class="w-full space-y-2">
+      <div v-auto-animate class="w-full relative z-50 space-y-2">
         <label
           data-aos="fade-right"
           data-aos-duration="300"
