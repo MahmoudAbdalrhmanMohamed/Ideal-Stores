@@ -18,6 +18,24 @@
       </div>
     </div>
     <LazyPublicGarySetion>
+      <p
+        data-aos="fade-up"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="200"
+        class="text-center text-2xl font-semibold text-one0 tracking-[-2%] md:text-4xl"
+      >
+        {{ $t("Become Part of our Family") }}
+      </p>
+      <p
+        data-aos="fade-down"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="200"
+        class="text-center text-lg font-normal mx-auto max-w-[936px] mt-4 mb-6 md:mb-8 text-six6 md:text-xl"
+      >
+        {{ $t("careerDes") }}
+      </p>
       <VeeForm
         @submit="submit"
         v-auto-animate
@@ -155,7 +173,7 @@
               </button>
               <div
                 v-if="isDropdownOpen"
-                class="absolute z-10 mt-1 w-full bg-white border border-d0 shadow-form rounded-lg"
+                class="absolute z-[9999] mt-1 w-full bg-white border border-d0 shadow-form rounded-lg"
               >
                 <ul>
                   <li
@@ -187,8 +205,46 @@
         </div>
 
         <div
-          class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
+          class="flex relative z-0 justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
         >
+          <div
+            data-aos="fade-right"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="100"
+            v-auto-animate
+            class="w-full relative z-0 space-y-2"
+          >
+            <label
+              data-aos="fade-right"
+              data-aos-duration="300"
+              data-aos-easing="ease-out-cubic"
+              data-aos-delay="200"
+              for="country"
+              class="text-three4 text-sm relative z-0 font-medium capitalize"
+              >{{ $t("Country of Residence") }}</label
+            >
+            <VeeField
+              rules="required"
+              id="country"
+              v-slot="{ field }"
+              name="country"
+            >
+              <USelectMenu
+                v-bind="field"
+                class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
+                searchable
+                :placeholder="$t('select country')"
+                :popper="{ placement: 'bottom' }"
+                size="xl"
+                :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
+                v-model="selectedCountries"
+                :options="Countries"
+              />
+            </VeeField>
+
+            <VeeErrorMessage name="country" class="text-red-600 text-lg" />
+          </div>
           <div
             data-aos="fade-left"
             data-aos-duration="300"
@@ -222,172 +278,40 @@
 
             <VeeErrorMessage name="city" class="text-red-600 text-lg" />
           </div>
-          <div
-            data-aos="fade-right"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="100"
-            v-auto-animate
-            class="w-full space-y-2"
-          >
-            <label
-              data-aos="fade-right"
-              data-aos-duration="300"
-              data-aos-easing="ease-out-cubic"
-              data-aos-delay="200"
-              for="country"
-              class="text-three4 text-sm font-medium capitalize"
-              >{{ $t("Country of Residence") }}</label
-            >
-            <VeeField
-              rules="required"
-              id="country"
-              v-slot="{ field }"
-              name="country"
-            >
-              <USelectMenu
-                v-bind="field"
-                class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
-                searchable
-                :placeholder="$t('select country')"
-                :popper="{ placement: 'bottom' }"
-                size="xl"
-                :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
-                v-model="selectedCountries"
-                :options="Countries"
-              />
-            </VeeField>
-
-            <VeeErrorMessage name="country" class="text-red-600 text-lg" />
-          </div>
         </div>
 
-        <p class="text-seven2 flex w-full font-medium text-lg">
+        <p class="text-seven2 flex w-full mt-6 font-medium text-lg">
           {{ $t("Educational Background") }}:
         </p>
 
         <div
           class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
         >
-          <div
-            data-aos="fade-left"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="100"
-            v-auto-animate
-            class="w-full space-y-2"
-          >
+          <div v-auto-animate class="w-full space-y-2">
             <label
-              data-aos="fade-right"
+              data-aos="fade-up"
               data-aos-duration="300"
               data-aos-easing="ease-out-cubic"
               data-aos-delay="200"
-              for="degree"
+              for="Degree"
               class="text-three4 text-sm font-medium capitalize"
               >{{ $t("Degree") }}</label
             >
             <VeeField
-              rules="required"
-              id="degree"
-              v-slot="{ field }"
-              name="degree"
-            >
-              <USelectMenu
-                v-bind="field"
-                class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
-                searchable
-                :placeholder="$t('select degree')"
-                :popper="{ placement: 'bottom' }"
-                size="xl"
-                :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
-                v-model="selectedDegrees"
-                :options="Degrees"
-              />
-            </VeeField>
-
-            <VeeErrorMessage name="degree" class="text-red-600 text-lg" />
-          </div>
-          <div
-            data-aos="fade-right"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="100"
-            v-auto-animate
-            class="w-full space-y-2"
-          >
-            <label
-              data-aos="fade-right"
+              data-aos="fade-down"
               data-aos-duration="300"
               data-aos-easing="ease-out-cubic"
               data-aos-delay="200"
-              for="Faculty"
-              class="text-three4 text-sm font-medium capitalize"
-              >{{ $t("Faculty") }}</label
-            >
-            <VeeField
-              rules="required"
-              id="Faculty"
-              v-slot="{ field }"
-              name="Faculty"
-            >
-              <USelectMenu
-                v-bind="field"
-                class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
-                searchable
-                :placeholder="$t('select faculty')"
-                :popper="{ placement: 'bottom' }"
-                size="xl"
-                :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
-                v-model="selectedFaculties"
-                :options="Faculties"
-              />
-            </VeeField>
-
-            <VeeErrorMessage name="country" class="text-red-600 text-lg" />
+              :placeholder="$t('Degree')"
+              rules="required|alphaSpaces|min:4|max:50"
+              name="Degree"
+              id="Degree"
+              type="text"
+              class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+            />
+            <VeeErrorMessage name="Degree" class="text-red-600 text-lg" />
           </div>
-        </div>
 
-        <div
-          class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
-        >
-          <div
-            data-aos="fade-left"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="100"
-            v-auto-animate
-            class="w-full space-y-2"
-          >
-            <label
-              data-aos="fade-right"
-              data-aos-duration="300"
-              data-aos-easing="ease-out-cubic"
-              data-aos-delay="200"
-              for="Institute"
-              class="text-three4 text-sm font-medium capitalize"
-              >{{ $t("Institute") }}</label
-            >
-            <VeeField
-              rules="required"
-              id="Institute"
-              v-slot="{ field }"
-              name="Institute"
-            >
-              <USelectMenu
-                v-bind="field"
-                class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
-                searchable
-                :placeholder="$t('select institute')"
-                :popper="{ placement: 'bottom' }"
-                size="xl"
-                :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
-                v-model="selectedInstitutes"
-                :options="Institutes"
-              />
-            </VeeField>
-
-            <VeeErrorMessage name="Institute" class="text-red-600 text-lg" />
-          </div>
           <div
             data-aos="fade-right"
             data-aos-duration="300"
@@ -426,6 +350,31 @@
 
             <VeeErrorMessage name="Years" class="text-red-600 text-lg" />
           </div>
+        </div>
+
+        <div v-auto-animate class="w-full space-y-2">
+          <label
+            data-aos="fade-left"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            for="University"
+            class="text-three4 text-sm font-medium capitalize"
+            >{{ $t("University") }}</label
+          >
+          <VeeField
+            data-aos="fade-right"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            :placeholder="$t('University')"
+            rules="required|alphaSpaces|min:4|max:70"
+            name="University"
+            id="University"
+            type="text"
+            class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+          />
+          <VeeErrorMessage name="University" class="text-red-600 text-lg" />
         </div>
 
         <p class="text-seven2 flex w-full font-medium text-lg">
@@ -557,20 +506,32 @@
               >({{ $t("optional") }})</span
             ></label
           >
-          <VeeField
-            data-aos="fade-left"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            @keyup.enter="handleSkills"
-            :placeholder="$t('Skills')"
-            v-model="Skills"
-            rules="alphaSpaces|min:4|max:50"
-            name="Skills"
-            id="Skills"
-            type="text"
-            class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
-          />
+          <div
+            class="w-full relative bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+          >
+            <VeeField
+              data-aos="fade-left"
+              data-aos-duration="300"
+              data-aos-easing="ease-out-cubic"
+              data-aos-delay="200"
+              :placeholder="$t('Skills')"
+              v-model="Skills"
+              rules="alphaSpaces|min:4|max:50"
+              name="Skills"
+              id="Skills"
+              type="text"
+              class="w-full text-six6 bg-transparent font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none"
+            />
+            <button
+              title="add"
+              @click.prevent="handleSkills"
+              :class="locale === 'en' ? 'right-2' : 'left-2'"
+              class="bg-three3 border border-three3 font-semibold text-sm transition-all duration-300 text-white w-8 h-8 grid place-items-center place-centent-center rounded-lg shadow-btnShadow absolute top-1/2 -translate-y-1/2 hover:bg-zero3 hover:border-zero3"
+              type="button"
+            >
+              <Icon name="material-symbols:add" />
+            </button>
+          </div>
           <div v-if="SkillsToAdd" class="flex gap-2 flex-warp items-center">
             <div
               v-for="skill in SkillsToAdd"
@@ -598,20 +559,32 @@
               >({{ $t("optional") }})</span
             ></label
           >
-          <VeeField
-            data-aos="fade-left"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            @keyup.enter="handleQualifications"
-            :placeholder="$t('Qualifications')"
-            v-model="Qualifications"
-            rules="alphaSpaces|min:4|max:50"
-            name="Qualifications"
-            id="Qualifications"
-            type="text"
-            class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
-          />
+          <div
+            class="w-full relative bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+          >
+            <VeeField
+              data-aos="fade-left"
+              data-aos-duration="300"
+              data-aos-easing="ease-out-cubic"
+              data-aos-delay="200"
+              :placeholder="$t('Qualifications')"
+              v-model="Qualifications"
+              rules="alphaSpaces|min:4|max:50"
+              name="Qualifications"
+              id="Qualifications"
+              type="text"
+              class="w-full text-six6 bg-transparent font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none"
+            />
+            <button
+              title="add"
+              @click.prevent="handleQualifications"
+              :class="locale === 'en' ? 'right-2' : 'left-2'"
+              class="bg-three3 border border-three3 font-semibold text-sm transition-all duration-300 text-white w-8 h-8 grid place-items-center place-centent-center rounded-lg shadow-btnShadow absolute top-1/2 -translate-y-1/2 hover:bg-zero3 hover:border-zero3"
+              type="button"
+            >
+              <Icon name="material-symbols:add" />
+            </button>
+          </div>
           <div
             v-if="QualificationsToAdd"
             class="flex gap-2 flex-warp items-center"
@@ -703,6 +676,7 @@
             >({{ $t("optional") }})</span
           >
         </div>
+
         <div
           data-aos="fade-left"
           data-aos-duration="300"
@@ -781,6 +755,259 @@
           <p class="text-lg font-medium text-three3">{{ file.name }}</p>
           <p class="text-lg cursor-pointer text-seven2" @click="file = ''">x</p>
         </div>
+
+        <div v-auto-animate class="flex item-center gap-4">
+          <div
+            @click="
+              file3 = '';
+              fileToShow3 = '';
+            "
+            v-if="fileToShow3"
+            class="px-4 cursor-pointer py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
+          >
+            <p class="text-lg font-medium text-three3">{{ file3.name }}</p>
+            <p
+              class="text-lg cursor-pointer text-seven2"
+              @click="
+                file3 = '';
+                fileToShow3 = '';
+              "
+            >
+              x
+            </p>
+          </div>
+          <label
+            v-else
+            class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            for="resume3"
+          >
+            <div
+              v-auto-animate
+              class="flex-col flex py-4 items-center justify-center gap-4"
+            >
+              <v-lazy-image :src="icon" alt="test" />
+              <div class="space-y-2">
+                <p class="text-base text-center font-medium text-black">
+                  {{ $t("File Uploader") }}
+                </p>
+                <p
+                  class="text-sevenE max-w-[100px] mx-auto text-center text-base"
+                >
+                  {{ $t("Drag & Drop files here") }}
+                </p>
+              </div>
+            </div>
+          </label>
+          <VeeField
+            @change="changeImg3"
+            v-model="file3"
+            type="file"
+            class="hidden"
+            name="file3"
+            id="resume3"
+          />
+
+          <div
+            @click="
+              file4 = '';
+              fileToShow4 = '';
+            "
+            v-if="fileToShow4"
+            class="px-4 cursor-pointer py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
+          >
+            <p class="text-lg font-medium text-three3">{{ file4.name }}</p>
+            <p
+              class="text-lg cursor-pointer text-seven2"
+              @click="
+                file4 = '';
+                fileToShow4 = '';
+              "
+            >
+              x
+            </p>
+          </div>
+          <label
+            v-else
+            class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            for="resume4"
+          >
+            <div
+              v-auto-animate
+              class="flex-col flex py-4 items-center justify-center gap-4"
+            >
+              <v-lazy-image :src="icon" alt="test" />
+              <div class="space-y-2">
+                <p class="text-base text-center font-medium text-black">
+                  {{ $t("File Uploader") }}
+                </p>
+                <p
+                  class="text-sevenE max-w-[100px] mx-auto text-center text-base"
+                >
+                  {{ $t("Drag & Drop files here") }}
+                </p>
+              </div>
+            </div>
+          </label>
+          <VeeField
+            @change="changeImg4"
+            v-model="file4"
+            type="file"
+            class="hidden"
+            name="file4"
+            id="resume4"
+          />
+
+          <div
+            @click="
+              file5 = '';
+              fileToShow5 = '';
+            "
+            v-if="fileToShow5"
+            class="px-4 cursor-pointer py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
+          >
+            <p class="text-lg font-medium text-three3">{{ file5.name }}</p>
+            <p
+              class="text-lg cursor-pointer text-seven2"
+              @click="
+                file5 = '';
+                fileToShow5 = '';
+              "
+            >
+              x
+            </p>
+          </div>
+          <label
+            v-else
+            class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            for="resume5"
+          >
+            <div
+              v-auto-animate
+              class="flex-col flex py-4 items-center justify-center gap-4"
+            >
+              <v-lazy-image :src="icon" alt="test" />
+              <div class="space-y-2">
+                <p class="text-base text-center font-medium text-black">
+                  {{ $t("File Uploader") }}
+                </p>
+                <p
+                  class="text-sevenE max-w-[100px] mx-auto text-center text-base"
+                >
+                  {{ $t("Drag & Drop files here") }}
+                </p>
+              </div>
+            </div>
+          </label>
+          <VeeField
+            @change="changeImg5"
+            v-model="file5"
+            type="file"
+            class="hidden"
+            name="file5"
+            id="resume5"
+          />
+
+          <div
+            v-if="fileToShow6"
+            @click="
+              file6 = '';
+              fileToShow6 = '';
+            "
+            class="px-4 cursor-pointer py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
+          >
+            <p class="text-lg font-medium text-three3">{{ file6.name }}</p>
+            <p
+              class="text-lg cursor-pointer text-seven2"
+              @click="
+                file6 = '';
+                fileToShow6 = '';
+              "
+            >
+              x
+            </p>
+          </div>
+          <label
+            v-else
+            class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            for="resume6"
+          >
+            <div
+              v-auto-animate
+              class="flex-col flex py-4 items-center justify-center gap-4"
+            >
+              <v-lazy-image :src="icon" alt="test" />
+              <div class="space-y-2">
+                <p class="text-base text-center font-medium text-black">
+                  {{ $t("File Uploader") }}
+                </p>
+                <p
+                  class="text-sevenE max-w-[100px] mx-auto text-center text-base"
+                >
+                  {{ $t("Drag & Drop files here") }}
+                </p>
+              </div>
+            </div>
+          </label>
+          <VeeField
+            @change="changeImg6"
+            v-model="file6"
+            type="file"
+            class="hidden"
+            name="file6"
+            id="resume6"
+          />
+
+          <div
+            v-if="fileToShow7"
+            @click="
+              file7 = '';
+              fileToShow7 = '';
+            "
+            class="px-4 cursor-pointer py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
+          >
+            <p class="text-lg font-medium text-three3">{{ file7.name }}</p>
+            <p
+              class="text-lg cursor-pointer text-seven2"
+              @click="
+                file7 = '';
+                fileToShow7 = '';
+              "
+            >
+              x
+            </p>
+          </div>
+          <label
+            v-else
+            class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            for="resume7"
+          >
+            <div
+              v-auto-animate
+              class="flex-col flex py-4 items-center justify-center gap-4"
+            >
+              <v-lazy-image :src="icon" alt="test" />
+              <div class="space-y-2">
+                <p class="text-base text-center font-medium text-black">
+                  {{ $t("File Uploader") }}
+                </p>
+                <p
+                  class="text-sevenE max-w-[100px] mx-auto text-center text-base"
+                >
+                  {{ $t("Drag & Drop files here") }}
+                </p>
+              </div>
+            </div>
+          </label>
+          <VeeField
+            @change="changeImg7"
+            v-model="file7"
+            type="file"
+            class="hidden"
+            name="file7"
+            id="resume7"
+          />
+        </div>
+
         <label
           class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
           for="resume2"
@@ -795,7 +1022,9 @@
                 >
               </p>
               <p class="text-sevenE text-base">
-                {{ $t("Drag & Drop or choose files from computer") }}
+                {{
+                  $t("Drag & Drop or choose files from computer up to 5 files")
+                }}
               </p>
             </div>
           </div>
@@ -814,7 +1043,7 @@
             v-for="file in fileToShow2"
             class="px-4 py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
           >
-            <p class="text-lg font-medium text-three3">{{ file }}</p>
+            <p class="text-lg font-medium text-three3">{{ file.name }}</p>
             <p
               class="text-lg cursor-pointer text-seven2"
               @click="fileToShow2 = fileToShow2.filter((f) => f !== file)"
@@ -830,7 +1059,7 @@
           data-aos-easing="ease-out-cubic"
           data-aos-delay="200"
           :disabled="isSubmitting"
-          class="block w-full bg-three3 shadow-lg hover:shadow-3xl text-white capitalize py-3 px-5 rounded-lg hover:bg-zero3 transition-all duration-300"
+          class="block w-full bg-three3 shadow-lg hover:shadow-3xl text-white capitalize py-3 px-5 rounded-lg hover:bg-zero3 transition-all duration-500"
           type="submit"
         >
           {{ $t("Send message") }}
@@ -947,7 +1176,7 @@ const handleSkills = (event) => {
   console.log(Skills.value, event);
   if (SkillsToAdd.value.findIndex((skill) => skill === Skills.value) !== -1) {
     toast.add({
-      title: $t("Value Already Exists"),
+      title: t("Value Already Exists"),
       type: "error",
       icon: "i-icon-park-outline-error",
       color: "red",
@@ -996,7 +1225,18 @@ const removeQualifications = (skillToRemove) => {
 };
 
 const file = ref();
+const file3 = ref();
+const file4 = ref();
+const file5 = ref();
+const file6 = ref();
+const file7 = ref();
+
 const fileToShow = ref();
+const fileToShow3 = ref();
+const fileToShow4 = ref();
+const fileToShow5 = ref();
+const fileToShow6 = ref();
+const fileToShow7 = ref();
 const fileToShow2 = ref([]);
 const file2 = ref([]);
 const changeImg = (event) => {
@@ -1005,22 +1245,55 @@ const changeImg = (event) => {
     fileToShow.value = file.name;
   }
 };
+const changeImg3 = (event) => {
+  const file = event.target.files[0];
+  if (file) {
+    console.log(file);
+    fileToShow3.value = file3;
+  }
+};
+const changeImg4 = (event) => {
+  const file = event.target.files[0];
+  if (file) {
+    fileToShow4.value = file4;
+  }
+};
+const changeImg5 = (event) => {
+  const file = event.target.files[0];
+  if (file) {
+    fileToShow5.value = file5;
+  }
+};
+const changeImg6 = (event) => {
+  const file = event.target.files[0];
+  if (file) {
+    fileToShow6.value = file6;
+  }
+};
+const changeImg7 = (event) => {
+  const file = event.target.files[0];
+  if (file) {
+    fileToShow7.value = file7;
+  }
+};
+
 const changeImg2 = (event) => {
   const file = event.target.files;
   const test = event.target.files[0];
   if (test) {
     if (file.length > 5) {
       toast.add({
-        title: $t("can add up to 5 files"),
+        title: t("can add up to 5 files"),
         type: "error",
         icon: "i-icon-park-outline-error",
         color: "red",
       });
       return;
     }
-    file.forEach((f) => {
-      fileToShow2.value.push(f.name);
-    });
+    for (let i = 0; i < file.length; i++) {
+      fileToShow2.value.push(file[i]);
+      console.log(fileToShow2.value);
+    }
   }
 };
 </script>

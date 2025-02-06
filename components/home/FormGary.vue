@@ -404,9 +404,26 @@
           class="inline-block font-medium text-three3 hover:opacity-50 transition-all duration-300"
           external
           aria-label="link"
-          :to="`mailto:info@isp.com`"
+          :to="`mailto:info@idealstores.com.sa`"
           target="_balck"
-          >info@isp.com</NuxtLink
+          >info@idealstores.com.sa</NuxtLink
+        >
+      </div>
+      <div
+        data-aos="fade-down"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="200"
+        class="mx-0 self-start text-six6 font-normal text-lg md:text-xl"
+      >
+        {{ $t("For Customer Support") }}:
+        <NuxtLink
+          class="inline-block font-normal text-xl text-three3 hover:opacity-50 transition-all duration-300"
+          external
+          aria-label="link"
+          :to="`tel:+966563347296`"
+          target="_balck"
+          >+966 56 334 7296</NuxtLink
         >
       </div>
     </VeeForm>

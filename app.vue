@@ -6,6 +6,16 @@
     <NuxtLayout>
       <NuxtPage />
     </NuxtLayout>
+    <LazyUNotifications
+      class="text-gray-50"
+      :class="'top-0 right-0'"
+      :timeout="0"
+      color="#111827"
+    >
+      <template #title="{ title }">
+        <span v-html="title" />
+      </template>
+    </LazyUNotifications>
   </main>
 </template>
 

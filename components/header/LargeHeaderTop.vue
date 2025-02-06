@@ -5,21 +5,23 @@
     <div class="flex items-center gap-2 xl:gap-4">
       <NuxtLink
         external
+        target="_blank"
         aria-labe="link"
-        :to="`tel:+966 05562423`"
+        :to="`tel:+966563347296`"
         class="flex items-center gap-1 text-white"
       >
         <Icon name="material-symbols:call" size="1.5rem" />
-        <p class="text-base font-medium">+966 05562423</p>
+        <p class="text-base font-medium">+966 56 334 7296</p>
       </NuxtLink>
       <NuxtLink
         external
-        :to="`mailto:info@company.com`"
+        target="_blank"
+        :to="`mailto:info@idealstores.com.sa`"
         aria-label="link"
         class="flex items-center gap-1 text-white px-2 xl:px-4 border-x border-x-white"
       >
         <Icon name="material-symbols:mail" size="1.5rem" />
-        <p class="text-base font-medium">info@company.com</p>
+        <p class="text-base font-medium">info@idealstores.com.sa</p>
       </NuxtLink>
       <div class="relative hidden xl:flex items-center gap-1">
         <div class="flex cursor-pointer items-center gap-1 text-white">

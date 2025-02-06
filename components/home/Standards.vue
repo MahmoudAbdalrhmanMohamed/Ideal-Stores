@@ -40,7 +40,7 @@
           class="grid w-fit h-fit mx-auto place-items-center place-content-center p-2 border-8 border-f0f bg-e6 rounded-full"
         >
           <Icon
-            size="1.5rem"
+            size="2rem"
             class="text-three3"
             name="solar:info-circle-outline"
           />
@@ -63,7 +63,7 @@
         <div
           class="grid w-fit h-fit mx-auto place-items-center place-content-center p-2 border-8 border-f0f bg-e6 rounded-full"
         >
-          <Icon size="1.5rem" class="text-three3" name="iconoir:flash" />
+          <Icon size="2rem" class="text-three3" name="iconoir:flash" />
         </div>
         <p class="text-one0 text-lg font-medium text-center capitalize py-4">
           {{ $t("Operational Excellence") }}
@@ -82,7 +82,7 @@
         <div
           class="grid w-fit h-fit mx-auto place-items-center place-content-center p-2 border-8 border-f0f bg-e6 rounded-full"
         >
-          <Icon size="1.5rem" class="text-three3" name="ic:sharp-tag-faces" />
+          <Icon size="2rem" class="text-three3" name="ic:sharp-tag-faces" />
         </div>
         <p class="text-one0 text-lg font-medium text-center capitalize py-4">
           {{ $t("Customer-Centric Processes") }}
@@ -121,7 +121,7 @@
           class="grid w-fit h-fit mx-auto place-items-center place-content-center p-2 border-8 border-f0f bg-e6 rounded-full"
         >
           <Icon
-            size="1.5rem"
+            size="2rem"
             class="text-three3"
             name="lucide-lab:flower-lotus"
           />

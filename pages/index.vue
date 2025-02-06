@@ -9,6 +9,7 @@
     <LazyHomeProducts />
     <LazyHomeGallery />
     <LazyHomeForm />
+    
   </div>
 </template>
 <script setup>

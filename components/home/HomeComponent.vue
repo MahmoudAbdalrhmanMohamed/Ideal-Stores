@@ -12,7 +12,30 @@
     <div
       class="test w-full h-full object-cover -z-10 absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2"
     ></div>
-
+    <div
+      :class="locale === 'en' ? 'right-8' : 'left-8'"
+      class="absolute bottom-20 md:bottom-40 space-y-4 text-white"
+    >
+      <Icon name="gg:mouse" size="2rem" />
+      <p class="font-medium text-base">{{ $t("scroll down") }}</p>
+    </div>
+    <NuxtLink
+      :to="`tel:+966563347296`"
+      external
+      traget="_blank"
+      aria-label="link"
+      :class="locale === 'en' ? 'right-12' : 'left-12'"
+      class="fixed w-[41px] h-[41px] md:w-[82px] md:h-[82px] bottom-8 md:bottom-16 z-10 space-y-4"
+    >
+      <video
+        :src="whatsapp"
+        autoplay
+        muted
+        playsinline
+        loop
+        preload="auto"
+      ></video>
+    </NuxtLink>
     <div
       class="containerClass flex flex-col items-center md:items-start justify-center md:justify-end md:pb-12 w-full h-full"
     >
@@ -40,18 +63,27 @@
         {{ $t("innovative healthcare solutions across the MENA region.") }}
       </h1>
 
-      <NuxtLink
-        :to="localePath('/contact-us')"
-        class="bg-zero3 hover:bg-transparent border border-zero3 hover:border-white transition-all duration-300 hover:text-white rounded py-4 px-6 md:px-8"
-      >
-        {{ $t("herocontactUs") }}
-      </NuxtLink>
+      <div class="flex md:flex-row flex-col items-center gap-4">
+        <NuxtLink
+          :to="localePath('/contact-us')"
+          class="bg-zero3 hover:bg-transparent font-medium border text-zero0 border-zero3 hover:border-white transition-all duration-300 hover:text-white rounded py-4 px-6 md:px-8"
+        >
+          {{ $t("herocontactUs") }}
+        </NuxtLink>
+        <NuxtLink
+          :to="localePath('/contact-us')"
+          class="bg-two5/[65%] hover:bg-transparent font-medium text-zero3 border border-zero3 hover:border-white transition-all duration-300 hover:text-white rounded py-4 px-6 md:px-8"
+        >
+          {{ $t("Invest With Us") }}
+        </NuxtLink>
+      </div>
     </div>
   </section>
 </template>
 
 <script setup>
 import home from "@/assets/home.webm";
+import whatsapp from "@/assets/whatsapp.webm";
 
 useHead({
   link: [
@@ -60,6 +92,13 @@ useHead({
       fetchpriority: "high",
       as: "video",
       href: home,
+      type: "video/webm",
+    },
+    {
+      rel: "preload",
+      fetchpriority: "high",
+      as: "video",
+      href: whatsapp,
       type: "video/webm",
     },
   ],

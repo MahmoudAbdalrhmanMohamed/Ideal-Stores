@@ -24,6 +24,75 @@
       v-slot="{ isSubmitting }"
       class="flex flex-col items-center mx-auto my-8 justify-center w-full gap-4 lg:gap-6 lg:max-w-[730px]"
     >
+
+    <div
+        class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
+      >
+        <div
+          data-aos="fade-right"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          v-auto-animate
+          class="w-full space-y-2"
+        >
+          <label
+            data-aos="fade-right"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            for="Suffix"
+            class="text-three4 text-sm font-medium capitalize"
+            >{{ $t("Suffix") }}</label
+          >
+          <VeeField
+            rules="required"
+            id="Suffix"
+            v-slot="{ field }"
+            name="Suffix"
+          >
+            <USelectMenu
+              v-bind="field"
+              class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
+              searchable
+              :placeholder="$t('Mr')"
+              :popper="{ placement: 'bottom' }"
+              size="xl"
+              :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
+              v-model="selectedSuffixes"
+              :options="Suffixes"
+            />
+          </VeeField>
+          <VeeErrorMessage name="Suffix" class="text-red-600 text-lg" />
+        </div>
+
+        <div v-auto-animate class="w-full space-y-2">
+          <label
+            data-aos="fade-up"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            for="Position"
+            class="text-three4 text-sm font-medium capitalize"
+            >{{ $t("Position") }}</label
+          >
+          <VeeField
+            data-aos="fade-down"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            :placeholder="$t('Position')"
+            rules="required|alphaSpaces|min:4|max:50"
+            name="Position"
+            id="Position"
+            type="text"
+            class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+          />
+          <VeeErrorMessage name="Position" class="text-red-600 text-lg" />
+        </div>
+      </div>
+
+
       <div
         class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
       >
@@ -77,71 +146,30 @@
         </div>
       </div>
 
-      <div
-        class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
-      >
-        <div
-          data-aos="fade-right"
+      
+      <div v-auto-animate class="w-full space-y-2">
+        <label
+          data-aos="fade-up"
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
-          data-aos-delay="100"
-          v-auto-animate
-          class="w-full space-y-2"
+          data-aos-delay="200"
+          for="Company"
+          class="text-three4 text-sm font-medium capitalize"
+          >{{ $t("Company") }}</label
         >
-          <label
-            data-aos="fade-right"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            for="Suffix"
-            class="text-three4 text-sm font-medium capitalize"
-            >{{ $t("Suffix") }}</label
-          >
-          <VeeField
-            rules="required"
-            id="Suffix"
-            v-slot="{ field }"
-            name="Suffix"
-          >
-            <USelectMenu
-              v-bind="field"
-              class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
-              searchable
-              :placeholder="$t('Mr')"
-              :popper="{ placement: 'bottom' }"
-              size="xl"
-              :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
-              v-model="selectedSuffixes"
-              :options="Suffixes"
-            />
-          </VeeField>
-          <VeeErrorMessage name="Suffix" class="text-red-600 text-lg" />
-        </div>
-
-        <div v-auto-animate class="w-full space-y-2">
-          <label
-            data-aos="fade-up"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            for="Company"
-            class="text-three4 text-sm font-medium capitalize"
-            >{{ $t("Company") }}</label
-          >
-          <VeeField
-            data-aos="fade-down"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            :placeholder="$t('Company')"
-            rules="required|alphaSpaces|min:4|max:50"
-            name="Company"
-            id="Company"
-            type="text"
-            class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
-          />
-          <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
-        </div>
+        <VeeField
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
+          :placeholder="$t('Company')"
+          rules="required|alphaSpaces|min:4|max:50"
+          name="Company"
+          id="Company"
+          type="text"
+          class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+        />
+        <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
       </div>
 
       <div v-auto-animate class="w-full space-y-2">

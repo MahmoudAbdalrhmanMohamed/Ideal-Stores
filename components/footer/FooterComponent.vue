@@ -22,7 +22,7 @@
             <p class="text-white text-xl font-bold tracking-[-1%] text-nowrap">
               Ideal Stores
             </p>
-            <p class="text-white text-xs font-[300] tracking-[-1%]">
+            <p class="text-white font-[300] text-xs tracking-[-1%]">
               Pharmaceutical<br />& medical co.
             </p>
           </div>
@@ -36,30 +36,30 @@
             <NuxtLink
               external
               aria-labe="link"
-              :to="`tel:+966 05562423`"
-              class="flex items-center gap-1 text-fiveb transition-all duration-300 hover:opacity-50 font-[300] text-base"
+              :to="`tel:+966563347296`"
+              class="flex items-center gap-1 text-seven7 transition-all duration-300 hover:opacity-50 font-[300] text-base"
             >
               <Icon name="material-symbols:call" size="1.5rem" />
-              <p class="text-base font-medium">+966 05562423</p>
+              <p class="text-base font-[300]">+966 56 334 7296</p>
             </NuxtLink>
             <NuxtLink
               external
               aria-labe="link"
-              :to="`tel:+20 1022602686`"
-              class="flex items-center gap-1 text-fiveb transition-all duration-300 hover:opacity-50 font-[300] text-base"
+              :to="`tel:+201010641600`"
+              class="flex items-center gap-1 text-seven7 font-[300] transition-all duration-300 hover:opacity-50 text-base"
             >
               <Icon name="material-symbols:call" size="1.5rem" />
-              <p class="text-base font-medium">+20 1022602686</p>
+              <p class="text-base font-[300]">+20 1010 64 1600</p>
             </NuxtLink>
 
             <NuxtLink
               external
-              :to="`mailto:info@company.com`"
+              :to="`mailto:info@idealstores.com.sa`"
               aria-label="link"
-              class="flex items-center gap-1 text-fiveb transition-all duration-300 hover:opacity-50 font-[300] text-base"
+              class="flex items-center gap-1 text-seven7 font-[300] transition-all duration-300 hover:opacity-50 text-base"
             >
               <Icon name="material-symbols:mail" size="1.5rem" />
-              <p class="text-base font-medium">info@company.com</p>
+              <p class="text-base font-[300]">info@idealstores.com.sa</p>
             </NuxtLink>
           </div>
         </div>
@@ -69,17 +69,17 @@
           </p>
           <div class="mt-4 md:mt-6 space-y-4">
             <div
-              class="text-fiveb transition-all duration-300 hover:opacity-50 font-[300] text-base"
+              class="text-seven7 font-[300] transition-all duration-300 hover:opacity-50 text-base"
             >
               {{ $t("Saudi Arabia") }}
             </div>
             <div
-              class="text-fiveb transition-all duration-300 hover:opacity-50 font-[300] text-base"
+              class="text-seven7 font-[300] transition-all duration-300 hover:opacity-50 text-base"
             >
               {{ $t("United Arab Emirates") }}
             </div>
             <div
-              class="text-fiveb transition-all duration-300 hover:opacity-50 font-[300] text-base"
+              class="text-seven7 font-[300] transition-all duration-300 hover:opacity-50 text-base"
             >
               {{ $t("Egypt") }}
             </div>
@@ -92,31 +92,31 @@
           <div class="mt-4 md:mt-6 space-y-4">
             <NuxtLink
               :to="localePath('/about-us')"
-              class="text-fiveb transition-all duration-300 block hover:opacity-50 font-[300] text-base"
+              class="text-seven7 transition-all duration-300 block hover:opacity-50 font-[300] text-base"
             >
               {{ $t("footer.aboutUs") }}
             </NuxtLink>
             <NuxtLink
               :to="localePath('/products')"
-              class="text-fiveb transition-all duration-300 block hover:opacity-50 font-[300] text-base"
+              class="text-seven7 transition-all duration-300 block hover:opacity-50 font-[300] text-base"
             >
               {{ $t("products") }}
             </NuxtLink>
             <NuxtLink
               :to="localePath('/partners')"
-              class="text-fiveb transition-all duration-300 block hover:opacity-50 font-[300] text-base"
+              class="text-seven7 font-[300] transition-all duration-300 block hover:opacity-50 text-base"
             >
               {{ $t("partners") }}
             </NuxtLink>
             <NuxtLink
               :to="localePath('/partners')"
-              class="text-fiveb transition-all duration-300 block hover:opacity-50 font-[300] text-base"
+              class="text-seven7 font-[300] transition-all duration-300 block hover:opacity-50 text-base"
             >
               {{ $t("clients") }}
             </NuxtLink>
             <NuxtLink
               :to="localePath('/contact-us')"
-              class="text-fiveb transition-all duration-300 block hover:opacity-50 font-[300] text-base"
+              class="text-seven7 font-[300] transition-all duration-300 block hover:opacity-50 text-base"
             >
               {{ $t("footer.contactUs") }}
             </NuxtLink>
@@ -129,7 +129,7 @@
         <div
           class="items-center flex gap-4 justify-center flex-col sm:flex-row sm:justify-between"
         >
-          <div class="flex items-center gap-1 text-white">
+          <div class="flex items-center gap-1 text-white font-[300]">
             <Icon
               name="mdi:facebook-box"
               size="1.5rem"
