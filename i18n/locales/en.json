@@ -608,29 +608,34 @@
 
   "seoMega": {
     "home": {
-      "title": "Innovating Healthcare Solutions | Ideal Stores",
+      "title": "Innovating Healthcare Solutions - Ideal Stores",
       "description": "Ideal Stores is a trusted provider of pharmaceuticals, medical supplies, and innovative healthcare solutions across Saudi Arabia, Egypt, and the UAE.",
       "ogImageAlt": "Ideal Stores - Innovating Healthcare"
     },
     "about": {
-      "title": "About Us | Pioneering the Future of Healthcare",
+      "title": "About Us - Pioneering the Future of Healthcare",
       "description": "Founded in 2018, Ideal Stores is committed to revolutionizing healthcare in the MENA region through innovation and excellence."
     },
     "products": {
-      "title": "Trusted Medical Supplies | Ideal Stores",
+      "title": "Trusted Medical Supplies - Ideal Stores",
       "description": "Discover our range of high-quality medical supplies, trusted by professionals across the MENA region."
     },
     "gallery": {
-      "title": "Discover Our Gallery | Ideal Stores",
+      "title": "Discover Our Gallery - Ideal Stores",
       "description": "Explore our gallery of pharmaceutical supplies and medical solutions, curated for quality and reliability."
     },
     "contact": {
-      "title": "Contact Us | Ideal Stores",
+      "title": "Contact Us - Ideal Stores",
       "description": "Get in touch with our friendly team for inquiries, partnerships, or support."
     },
     "careers": {
-      "title": "Careers | Ideal Stores",
+      "title": "Careers - Ideal Stores",
       "description": "Get in touch with our friendly team for working, jobs, or career."
+    },
+    "invest": {
+      "title": "Invest With Us - Ideal Stores",
+      "description": "Explore investment opportunities with Ideal Stores and join us in advancing innovative healthcare solutions. Partner with us to drive better patient care and medical advancements.",
+      "ogImageAlt": "Invest With Us - Ideal Stores"
     }
   },
   "altText": {

@@ -841,22 +841,22 @@ const toggleDropdown = () => {
 
 const { t, locale } = useI18n();
 useSeoMeta({
-  title: t("seoMega.careers.title"), // Dynamically set based on language
-  description: t("seoMega.careers.description"), // Dynamically set based on language
-  ogTitle: t("seoMega.careers.title"),
-  ogDescription: t("seoMega.careers.description"),
-  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}/careers`,
-  ogImage: "https://medical-lake-pi.vercel.app/logo.png",
+  title: t("seoMega.invest.title"), // Dynamically set based on language
+  description: t("seoMega.invest.description"), // Dynamically set based on language
+  ogTitle: t("seoMega.invest.title"),
+  ogDescription: t("seoMega.invest.description"),
+  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}/invest-with-us`,
+  ogImage: "https://medical-lake-pi.vercel.app/logo.webp",
   ogImageAlt: t("altText.logo"),
-  ogSiteName: t("seoMega.careers.title"),
+  ogSiteName: t("seoMega.invest.title"),
   ogType: "website",
-  ogImageType: "image/png",
-  ogImageUrl: "https://medical-lake-pi.vercel.app/logo.png",
+  ogImageType: "image/webp",
+  ogImageUrl: "https://medical-lake-pi.vercel.app/logo.webp",
   ogLocale: locale.value,
   ogLocaleAlternate: locale.value === "en" ? "ar" : "en", // Alternate language
-  twitterTitle: t("seoMega.careers.title"),
-  twitterDescription: t("seoMega.careers.description"),
-  twitterImage: "https://medical-lake-pi.vercel.app/logo.png",
+  twitterTitle: t("seoMega.invest.title"),
+  twitterDescription: t("seoMega.invest.description"),
+  twitterImage: "https://medical-lake-pi.vercel.app/logo.webp",
   twitterCard: "summary",
   fbAppId: "123456789",
 });
