@@ -782,17 +782,19 @@
         <transition-group
           name="fade"
           tag="div"
+          mode="out-in"
           v-auto-animate
           class="flex flex-wrap items-center gap-4"
         >
           <label
+            key="resume3"
             ref="dropDownZone3"
             v-auto-animate
-            class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            class="min-w-[140px] min-h-[160px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3"
             for="resume3"
           >
             <div
-              class="relative grid place-items-center w-full h-full"
+              class="relative grid place-items-center place-content-center w-full h-[160px]"
               v-if="fileToShow3"
             >
               <button
@@ -801,7 +803,7 @@
                   fileToShow3 = '';
                 "
                 type="button"
-                class="absolute left-0 top-0 bg-red-500 text-white rounded-full p-2 w-[30px] place-items-center place-content-center grid h-[30px]"
+                class="absolute left-0 top-0 bg-red-500 text-white rounded-full w-[20px] h-[20px] place-items-center place-content-center grid"
               >
                 x
               </button>
@@ -813,7 +815,7 @@
             <div
               v-else
               v-auto-animate
-              class="flex-col flex py-4 items-center justify-center gap-4"
+              class="flex-col px-4 py-7 flex items-center justify-center gap-4"
             >
               <v-lazy-image :src="icon" alt="test" />
               <div class="space-y-2">
@@ -829,6 +831,7 @@
             </div>
           </label>
           <VeeField
+            key="resumeField"
             @change="changeImg3"
             v-model="file3"
             type="file"
@@ -838,6 +841,7 @@
           />
 
           <label
+            key="resumeField4"
             ref="dropDownZone4"
             v-if="fileToShow3"
             v-auto-animate
@@ -882,6 +886,7 @@
             </div>
           </label>
           <VeeField
+            key="resumeField"
             @change="changeImg4"
             v-model="file4"
             type="file"
@@ -891,6 +896,7 @@
           />
 
           <label
+            key="resumeField5"
             ref="dropDownZone5"
             v-if="fileToShow3 && fileToShow4"
             v-auto-animate
@@ -935,6 +941,7 @@
             </div>
           </label>
           <VeeField
+            key="resumeField5"
             @change="changeImg5"
             v-model="file5"
             type="file"
@@ -944,6 +951,7 @@
           />
 
           <label
+            key="resumeField6"
             ref="dropDownZone6"
             v-if="fileToShow5 && fileToShow3 && fileToShow4"
             v-auto-animate
@@ -988,6 +996,7 @@
             </div>
           </label>
           <VeeField
+            key="resumeField6"
             @change="changeImg6"
             v-model="file6"
             type="file"
@@ -997,6 +1006,7 @@
           />
 
           <label
+            key="resumeField7"
             ref="dropDownZone7"
             v-if="fileToShow6 && fileToShow5 && fileToShow3 && fileToShow4"
             v-auto-animate
@@ -1041,6 +1051,7 @@
             </div>
           </label>
           <VeeField
+            key="resumeField7"
             @change="changeImg7"
             v-model="file7"
             type="file"

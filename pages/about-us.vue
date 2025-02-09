@@ -99,14 +99,14 @@
             data-aos-duration="300"
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
-            class="space-y-4 md:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+            class="space-y-2 text-center md:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
           >
             <v-lazy-image
               :src="one1"
               alt="img"
-              class="rounded-t-md object-cover w-full md:w-[405px] md:h-[296px]"
+              class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
             />
-            <div class="space-y-2">
+            <div class="space-y-1 text-center">
               <p class="text-one0 font-semibold text-xl md:text-2xl">
                 Dr. Ahmed Kamel
               </p>
@@ -117,25 +117,25 @@
             <p class="text-six6 font-[400] text-sm md:text-base">
               {{ $t("desabout") }}
             </p>
-            <v-lazy-image
+            <!-- <v-lazy-image
               :src="four"
               alt="img"
               class="object-cover rounded-bl-lg"
-            />
+            /> -->
           </div>
           <div
             data-aos="fade-up"
             data-aos-duration="300"
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
-            class="space-y-4 md:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+            class="space-y-2 text-center md:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
           >
             <v-lazy-image
               :src="two2"
               alt="img"
-              class="rounded-t-md object-cover w-full md:w-[405px] md:h-[296px]"
+              class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
             />
-            <div class="space-y-2">
+            <div class="space-y-1 text-center">
               <p class="text-one0 font-semibold text-xl md:text-2xl">
                 Dr. Ema Watson
               </p>
@@ -146,25 +146,25 @@
             <p class="text-six6 font-[400] text-sm md:text-base">
               {{ $t("desabout") }}
             </p>
-            <v-lazy-image
+            <!-- <v-lazy-image
               :src="four"
               alt="img"
               class="object-cover rounded-bl-lg"
-            />
+            /> -->
           </div>
           <div
             data-aos="fade-left"
             data-aos-duration="300"
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
-            class="space-y-4 md:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+            class="space-y-2 text-center md:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
           >
             <v-lazy-image
               :src="three3"
               alt="img"
-              class="rounded-t-md object-cover w-full md:w-[405px] md:h-[296px]"
+              class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
             />
-            <div class="space-y-2">
+            <div class="space-y-1 text-center">
               <p class="text-one0 font-semibold text-xl md:text-2xl">
                 Dr. Ahmed Kamel
               </p>
@@ -175,11 +175,11 @@
             <p class="text-six6 font-[400] text-sm md:text-base">
               {{ $t("desabout") }}
             </p>
-            <v-lazy-image
+            <!-- <v-lazy-image
               :src="four"
               alt="img"
               class="object-cover rounded-bl-lg"
-            />
+            /> -->
           </div>
         </div>
       </div>
