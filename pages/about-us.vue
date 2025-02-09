@@ -92,7 +92,7 @@
         </p>
 
         <div
-          class="flex flex-warp flex-col md:flex-row justify-center items-center gap-4 md:gap-6"
+          class="flex flex-warp flex-col md:flex-row justify-center gap-4 md:gap-6"
         >
           <div
             data-aos="fade-down"
@@ -108,10 +108,10 @@
             />
             <div class="space-y-1 text-center">
               <p class="text-one0 font-semibold text-xl md:text-2xl">
-                Dr. Ahmed Kamel
+                Dr. Kamel Deraz
               </p>
               <p class="text-three3 font-medium text-lg md:text-xl">
-                {{ $t("Founder & CEO") }}
+                {{ $t("Director General") }}
               </p>
             </div>
             <p class="text-six6 font-[400] text-sm md:text-base">
@@ -137,14 +137,14 @@
             />
             <div class="space-y-1 text-center">
               <p class="text-one0 font-semibold text-xl md:text-2xl">
-                Dr. Ema Watson
+                Dr. Kamel Deraz
               </p>
               <p class="text-three3 font-medium text-lg md:text-xl">
-                {{ $t("Founder & CEO") }}
+                {{ $t("Director General") }}
               </p>
             </div>
             <p class="text-six6 font-[400] text-sm md:text-base">
-              {{ $t("desabout") }}
+              {{ $t("KamalDes") }}
             </p>
             <!-- <v-lazy-image
               :src="four"
