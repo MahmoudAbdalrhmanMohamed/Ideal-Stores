@@ -20,9 +20,9 @@
       <p class="font-medium text-base">{{ $t("scroll down") }}</p>
     </div>
     <NuxtLink
-      :to="`tel:+966563347296`"
+      :to="`https://wa.me/966563347296`"
       external
-      traget="_blank"
+      target="_blank"
       aria-label="link"
       :class="locale === 'en' ? 'right-12' : 'left-12'"
       class="fixed w-[41px] h-[41px] md:w-[82px] md:h-[82px] bottom-8 md:bottom-16 z-[200] space-y-4"
