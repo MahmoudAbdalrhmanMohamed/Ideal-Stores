@@ -28,6 +28,7 @@ export default defineNuxtConfig({
     "@nuxt/icon",
     "@nuxt/ui",
     "nuxt-aos",
+    "@vueuse/nuxt",
   ],
 
   devServer: {

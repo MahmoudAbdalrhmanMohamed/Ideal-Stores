@@ -71,7 +71,7 @@
           {{ $t("herocontactUs") }}
         </NuxtLink>
         <NuxtLink
-          :to="localePath('/contact-us')"
+          :to="localePath('/invest-with-us')"
           class="bg-two5/[65%] hover:bg-transparent font-medium text-zero3 border border-zero3 hover:border-white transition-all duration-300 hover:text-white rounded py-4 px-6 md:px-8"
         >
           {{ $t("Invest With Us") }}

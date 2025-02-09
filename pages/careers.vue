@@ -721,6 +721,7 @@
         </div>
 
         <label
+          ref="dropDownZone"
           class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
           for="resume"
         >
@@ -785,6 +786,7 @@
           class="flex flex-wrap items-center gap-4"
         >
           <label
+            ref="dropDownZone3"
             v-auto-animate
             class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
             for="resume3"
@@ -836,6 +838,7 @@
           />
 
           <label
+            ref="dropDownZone4"
             v-if="fileToShow3"
             v-auto-animate
             class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
@@ -888,6 +891,7 @@
           />
 
           <label
+            ref="dropDownZone5"
             v-if="fileToShow3 && fileToShow4"
             v-auto-animate
             class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
@@ -940,6 +944,7 @@
           />
 
           <label
+            ref="dropDownZone6"
             v-if="fileToShow5 && fileToShow3 && fileToShow4"
             v-auto-animate
             class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
@@ -992,6 +997,7 @@
           />
 
           <label
+            ref="dropDownZone7"
             v-if="fileToShow6 && fileToShow5 && fileToShow3 && fileToShow4"
             v-auto-animate
             class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
@@ -1281,6 +1287,20 @@ const changeImg = (event) => {
     fileToShow.value = file.name;
   }
 };
+
+const dropDownZone = ref(null);
+const dropDownZone3 = ref(null);
+const dropDownZone4 = ref(null);
+const dropDownZone5 = ref(null);
+const dropDownZone6 = ref(null);
+const dropDownZone7 = ref(null);
+useDropZone(dropDownZone, (files) => {
+  if (files) {
+    file.value = files[0];
+    fileToShow.value = file.value;
+  }
+});
+
 const changeImg3 = (event) => {
   const file = event.target.files[0];
   if (file) {
@@ -1288,30 +1308,63 @@ const changeImg3 = (event) => {
     fileToShow3.value = file3;
   }
 };
+
+useDropZone(dropDownZone3, (files) => {
+  if (files) {
+    file3.value = files[0];
+    fileToShow3.value = file3.value;
+  }
+});
 const changeImg4 = (event) => {
   const file = event.target.files[0];
   if (file) {
     fileToShow4.value = file4;
   }
 };
+useDropZone(dropDownZone4, (files) => {
+  if (files) {
+    file4.value = files[0];
+    fileToShow4.value = file4.value;
+  }
+});
 const changeImg5 = (event) => {
   const file = event.target.files[0];
   if (file) {
     fileToShow5.value = file5;
   }
 };
+useDropZone(dropDownZone5, (files) => {
+  if (files) {
+    file5.value = files[0];
+    fileToShow5.value = file5.value;
+  }
+});
 const changeImg6 = (event) => {
   const file = event.target.files[0];
   if (file) {
     fileToShow6.value = file6;
   }
 };
+useDropZone(dropDownZone6, (files) => {
+  if (files) {
+    file6.value = files[0];
+    fileToShow6.value = file6.value;
+  }
+});
 const changeImg7 = (event) => {
   const file = event.target.files[0];
   if (file) {
     fileToShow7.value = file7;
   }
 };
+
+useDropZone(dropDownZone7, (files) => {
+  if (files) {
+    console.log(files[0]);
+
+    fileToShow7.value = file7.value;
+  }
+});
 
 const changeImg2 = (event) => {
   const file = event.target.files;
