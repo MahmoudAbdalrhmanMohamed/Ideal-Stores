@@ -243,7 +243,7 @@
         <VeeErrorMessage name="phone" class="text-red-600 text-lg" />
       </div>
 
-      <p class="text-one2 w-full flex text-sm font-medium">
+      <p class="text-one2 -mb-6 w-full flex text-sm font-medium">
         {{ $t("Are you interested in") }}
       </p>
       <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">

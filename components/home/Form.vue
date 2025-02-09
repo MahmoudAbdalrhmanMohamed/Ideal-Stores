@@ -27,73 +27,6 @@
       <div
         class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
       >
-        <div
-          data-aos="fade-right"
-          data-aos-duration="300"
-          data-aos-easing="ease-out-cubic"
-          data-aos-delay="100"
-          v-auto-animate
-          class="w-full relative z-50 space-y-2"
-        >
-          <label
-            data-aos="fade-right"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            for="Suffix"
-            class="text-three4 text-sm font-medium capitalize"
-            >{{ $t("Suffix") }}</label
-          >
-          <VeeField
-            rules="required"
-            id="Suffix"
-            v-slot="{ field }"
-            name="Suffix"
-          >
-            <USelectMenu
-              v-bind="field"
-              class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
-              searchable
-              :placeholder="$t('Mr')"
-              :popper="{ placement: 'bottom' }"
-              size="xl"
-              :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
-              v-model="selectedSuffixes"
-              :options="Suffixes"
-            />
-          </VeeField>
-          <VeeErrorMessage name="Suffix" class="text-red-600 text-lg" />
-        </div>
-
-        <div v-auto-animate class="w-full space-y-2">
-          <label
-            data-aos="fade-up"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            for="Position"
-            class="text-three4 text-sm font-medium capitalize"
-            >{{ $t("Position") }}</label
-          >
-          <VeeField
-            data-aos="fade-down"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            :placeholder="$t('Position')"
-            rules="required|alphaSpaces|min:4|max:50"
-            name="Position"
-            id="Position"
-            type="text"
-            class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
-          />
-          <VeeErrorMessage name="Position" class="text-red-600 text-lg" />
-        </div>
-      </div>
-
-      <div
-        class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
-      >
         <div v-auto-animate class="w-full space-y-2">
           <label
             data-aos="fade-right"
@@ -144,32 +77,74 @@
         </div>
       </div>
 
-      <div v-auto-animate class="w-full space-y-2">
-        <label
-          data-aos="fade-up"
+      <div
+        class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
+      >
+        <div
+          data-aos="fade-right"
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
-          data-aos-delay="200"
-          for="Company"
-          class="text-three4 text-sm font-medium capitalize"
-          >{{ $t("Company") }}</label
+          data-aos-delay="100"
+          v-auto-animate
+          class="w-full relative z-50 space-y-2"
         >
-        <VeeField
-          data-aos="fade-down"
-          data-aos-duration="300"
-          data-aos-easing="ease-out-cubic"
-          data-aos-delay="200"
-          :placeholder="$t('Company')"
-          rules="required|alphaSpaces|min:4|max:50"
-          name="Company"
-          id="Company"
-          type="text"
-          class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
-        />
-        <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
+          <label
+            data-aos="fade-right"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            for="Suffix"
+            class="text-three4 text-sm font-medium capitalize"
+            >{{ $t("Suffix") }}</label
+          >
+          <VeeField
+            rules="required"
+            id="Suffix"
+            v-slot="{ field }"
+            name="Suffix"
+          >
+            <USelectMenu
+              v-bind="field"
+              class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
+              searchable
+              :placeholder="$t('Mr')"
+              :popper="{ placement: 'bottom' }"
+              size="xl"
+              :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
+              v-model="selectedSuffixes"
+              :options="Suffixes"
+            />
+          </VeeField>
+          <VeeErrorMessage name="Suffix" class="text-red-600 text-lg" />
+        </div>
+
+        <div v-auto-animate class="w-full z-0 relative space-y-2">
+          <label
+            data-aos="fade-up"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            for="Company"
+            class="text-three4 z-0 relative text-sm font-medium capitalize"
+            >{{ $t("Company") }}</label
+          >
+          <VeeField
+            data-aos="fade-down"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            :placeholder="$t('Company')"
+            rules="required|alphaSpaces|min:4|max:50"
+            name="Company"
+            id="Company"
+            type="text"
+            class="w-full text-six6 z-0 relative font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+          />
+          <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
+        </div>
       </div>
 
-      <div v-auto-animate class="w-full space-y-2">
+      <div v-auto-animate class="w-full relative z-0 space-y-2">
         <label
           data-aos="fade-left"
           data-aos-duration="300"
@@ -237,7 +212,7 @@
             </button>
             <div
               v-if="isDropdownOpen"
-              class="absolute z-50 mt-1 w-full bg-white border border-d0 shadow-form rounded-lg"
+              class="absolute z-[9999] mt-1 w-full bg-white border border-d0 shadow-form rounded-lg"
             >
               <ul>
                 <li
@@ -268,7 +243,7 @@
         <VeeErrorMessage name="phone" class="text-red-600 text-lg" />
       </div>
 
-      <p class="text-one2 w-full flex text-sm font-medium">
+      <p class="text-one2 w-full -mb-6 flex text-sm font-medium">
         {{ $t("Are you interested in") }}
       </p>
       <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
@@ -412,7 +387,7 @@
         data-aos-easing="ease-out-cubic"
         data-aos-delay="200"
         :disabled="isSubmitting"
-        class="block w-full bg-three3 shadow-lg hover:shadow-3xl text-white capitalize py-3 px-5 rounded-lg hover:bg-zero3 transition-all duration-500"
+        class="block w-full bg-three3 shadow-lg hover:shadow-3xl text-white capitalize py-3 px-5 rounded-lg hover:bg-zero3 transition-all duration-300"
         type="submit"
       >
         {{ $t("Send message") }}
@@ -429,9 +404,26 @@
           class="inline-block font-medium text-three3 hover:opacity-50 transition-all duration-300"
           external
           aria-label="link"
-          :to="`mailto:info@isp.com`"
+          :to="`mailto:info@idealstores.com.sa`"
           target="_balck"
-          >info@isp.com</NuxtLink
+          >info@idealstores.com.sa</NuxtLink
+        >
+      </div>
+      <div
+        data-aos="fade-down"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="200"
+        class="mx-0 self-start text-six6 font-normal text-lg md:text-xl"
+      >
+        {{ $t("For Customer Support") }}:
+        <NuxtLink
+          class="inline-block font-normal text-xl text-three3 hover:opacity-50 transition-all duration-300"
+          external
+          aria-label="link"
+          :to="`tel:+966563347296`"
+          target="_balck"
+          >+966 56 334 7296</NuxtLink
         >
       </div>
     </VeeForm>

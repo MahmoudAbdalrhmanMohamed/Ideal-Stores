@@ -294,7 +294,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="200"
-          class="text-one2 w-full flex text-sm font-medium"
+          class="text-one2 w-full -mb-6 flex text-sm font-medium"
         >
           {{ $t("Areas of Interest") }}
         </p>
@@ -409,7 +409,7 @@
           </label>
         </div>
 
-        <p class="text-one2 w-full flex mt-4 mb-2 text-sm font-medium">
+        <p class="text-one2 w-full flex -mb-6 text-sm font-medium">
           {{ $t("Investment Timeline") }}
         </p>
         <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
@@ -554,7 +554,7 @@
           <VeeErrorMessage name="Healthcare" class="text-red-600 text-lg" />
         </div>
 
-        <p class="text-one2 w-full flex mt-4 mb-2 text-sm font-medium">
+        <p class="text-one2 w-full flex -mb-6 text-sm font-medium">
           {{
             $t("Have you invested in the telecom/healthcare industry before?")
           }}
