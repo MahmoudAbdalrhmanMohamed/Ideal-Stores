@@ -21,7 +21,9 @@
         class="flex items-center gap-1 text-white px-2 xl:px-4 border-x border-x-white"
       >
         <Icon name="material-symbols:mail" size="1.5rem" />
-        <p class="text-base font-medium">info@idealstores.com.sa</p>
+        <p class="text-base font-medium border-b border-b-white">
+          info@idealstores.com.sa
+        </p>
       </NuxtLink>
       <div class="relative hidden xl:flex items-center gap-1">
         <div class="flex cursor-pointer items-center gap-1 text-white">
@@ -74,7 +76,7 @@
             class="w-[40px] h-[30px] object-contain"
             alt="flag"
           />
-          <p class="text-base font-medium">{{ countries[active].name }}</p>
+          <p class="text-base font-medium">{{ $t(countries[active].name) }}</p>
           <Icon name="material-symbols:keyboard-arrow-down" />
         </div>
 
@@ -95,7 +97,7 @@
                   class="w-[30px] h-[20px] object-contain"
                   alt="flag"
                 />
-                <span>{{ country.name }}</span>
+                <span>{{ $t(country.name) }}</span>
               </li>
             </ul>
           </div>
@@ -181,7 +183,7 @@ const { locale } = useI18n();
 const countries = {
   sa: { name: "Saudi Arabia", flag: sa },
   ua: { name: "UAE", flag: ua },
-  eg: { name: "Egypt", flag: eg },
+  eg: { name: "egypt", flag: eg },
 };
 const setActiveCountry = (key) => {
   active.value = key;
