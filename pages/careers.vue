@@ -724,7 +724,21 @@
           class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
           for="resume"
         >
-          <div v-auto-animate class="flex items-center gap-4">
+          <div v-if="fileToShow" class="w-full relative">
+            <button
+              @click="
+                file = '';
+                fileToShow = '';
+              "
+              type="button"
+              :class="locale === 'ar' ? 'left-0' : 'right-0'"
+              class="absolute top-0 bg-red-500 text-white rounded-full p-2 w-[30px] place-items-center place-content-center grid h-[30px]"
+            >
+              x
+            </button>
+            <p class="text-lg font-medium text-three3">{{ file.name }}</p>
+          </div>
+          <div v-else v-auto-animate class="flex items-center gap-4">
             <v-lazy-image :src="icon" alt="test" />
             <div class="space-y-2">
               <p class="text-base font-medium text-black">
@@ -748,13 +762,21 @@
           id="resume"
         />
 
-        <div
+        <!-- <div
           v-if="fileToShow"
           class="px-4 py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
         >
           <p class="text-lg font-medium text-three3">{{ file.name }}</p>
-          <p class="text-lg cursor-pointer text-seven2" @click="file = ''">x</p>
-        </div>
+          <p
+            class="text-lg cursor-pointer text-seven2"
+            @click="
+              file = '';
+              fileToShow = '';
+            "
+          >
+            x
+          </p>
+        </div> -->
 
         <transition-group
           name="fade"
