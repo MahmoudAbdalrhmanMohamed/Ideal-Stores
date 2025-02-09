@@ -756,32 +756,38 @@
           <p class="text-lg cursor-pointer text-seven2" @click="file = ''">x</p>
         </div>
 
-        <div v-auto-animate class="flex flex-wrap xl:flex-nowrap item-center gap-4">
-          <div
-            @click="
-              file3 = '';
-              fileToShow3 = '';
-            "
-            v-if="fileToShow3"
-            class="px-4 cursor-pointer py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
-          >
-            <p class="text-lg font-medium text-three3">{{ file3.name }}</p>
-            <p
-              class="text-lg cursor-pointer text-seven2"
-              @click="
-                file3 = '';
-                fileToShow3 = '';
-              "
-            >
-              x
-            </p>
-          </div>
+        <transition-group
+          name="fade"
+          tag="div"
+          v-auto-animate
+          class="flex flex-wrap items-center gap-4"
+        >
           <label
-            v-else
-            class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            v-auto-animate
+            class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
             for="resume3"
           >
             <div
+              class="relative grid place-items-center w-full h-full"
+              v-if="fileToShow3"
+            >
+              <button
+                @click="
+                  file3 = '';
+                  fileToShow3 = '';
+                "
+                type="button"
+                class="absolute left-0 top-0 bg-red-500 text-white rounded-full p-2 w-[30px] place-items-center place-content-center grid h-[30px]"
+              >
+                x
+              </button>
+
+              <p class="text-base text-center font-medium text-black">
+                {{ file3.name }}
+              </p>
+            </div>
+            <div
+              v-else
               v-auto-animate
               class="flex-col flex py-4 items-center justify-center gap-4"
             >
@@ -807,31 +813,33 @@
             id="resume3"
           />
 
-          <div
-            @click="
-              file4 = '';
-              fileToShow4 = '';
-            "
-            v-if="fileToShow4"
-            class="px-4 cursor-pointer py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
-          >
-            <p class="text-lg font-medium text-three3">{{ file4.name }}</p>
-            <p
-              class="text-lg cursor-pointer text-seven2"
-              @click="
-                file4 = '';
-                fileToShow4 = '';
-              "
-            >
-              x
-            </p>
-          </div>
           <label
-            v-else
-            class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            v-if="fileToShow3"
+            v-auto-animate
+            class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
             for="resume4"
           >
             <div
+              class="relative grid place-items-center w-full h-full"
+              v-if="fileToShow4"
+            >
+              <button
+                @click="
+                  file4 = '';
+                  fileToShow4 = '';
+                "
+                type="button"
+                class="absolute left-0 top-0 bg-red-500 text-white rounded-full p-2 w-[30px] place-items-center place-content-center grid h-[30px]"
+              >
+                x
+              </button>
+
+              <p class="text-base text-center font-medium text-black">
+                {{ file4.name }}
+              </p>
+            </div>
+            <div
+              v-else
               v-auto-animate
               class="flex-col flex py-4 items-center justify-center gap-4"
             >
@@ -857,31 +865,33 @@
             id="resume4"
           />
 
-          <div
-            @click="
-              file5 = '';
-              fileToShow5 = '';
-            "
-            v-if="fileToShow5"
-            class="px-4 cursor-pointer py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
-          >
-            <p class="text-lg font-medium text-three3">{{ file5.name }}</p>
-            <p
-              class="text-lg cursor-pointer text-seven2"
-              @click="
-                file5 = '';
-                fileToShow5 = '';
-              "
-            >
-              x
-            </p>
-          </div>
           <label
-            v-else
-            class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            v-if="fileToShow3 && fileToShow4"
+            v-auto-animate
+            class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
             for="resume5"
           >
             <div
+              class="relative grid place-items-center w-full h-full"
+              v-if="fileToShow5"
+            >
+              <button
+                @click="
+                  file5 = '';
+                  fileToShow5 = '';
+                "
+                type="button"
+                class="absolute left-0 top-0 bg-red-500 text-white rounded-full p-2 w-[30px] place-items-center place-content-center grid h-[30px]"
+              >
+                x
+              </button>
+
+              <p class="text-base text-center font-medium text-black">
+                {{ file5.name }}
+              </p>
+            </div>
+            <div
+              v-else
               v-auto-animate
               class="flex-col flex py-4 items-center justify-center gap-4"
             >
@@ -907,31 +917,33 @@
             id="resume5"
           />
 
-          <div
-            v-if="fileToShow6"
-            @click="
-              file6 = '';
-              fileToShow6 = '';
-            "
-            class="px-4 cursor-pointer py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
-          >
-            <p class="text-lg font-medium text-three3">{{ file6.name }}</p>
-            <p
-              class="text-lg cursor-pointer text-seven2"
-              @click="
-                file6 = '';
-                fileToShow6 = '';
-              "
-            >
-              x
-            </p>
-          </div>
           <label
-            v-else
-            class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            v-if="fileToShow5 && fileToShow3 && fileToShow4"
+            v-auto-animate
+            class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
             for="resume6"
           >
             <div
+              class="relative grid place-items-center w-full h-full"
+              v-if="fileToShow6"
+            >
+              <button
+                @click="
+                  file6 = '';
+                  fileToShow6 = '';
+                "
+                type="button"
+                class="absolute left-0 top-0 bg-red-500 text-white rounded-full p-2 w-[30px] place-items-center place-content-center grid h-[30px]"
+              >
+                x
+              </button>
+
+              <p class="text-base text-center font-medium text-black">
+                {{ file6.name }}
+              </p>
+            </div>
+            <div
+              v-else
               v-auto-animate
               class="flex-col flex py-4 items-center justify-center gap-4"
             >
@@ -957,31 +969,33 @@
             id="resume6"
           />
 
-          <div
-            v-if="fileToShow7"
-            @click="
-              file7 = '';
-              fileToShow7 = '';
-            "
-            class="px-4 cursor-pointer py-3 w-full bg-gray-200 flex items-center justify-between rounded-lg"
-          >
-            <p class="text-lg font-medium text-three3">{{ file7.name }}</p>
-            <p
-              class="text-lg cursor-pointer text-seven2"
-              @click="
-                file7 = '';
-                fileToShow7 = '';
-              "
-            >
-              x
-            </p>
-          </div>
           <label
-            v-else
-            class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
+            v-if="fileToShow6 && fileToShow5 && fileToShow3 && fileToShow4"
+            v-auto-animate
+            class="min-w-[140px] basis-[calc(100%/2-1rem)] md:basis-[calc(100%/3-1rem)] lg:basis-[calc(100%/4-1rem)] xl:basis-[calc(100%/5-1rem)] cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
             for="resume7"
           >
             <div
+              class="relative grid place-items-center w-full h-full"
+              v-if="fileToShow7"
+            >
+              <button
+                @click="
+                  file7 = '';
+                  fileToShow7 = '';
+                "
+                type="button"
+                class="absolute left-0 top-0 bg-red-500 text-white rounded-full p-2 w-[30px] place-items-center place-content-center grid h-[30px]"
+              >
+                x
+              </button>
+
+              <p class="text-base text-center font-medium text-black">
+                {{ file7.name }}
+              </p>
+            </div>
+            <div
+              v-else
               v-auto-animate
               class="flex-col flex py-4 items-center justify-center gap-4"
             >
@@ -1006,9 +1020,9 @@
             name="file7"
             id="resume7"
           />
-        </div>
+        </transition-group>
 
-        <label
+        <!-- <label
           class="w-full cursor-pointer rounded-lg border-dashed bg-[#F1FAFF] border border-three3 px-4 py-3"
           for="resume2"
         >
@@ -1051,7 +1065,7 @@
               x
             </p>
           </div>
-        </template>
+        </template> -->
 
         <button
           data-aos="fade-up"
@@ -1304,5 +1318,15 @@ const changeImg2 = (event) => {
     rgba(0, 0, 0, 0) 0%,
     rgba(0, 0, 0, 0.85) 100%
   );
+}
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+  transform: scale(0.95);
 }
 </style>
