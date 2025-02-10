@@ -9,7 +9,7 @@
           class="flex gap-4 flex-col items-start justify-end md:pb-16 pb-8 w-full h-full"
         >
           <p class="font-[400] text-white text-xl md:text-2xl tracking-[-1%]">
-            {{ $t("pp5") }}
+            {{ $t("pp77") }}
           </p>
           <p class="font-[500] text-white text-3xl md:text-5xl tracking-[-1%]">
             {{ $t("invest with us") }}
@@ -90,7 +90,7 @@
                 :options="Suffixes"
               />
             </VeeField>
-            <VeeErrorMessage name="Suffix" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="Suffix" class="text-red-500 text-sm" />
           </div>
 
           <div v-auto-animate class="w-full space-y-2">
@@ -115,7 +115,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="name" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="name" class="text-red-500 text-sm" />
           </div>
         </div>
 
@@ -141,7 +141,7 @@
             type="email"
             class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
-          <VeeErrorMessage name="Email" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="Email" class="text-red-500 text-sm" />
         </div>
 
         <!-- Phone Number Input with Country Code Dropdown -->
@@ -215,7 +215,7 @@
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
           </div>
-          <VeeErrorMessage name="phone" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="phone" class="text-red-500 text-sm" />
         </div>
 
         <div v-auto-animate class="w-full space-y-2">
@@ -243,7 +243,7 @@
             type="text"
             class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
-          <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="Company" class="text-red-500 text-sm" />
         </div>
 
         <p
@@ -286,19 +286,55 @@
               :options="Types"
             />
           </VeeField>
-          <VeeErrorMessage name="Type" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="Type" class="text-red-500 text-sm" />
         </div>
 
-        <p
-          data-aos="fade-down"
-          data-aos-duration="300"
-          data-aos-easing="ease-out-cubic"
-          data-aos-delay="200"
-          class="text-one2 w-full -mb-6 flex text-sm font-medium"
-        >
-          {{ $t("Areas of Interest") }}
-        </p>
-        <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
+        <div v-auto-animate class="w-full">
+          <p
+            data-aos="fade-down"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            class="text-one2 w-full flex text-sm font-medium"
+          >
+            {{ $t("Areas of Interest") }}
+          </p>
+          <div
+            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 flex-wrap w-full"
+          >
+            <label
+              v-for="(option, index) in checkboxOptions"
+              :key="index"
+              :for="`checkbox${index}`"
+              :class="
+                selectedValues.includes(option.value)
+                  ? 'border-three3 bg-three3/10'
+                  : 'border-e9 bg-white'
+              "
+              class="relative md:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+            >
+              <VeeField
+                name="checkboxHH"
+                :id="`checkbox${index}`"
+                type="checkbox"
+                rules="required"
+                :value="option.value"
+                v-model="selectedValues"
+                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+              />
+              <span
+                v-if="selectedValues.includes(option.value)"
+                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              >
+                <Icon name="icon-park-solid:correct" size="1rem" />
+              </span>
+              <p class="font-normal text-sm text-one2">
+                {{ $t(option.label) }}
+              </p>
+            </label>
+          </div>
+          <VeeErrorMessage name="checkboxHH" class="text-sm text-red-500" />
+          <!-- <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
           <label
             for="checkbox"
             :class="
@@ -407,68 +443,76 @@
               {{ $t("Healthcare IT") }}
             </p>
           </label>
+        </div> -->
         </div>
 
-        <p class="text-one2 w-full flex -mb-6 text-sm font-medium">
-          {{ $t("Investment Timeline") }}
-        </p>
-        <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
-          <label
-            for="radio"
-            :class="
-              radioboxValue === 'short'
-                ? 'border-three3 bg-three3/10'
-                : 'border-e9 bg-white'
-            "
-            class="relative md:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+        <div v-auto-animate class="w-full">
+          <p class="text-one2 w-full flex text-sm font-medium">
+            {{ $t("Investment Timeline") }}
+          </p>
+          <div
+            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 flex-wrap w-full"
           >
-            <VeeField
-              name="radio"
-              id="radio"
-              type="radio"
-              value="short"
-              v-model="radioboxValue"
-              class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
-            />
-            <span
-              v-if="radioboxValue === 'short'"
-              class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+            <label
+              for="radio"
+              :class="
+                radioboxValue === 'short'
+                  ? 'border-three3 bg-three3/10'
+                  : 'border-e9 bg-white'
+              "
+              class="relative md:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
-              <Icon name="icon-park-solid:correct" size="1rem" />
-            </span>
+              <VeeField
+                name="radio"
+                id="radio"
+                type="radio"
+                rules="required"
+                value="short"
+                v-model="radioboxValue"
+                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+              />
+              <span
+                v-if="radioboxValue === 'short'"
+                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              >
+                <Icon name="icon-park-solid:correct" size="1rem" />
+              </span>
 
-            <p class="font-noraml text-sm text-one2">
-              {{ $t("Short-Term") }}
-            </p>
-          </label>
-          <label
-            for="radio2"
-            :class="
-              radioboxValue === 'long'
-                ? 'border-three3 bg-three3/10'
-                : 'border-e9 bg-white'
-            "
-            class="w-full md:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
-          >
-            <VeeField
-              name="radio"
-              id="radio2"
-              type="radio"
-              value="long"
-              v-model="radioboxValue"
-              class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
-            />
-            <span
-              v-if="radioboxValue === 'long'"
-              class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              <p class="font-noraml text-sm text-one2">
+                {{ $t("Short-Term") }}
+              </p>
+            </label>
+            <label
+              for="radio2"
+              :class="
+                radioboxValue === 'long'
+                  ? 'border-three3 bg-three3/10'
+                  : 'border-e9 bg-white'
+              "
+              class="w-full md:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
-              <Icon name="icon-park-solid:correct" size="1rem" />
-            </span>
+              <VeeField
+                name="radio"
+                id="radio2"
+                type="radio"
+                value="long"
+                rules="required"
+                v-model="radioboxValue"
+                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+              />
+              <span
+                v-if="radioboxValue === 'long'"
+                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              >
+                <Icon name="icon-park-solid:correct" size="1rem" />
+              </span>
 
-            <p class="font-noraml text-sm text-one2">
-              {{ $t("Long-Term") }}
-            </p>
-          </label>
+              <p class="font-noraml text-sm text-one2">
+                {{ $t("Long-Term") }}
+              </p>
+            </label>
+          </div>
+          <VeeErrorMessage name="radio" class="text-red-500 text-sm" />
         </div>
 
         <div
@@ -496,7 +540,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="Amount" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="Amount" class="text-red-500 text-sm" />
           </div>
 
           <div v-auto-animate class="w-full space-y-2">
@@ -521,7 +565,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="Currency" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="Currency" class="text-red-500 text-sm" />
           </div>
         </div>
 
@@ -551,71 +595,78 @@
             type="text"
             class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
-          <VeeErrorMessage name="Healthcare" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="Healthcare" class="text-red-500 text-sm" />
         </div>
 
-        <p class="text-one2 w-full flex -mb-6 text-sm font-medium">
-          {{
-            $t("Have you invested in the telecom/healthcare industry before?")
-          }}
-        </p>
-        <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
-          <label
-            for="radio3"
-            :class="
-              radioboxValue3 === 'yes'
-                ? 'border-three3 bg-three3/10'
-                : 'border-e9 bg-white'
-            "
-            class="relative md:basis-[calc(100%/6-1rem)] w-1/2 cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+        <div v-auto-animate class="w-full">
+          <p class="text-one2 w-full flex text-sm font-medium">
+            {{
+              $t("Have you invested in the telecom/healthcare industry before?")
+            }}
+          </p>
+          <div
+            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 flex-wrap w-full"
           >
-            <VeeField
-              name="radio5"
-              id="radio3"
-              type="radio"
-              v-model="radioboxValue3"
-              value="yes"
-              class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
-            />
-            <span
-              v-if="radioboxValue3 === 'yes'"
-              class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+            <label
+              for="radio3"
+              :class="
+                radioboxValue3 === 'yes'
+                  ? 'border-three3 bg-three3/10'
+                  : 'border-e9 bg-white'
+              "
+              class="relative md:basis-[calc(100%/6-1rem)] w-1/2 cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
-              <Icon name="icon-park-solid:correct" size="1rem" />
-            </span>
+              <VeeField
+                name="radio5"
+                id="radio3"
+                type="radio"
+                rules="required"
+                v-model="radioboxValue3"
+                value="yes"
+                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+              />
+              <span
+                v-if="radioboxValue3 === 'yes'"
+                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              >
+                <Icon name="icon-park-solid:correct" size="1rem" />
+              </span>
 
-            <p class="font-noraml text-sm text-one2">
-              {{ $t("Yes") }}
-            </p>
-          </label>
-          <label
-            for="radio4"
-            :class="
-              radioboxValue3 === 'no'
-                ? 'border-three3 bg-three3/10'
-                : 'border-e9 bg-white'
-            "
-            class="w-1/2 md:basis-[calc(100%/6-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
-          >
-            <VeeField
-              name="radio5"
-              id="radio4"
-              type="radio"
-              value="no"
-              v-model="radioboxValue3"
-              class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
-            />
-            <span
-              v-if="radioboxValue3 === 'no'"
-              class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              <p class="font-noraml text-sm text-one2">
+                {{ $t("Yes") }}
+              </p>
+            </label>
+            <label
+              for="radio4"
+              :class="
+                radioboxValue3 === 'no'
+                  ? 'border-three3 bg-three3/10'
+                  : 'border-e9 bg-white'
+              "
+              class="w-1/2 md:basis-[calc(100%/6-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
-              <Icon name="icon-park-solid:correct" size="1rem" />
-            </span>
+              <VeeField
+                name="radio5"
+                rules="required"
+                id="radio4"
+                type="radio"
+                value="no"
+                v-model="radioboxValue3"
+                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+              />
+              <span
+                v-if="radioboxValue3 === 'no'"
+                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              >
+                <Icon name="icon-park-solid:correct" size="1rem" />
+              </span>
 
-            <p class="font-noraml text-sm text-one2">
-              {{ $t("No") }}
-            </p>
-          </label>
+              <p class="font-noraml text-sm text-one2">
+                {{ $t("No") }}
+              </p>
+            </label>
+          </div>
+          <VeeErrorMessage name="radio5" class="text-red-500" />
         </div>
 
         <div class="text-seven2 mt-4 mb-2 flex w-full font-medium text-lg">
@@ -657,7 +708,7 @@
               :options="Preferreds"
             />
           </VeeField>
-          <VeeErrorMessage name="Preferred" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="Preferred" class="text-red-500 text-sm" />
         </div>
 
         <div
@@ -685,7 +736,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="Available" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="Available" class="text-red-500 text-sm" />
           </div>
           <div v-auto-animate class="w-full space-y-2">
             <label
@@ -709,7 +760,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="Available" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="Available" class="text-red-500 text-sm" />
           </div>
         </div>
 
@@ -748,7 +799,7 @@
               :options="Methods"
             />
           </VeeField>
-          <VeeErrorMessage name="Method" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="Method" class="text-red-500 text-sm" />
         </div>
 
         <button
@@ -1022,6 +1073,14 @@ const radioboxValue = ref(null);
 const radioboxValue3 = ref(null);
 const selectedMethods = ref();
 const Methods = ref([t("Email"), t("Phone")]);
+
+const checkboxOptions = ref([
+  { label: "Medical Devices", value: "medical_devices" },
+  { label: "Biotechnology", value: "biotechnology" },
+  { label: "Pharmaceuticals", value: "pharmaceuticals" },
+  { label: "Healthcare IT", value: "healthcare_it" },
+]);
+const selectedValues = ref(checkboxOptions.value.map(() => false));
 </script>
 <style scoped>
 .test {

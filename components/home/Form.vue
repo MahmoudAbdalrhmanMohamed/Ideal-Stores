@@ -155,7 +155,7 @@
               :options="Suffixes"
             />
           </VeeField>
-          <VeeErrorMessage name="Suffix" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="Suffix" class="text-red-500 text-sm" />
         </div>
 
         <div v-auto-animate class="w-full z-0 relative space-y-2">
@@ -174,13 +174,13 @@
             data-aos-easing="ease-out-cubic"
             data-aos-delay="200"
             :placeholder="$t('Position')"
-            rules="required|alphaSpaces|min:4|max:50"
+            rules="alphaSpaces|min:4|max:50"
             name="Position"
             id="Position"
             type="text"
             class="w-full text-six6 z-0 relative font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
-          <VeeErrorMessage name="Position" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="Position" class="text-red-500 text-sm" />
         </div>
       </div>
       <div
@@ -208,7 +208,7 @@
             type="text"
             class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
-          <VeeErrorMessage name="name" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="name" class="text-red-500 text-sm" />
         </div>
         <div v-auto-animate class="w-full space-y-2">
           <label
@@ -232,7 +232,7 @@
             type="text"
             class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
-          <VeeErrorMessage name="last" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="last" class="text-red-500 text-sm" />
         </div>
       </div>
       <div v-auto-animate class="w-full z-0 relative space-y-2">
@@ -251,13 +251,13 @@
           data-aos-easing="ease-out-cubic"
           data-aos-delay="200"
           :placeholder="$t('Company')"
-          rules="required|alphaSpaces|min:4|max:50"
+          rules="alphaSpaces|min:4|max:50"
           name="Company"
           id="Company"
           type="text"
           class="w-full text-six6 z-0 relative font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
         />
-        <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
+        <VeeErrorMessage name="Company" class="text-red-500 text-sm" />
       </div>
 
       <div v-auto-animate class="w-full relative z-0 space-y-2">
@@ -282,7 +282,7 @@
           type="email"
           class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
         />
-        <VeeErrorMessage name="Email" class="text-red-600 text-lg" />
+        <VeeErrorMessage name="Email" class="text-red-500 text-sm" />
       </div>
 
       <!-- Phone Number Input with Country Code Dropdown -->
@@ -349,20 +349,20 @@
             data-aos-easing="ease-out-cubic"
             data-aos-delay="200"
             :placeholder="selectedCountry.placeholder"
-            rules="required|numeric|min:8|max:15"
+            rules="required|min:8|max:15"
             name="phone"
             id="phone"
             type="tel"
             class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
         </div>
-        <VeeErrorMessage name="phone" class="text-red-600 text-lg" />
+        <VeeErrorMessage name="phone" class="text-red-500 text-sm" />
       </div>
 
       <p class="text-one2 w-full -mb-6 flex text-sm font-medium">
         {{ $t("Are you interested in") }}
       </p>
-      <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
+      <!-- <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
         <label
           for="checkbox"
           :class="
@@ -469,8 +469,42 @@
             {{ $t("Medical Devices") }}
           </p>
         </label>
+      </div> -->
+      <div v-auto-animate class="w-full">
+        <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
+          <template v-for="(item, index) in options" :key="index">
+            <label
+              :for="`checkbox${index}`"
+              :class="
+                checkes.includes(item.label)
+                  ? 'border-three3 bg-three3/10'
+                  : 'border-e9 bg-white'
+              "
+              class="w-full md:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+            >
+              <VeeField
+                name="checkboxTest"
+                rules="required"
+                :id="`checkbox${index}`"
+                type="checkbox"
+                :value="item.label"
+                v-model="checkes"
+                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+              />
+              <span
+                v-if="checkes.includes(item.label)"
+                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              >
+                <Icon name="icon-park-solid:correct" size="1rem" />
+              </span>
+              <p class="font-normal text-sm text-one2">
+                {{ $t(item.label) }}
+              </p>
+            </label>
+          </template>
+        </div>
+        <VeeErrorMessage name="checkboxTest" class="text-sm text-red-500" />
       </div>
-
       <div
         data-aos="fade-down"
         data-aos-duration="300"
@@ -488,13 +522,13 @@
           data-aos-easing="ease-out-cubic"
           data-aos-delay="200"
           as="textarea"
-          rules="required|alphaSpaces|min:4|max:70"
+          rules="alphaSpaces|min:4|max:70"
           name="mess"
           id="mess"
           type="text"
           class="w-full resize-none h-[128px] text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
         />
-        <VeeErrorMessage name="mess" class="text-red-600 text-lg" />
+        <VeeErrorMessage name="mess" class="text-red-500 text-sm" />
       </div>
 
       <button
@@ -549,6 +583,14 @@
 <script setup>
 const isDropdownOpen = ref(false);
 
+const options = ref([
+  { label: "Pharmaceuticals" },
+  { label: "Dental Line" },
+  { label: "Supplements" },
+  { label: "Medical Devices" },
+]);
+const checkes = ref([]);
+
 const selectedCountry = ref({
   code: "+20", // Default to Egypt
   placeholder: "+20 (010) 000-0000",
@@ -596,18 +638,109 @@ onBeforeUnmount(() => {
   document.removeEventListener("click", handleClickOutside);
 });
 
-const submit = (values) => {
-  console.log(values);
+const submit = async (values) => {
+  /**/
+  try {
+    loading.value = true;
+
+    // Create a new FormData instance
+    const formData = new FormData();
+
+    // Append the form fields to the FormData object
+    formData.append("username", form.name);
+    formData.append("email", form.email);
+    formData.append("password", form.newPassword);
+    formData.append("password_confirmation", form.confirmPassword);
+    formData.append("gender", String(selectedgenders.value).toLowerCase());
+    formData.append("birthday", selectedDateVal.value.backend);
+    formData.append("nationalty", values.lang);
+
+    // Append the image file if it exists
+    if (form.file) {
+      formData.append("image_file", form.file);
+    }
+
+    // Make the POST request with FormData
+    const response = await $fetch(`${url}/register`, {
+      method: "POST",
+      body: formData,
+      headers: {
+        // 'Content-Type' should not be set manually when using FormData
+        // The browser will automatically set it to 'multipart/form-data'
+      },
+    });
+
+    toast.add({
+      title: response.message,
+      type: "success",
+      icon: "i-heroicons-check-badge",
+      color: "green",
+    });
+  } catch (error) {
+    handleBackendErrors(error.data);
+  }
 };
 const toggleDropdown = () => {
   isDropdownOpen.value = !isDropdownOpen.value;
 };
 
 const Suffixes = ref(["Mr", "Mis"]);
-const selectedSuffixes = ref(Suffixes.value[0]);
+const selectedSuffixes = ref();
 
 const checkboxValue = ref(true);
 const checkboxValue2 = ref(true);
 const checkboxValue3 = ref(true);
 const checkboxValue4 = ref(true);
+
+const handleBackendErrors = (response) => {
+  if (response.errors) {
+    let isFormFieldError = false;
+
+    Object.entries(response.errors).forEach(([field, messages]) => {
+      messages.forEach((message) => {
+        toast.add({
+          title: message,
+          type: "error",
+          icon: "i-icon-park-outline-error",
+          color: "red",
+        });
+      });
+
+      // Check if the error field matches the form fields
+      if (
+        ["username", "email", "password", "password_confirmation"].includes(
+          field
+        )
+      ) {
+        isFormFieldError = true;
+      }
+    });
+
+    // If there are form field errors, reset the form state
+    if (isFormFieldError) {
+      secondShow.value = false;
+      one.value = true;
+      second.value = false;
+    }
+  } else if (response.message) {
+    // Generic message
+    toast.add({
+      title: response.message,
+      type: "error",
+      icon: "i-icon-park-outline-error",
+      color: "red",
+    });
+  } else {
+    // Unknown error structure
+    toast.add({
+      title: "An unknown error occurred. Please try again.",
+      type: "error",
+      icon: "i-icon-park-outline-error",
+      color: "red",
+    });
+  }
+};
+const toast = useToast();
+const config = useRuntimeConfig();
+const url = config.public.ConstUrl;
 </script>

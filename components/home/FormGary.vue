@@ -349,7 +349,7 @@
             data-aos-easing="ease-out-cubic"
             data-aos-delay="200"
             :placeholder="selectedCountry.placeholder"
-            rules="required|numeric|min:8|max:15"
+            rules="required|min:8|max:15"
             name="phone"
             id="phone"
             type="tel"
@@ -604,7 +604,7 @@ const toggleDropdown = () => {
 };
 
 const Suffixes = ref(["Mr", "Mis"]);
-const selectedSuffixes = ref(Suffixes.value[0]);
+const selectedSuffixes = ref();
 
 const checkboxValue = ref(true);
 const checkboxValue2 = ref(true);
