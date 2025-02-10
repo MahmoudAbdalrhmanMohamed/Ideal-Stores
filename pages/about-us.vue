@@ -92,7 +92,7 @@
         </p>
 
         <div
-          class="flex flex-warp flex-col md:flex-row justify-center gap-4 md:gap-6"
+          class="flex flex-warp pt-24 flex-col md:flex-row justify-center gap-4 md:gap-6"
         >
           <div
             data-aos="fade-down"
@@ -108,27 +108,27 @@
             />
             <div class="space-y-1 text-center">
               <p class="text-one0 font-semibold text-xl md:text-2xl">
-                Dr. Kamel Deraz
+                John W Harrington
               </p>
               <p class="text-three3 font-medium text-lg md:text-xl">
-                {{ $t("Director General") }}
+                {{ $t("Development Director") }}
               </p>
             </div>
-            <p class="text-six6 font-[400] text-sm md:text-base">
+            <!-- <p class="text-six6 font-[400] text-sm md:text-base">
               {{ $t("desabout") }}
-            </p>
-            <!-- <v-lazy-image
+            </p> -->
+            <v-lazy-image
               :src="four"
               alt="img"
-              class="object-cover rounded-bl-lg"
-            /> -->
+              class="object-cover mx-auto py-4 rounded-bl-lg"
+            />
           </div>
           <div
             data-aos="fade-up"
             data-aos-duration="300"
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
-            class="space-y-2 text-center md:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+            class="space-y-2 text-center relative md:-top-24 md:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
           >
             <v-lazy-image
               :src="two2"
@@ -143,14 +143,14 @@
                 {{ $t("Director General") }}
               </p>
             </div>
-            <p class="text-six6 font-[400] text-sm md:text-base">
+            <!-- <p class="text-six6 font-[400] text-sm md:text-base">
               {{ $t("KamalDes") }}
-            </p>
-            <!-- <v-lazy-image
+            </p> -->
+            <v-lazy-image
               :src="four"
               alt="img"
-              class="object-cover rounded-bl-lg"
-            /> -->
+              class="object-cover mx-auto py-4 rounded-bl-lg"
+            />
           </div>
           <div
             data-aos="fade-left"
@@ -169,17 +169,17 @@
                 Dr. Ahmed Kamel
               </p>
               <p class="text-three3 font-medium text-lg md:text-xl">
-                {{ $t("Founder & CEO") }}
+                {{ $t("Dental Line Manager") }}
               </p>
             </div>
-            <p class="text-six6 font-[400] text-sm md:text-base">
+            <!-- <p class="text-six6 font-[400] text-sm md:text-base">
               {{ $t("desabout") }}
-            </p>
-            <!-- <v-lazy-image
+            </p> -->
+            <v-lazy-image
               :src="four"
               alt="img"
-              class="object-cover rounded-bl-lg"
-            /> -->
+              class="object-cover mx-auto py-4 rounded-bl-lg"
+            />
           </div>
         </div>
       </div>

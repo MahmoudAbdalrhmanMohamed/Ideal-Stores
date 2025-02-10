@@ -14,16 +14,175 @@
       data-aos-duration="300"
       data-aos-easing="ease-out-cubic"
       data-aos-delay="200"
-      class="text-six6 text-sm font-[400] tracking-[-2%] text-center md:text-xl my-4"
+      class="text-six6 max-w-[946px] mx-auto text-sm font-[400] tracking-[-2%] text-center md:text-xl my-4"
     >
       {{ $t("Our friendly team would love to hear from you") }}
     </p>
 
+    <div class="lg:max-w-[730px] mx-auto">
+      <div
+        class="flex flex-wrap md:flex-row flex-col gap-4 items-center justify-center"
+      >
+        <div
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="lg:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
+        >
+          <div
+            class="bg-zero3 rounded-[10px] w-12 h-12 grid place-items-center place-content-center text-white"
+          >
+            <Icon
+              size="2rem"
+              name="material-symbols-light:mail-outline-sharp"
+            />
+          </div>
+          <div class="mt-8 md:mt-16">
+            <p class="text-zero03 capitalize font-semibold text-xl">
+              {{ $t("footer.contactUs") }}
+            </p>
+            <p class="text-five5 text-base font-normal pt-2 pb-8">
+              {{ $t("You can reach us anytime via") }}
+            </p>
+            <NuxtLink
+              external
+              aria-label="link"
+              to="mailto:info@idealstores.com.sa"
+              class="underline text-three3 font-semibold"
+              >info@idealstores.com.sa</NuxtLink
+            >
+          </div>
+        </div>
+        <div
+          data-aos="fade-up"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="lg:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
+        >
+          <div
+            class="bg-zero3 rounded-[10px] w-12 h-12 grid place-items-center place-content-center text-white"
+          >
+            <Icon
+              size="2rem"
+              name="material-symbols:location-on-outline-rounded"
+            />
+          </div>
+          <div class="mt-8 md:mt-16">
+            <p class="text-zero03 capitalize font-semibold text-xl">
+              {{ $t("Visit us") }}
+            </p>
+            <p class="text-five5 text-base font-normal pt-2 pb-8">
+              {{ $t("See you at our location!") }}
+            </p>
+            <div class="underline text-three3 font-semibold">
+              {{ $t("Al Morabaa District, Riyadh") }}
+            </div>
+          </div>
+        </div>
+        <div
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="lg:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
+        >
+          <div
+            class="bg-zero3 rounded-[10px] w-12 h-12 grid place-items-center place-content-center text-white"
+          >
+            <Icon size="2rem" name="material-symbols:call" />
+          </div>
+          <div class="mt-8 md:mt-16">
+            <p class="text-zero03 capitalize font-semibold text-xl">
+              {{ $t("Call us") }}
+            </p>
+            <p class="text-five5 text-base font-normal pt-2 pb-8">
+              {{ $t("Sun-Thr from 9am to 5pm.") }}
+            </p>
+            <NuxtLink
+              external
+              aria-label="link"
+              to="tel: +966563347296"
+              class="underline text-three3 font-semibold"
+            >
+              +966 56 334 7296</NuxtLink
+            >
+          </div>
+        </div>
+      </div>
+    </div>
     <VeeForm
       @submit="submit"
       v-slot="{ isSubmitting }"
       class="flex flex-col items-center mx-auto my-8 justify-center w-full gap-4 lg:gap-6 lg:max-w-[730px]"
     >
+      <div
+        class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
+      >
+        <div
+          data-aos="fade-right"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          v-auto-animate
+          class="w-full relative z-50 space-y-2"
+        >
+          <label
+            data-aos="fade-right"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            for="Suffix"
+            class="text-three4 text-sm font-medium capitalize"
+            >{{ $t("Suffix") }}</label
+          >
+          <VeeField
+            rules="required"
+            id="Suffix"
+            v-slot="{ field }"
+            name="Suffix"
+          >
+            <USelectMenu
+              v-bind="field"
+              class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
+              searchable
+              :placeholder="$t('Mr')"
+              :popper="{ placement: 'bottom' }"
+              size="xl"
+              :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
+              v-model="selectedSuffixes"
+              :options="Suffixes"
+            />
+          </VeeField>
+          <VeeErrorMessage name="Suffix" class="text-red-600 text-lg" />
+        </div>
+
+        <div v-auto-animate class="w-full z-0 relative space-y-2">
+          <label
+            data-aos="fade-up"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            for="Position"
+            class="text-three4 z-0 relative text-sm font-medium capitalize"
+            >{{ $t("Position") }}</label
+          >
+          <VeeField
+            data-aos="fade-down"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            :placeholder="$t('Position')"
+            rules="required|alphaSpaces|min:4|max:50"
+            name="Position"
+            id="Position"
+            type="text"
+            class="w-full text-six6 z-0 relative font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+          />
+          <VeeErrorMessage name="Position" class="text-red-600 text-lg" />
+        </div>
+      </div>
       <div
         class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
       >
@@ -76,72 +235,29 @@
           <VeeErrorMessage name="last" class="text-red-600 text-lg" />
         </div>
       </div>
-
-      <div
-        class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
-      >
-        <div
-          data-aos="fade-right"
+      <div v-auto-animate class="w-full z-0 relative space-y-2">
+        <label
+          data-aos="fade-up"
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
-          data-aos-delay="100"
-          v-auto-animate
-          class="w-full relative z-50 space-y-2"
+          data-aos-delay="200"
+          for="Company"
+          class="text-three4 z-0 relative text-sm font-medium capitalize"
+          >{{ $t("Company") }}</label
         >
-          <label
-            data-aos="fade-right"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            for="Suffix"
-            class="text-three4 text-sm font-medium capitalize"
-            >{{ $t("Suffix") }}</label
-          >
-          <VeeField
-            rules="required"
-            id="Suffix"
-            v-slot="{ field }"
-            name="Suffix"
-          >
-            <USelectMenu
-              v-bind="field"
-              class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
-              searchable
-              :placeholder="$t('Mr')"
-              :popper="{ placement: 'bottom' }"
-              size="xl"
-              :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
-              v-model="selectedSuffixes"
-              :options="Suffixes"
-            />
-          </VeeField>
-          <VeeErrorMessage name="Suffix" class="text-red-600 text-lg" />
-        </div>
-
-        <div v-auto-animate class="w-full z-0 relative space-y-2">
-          <label
-            data-aos="fade-up"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            for="Company"
-            class="text-three4 z-0 relative text-sm font-medium capitalize"
-            >{{ $t("Company") }}</label
-          >
-          <VeeField
-            data-aos="fade-down"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            :placeholder="$t('Company')"
-            rules="required|alphaSpaces|min:4|max:50"
-            name="Company"
-            id="Company"
-            type="text"
-            class="w-full text-six6 z-0 relative font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
-          />
-          <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
-        </div>
+        <VeeField
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
+          :placeholder="$t('Company')"
+          rules="required|alphaSpaces|min:4|max:50"
+          name="Company"
+          id="Company"
+          type="text"
+          class="w-full text-six6 z-0 relative font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+        />
+        <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
       </div>
 
       <div v-auto-animate class="w-full relative z-0 space-y-2">
@@ -243,7 +359,7 @@
         <VeeErrorMessage name="phone" class="text-red-600 text-lg" />
       </div>
 
-      <p class="text-one2 -mb-6 w-full flex text-sm font-medium">
+      <p class="text-one2 w-full -mb-6 flex text-sm font-medium">
         {{ $t("Are you interested in") }}
       </p>
       <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
@@ -392,7 +508,7 @@
       >
         {{ $t("Send message") }}
       </button>
-      <div
+      <!-- <div
         data-aos="fade-down"
         data-aos-duration="300"
         data-aos-easing="ease-out-cubic"
@@ -425,7 +541,7 @@
           target="_balck"
           >+966 56 334 7296</NuxtLink
         >
-      </div>
+      </div> -->
     </VeeForm>
   </LazyPublicGarySetion>
 </template>

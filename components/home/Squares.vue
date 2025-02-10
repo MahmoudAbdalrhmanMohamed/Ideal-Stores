@@ -58,6 +58,14 @@
               {{ $t("des2") }}
             </p>
           </div>
+          <div
+            data-aos="fade-left"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="100"
+          >
+            <v-lazy-image :src="newLogo" alt="img" />
+          </div>
         </div>
         <div
           data-aos="fade-down"
@@ -130,5 +138,6 @@
 import vision from "@/assets/vision.svg";
 import mission from "@/assets/mission.svg";
 import VLazyImage from "v-lazy-image";
+import newLogo from "@/assets/newLogo.webp";
 const { locale } = useI18n();
 </script>
