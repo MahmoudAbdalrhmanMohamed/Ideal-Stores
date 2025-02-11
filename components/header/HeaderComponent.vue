@@ -1,5 +1,5 @@
 <template>
-  <header class="w-full absolute z-20">
+  <header class="w-full absolute z-20 overflow-x-hidden">
     <HeaderLargeHeaderTop class="hidden lg:flex" />
     <nav class="containerClass">
       <div
