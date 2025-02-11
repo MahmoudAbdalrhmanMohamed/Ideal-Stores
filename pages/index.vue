@@ -6,7 +6,7 @@
     <LazyHomeOffer />
     <LazyHomeStandards />
     <LazyHomeOurClients />
-    <LazyHomeProducts />
+    <!-- <LazyHomeProducts /> -->
     <LazyHomeGallery />
     <LazyHomeForm />
     

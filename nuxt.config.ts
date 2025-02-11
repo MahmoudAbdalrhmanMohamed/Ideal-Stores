@@ -55,4 +55,7 @@ export default defineNuxtConfig({
   delayHydration: {
     mode: "init",
   },
+  aos: {
+    once: true,
+  },
 });

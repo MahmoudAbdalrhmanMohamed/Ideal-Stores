@@ -240,6 +240,7 @@
                 :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
                 v-model="selectedCountries"
                 :options="Countries"
+                option-attribute="label"
               />
             </VeeField>
 
@@ -514,7 +515,7 @@
               data-aos-duration="300"
               data-aos-easing="ease-out-cubic"
               data-aos-delay="200"
-              :placeholder="$t('Skills')"
+              :placeholder="$t('Write a skill then click add')"
               v-model="Skills"
               rules="alphaSpaces|min:4|max:50"
               name="Skills"
@@ -567,7 +568,7 @@
               data-aos-duration="300"
               data-aos-easing="ease-out-cubic"
               data-aos-delay="200"
-              :placeholder="$t('Qualifications')"
+              :placeholder="$t('Write a qualification then click add')"
               v-model="Qualifications"
               rules="alphaSpaces|min:4|max:50"
               name="Qualifications"
@@ -1125,6 +1126,7 @@
 <script setup>
 import VLazyImage from "v-lazy-image";
 import icon from "@/assets/Icon.svg";
+import country22 from "@/assets/countries.json";
 const isDropdownOpen = ref(false);
 
 const selectedCountry = ref({
@@ -1203,11 +1205,23 @@ useSeoMeta({
   fbAppId: "123456789",
 });
 
-const cities = ref([]);
 const selectedCities = ref();
 
-const Countries = ref([]);
+const Countries = ref(
+  Object.entries(country22).map(([country, cities]) => ({
+    label: country,
+    cities,
+  }))
+);
+
 const selectedCountries = ref();
+
+watch(selectedCountries, (newD) => {
+  selectedCities.value = "";
+  cities.value = newD.cities;
+});
+
+const cities = ref([]);
 
 const Degrees = ref([]);
 const selectedDegrees = ref();
@@ -1218,7 +1232,12 @@ const selectedFaculties = ref();
 const Institutes = ref([]);
 const selectedInstitutes = ref();
 
-const Years = ref([]);
+const startYear = 1980;
+const currentYear = new Date().getFullYear();
+const Years = ref(
+  Array.from({ length: currentYear - startYear + 1 }, (_, i) => startYear + i)
+);
+
 const selectedYears = ref();
 
 const toast = useToast();

@@ -38,19 +38,19 @@
           >
             {{ $t("footer.aboutUs") }}
           </NuxtLink>
-          <NuxtLink
+          <!-- <NuxtLink
             :to="localePath('/products')"
             class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
             @click="toggleMenu"
           >
             {{ $t("products") }}
-          </NuxtLink>
+          </NuxtLink> -->
           <NuxtLink
             :to="localePath('/partners')"
             class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
             @click="toggleMenu"
           >
-            {{ $t("partners") }}
+            {{ $t("Partners and Customers") }}
           </NuxtLink>
           <NuxtLink
             :to="localePath('/careers')"

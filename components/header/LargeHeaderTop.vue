@@ -8,7 +8,7 @@
         target="_blank"
         aria-labe="link"
         :to="`tel:+966563347296`"
-        class="flex items-center gap-1 text-white"
+        class="flex items-center gap-1 text-white transition-all duration-300 hover:text-zero3"
       >
         <Icon name="material-symbols:call" size="1.5rem" />
         <p class="text-base font-medium">+966 56 334 7296</p>
@@ -18,7 +18,7 @@
         target="_blank"
         :to="`mailto:info@idealstores.com.sa`"
         aria-label="link"
-        class="flex items-center gap-1 text-white px-2 xl:px-4 border-x border-x-white"
+        class="flex items-center gap-1 text-white px-2 xl:px-4 border-x border-x-white transition-all duration-300 hover:text-zero3"
       >
         <Icon name="material-symbols:mail" size="1.5rem" />
         <p class="text-base font-medium border-b border-b-white">
@@ -109,7 +109,7 @@
       <div class="flex items-center gap-1 text-white">
         <NuxtLink
           :to="switchLocalePath($t('locale'))"
-          class="text-base font-[300] alx block"
+          class="text-base font-[300] alx block transition-all duration-300 hover:text-zero3"
         >
           {{ locale === "en" ? "العربية" : "English" }}
         </NuxtLink>
@@ -123,26 +123,66 @@
             : 'pr-4 border-r border-r-white'
         "
       >
-        <Icon
-          name="mdi:facebook-box"
-          size="1.5rem"
-          class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
-        />
-        <Icon
-          name="mingcute:instagram-fill"
-          size="1.5rem"
-          class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
-        />
-        <Icon
-          name="cib:linkedin"
-          size="1.25rem"
-          class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
-        />
-        <Icon
-          name="uil:youtube"
-          size="1.5rem"
-          class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
-        />
+        <NuxtLink
+          external
+          target="_blank"
+          aria-label="link"
+          :to="`https://www.facebook.com/profile.php?id=61572927509317`"
+        >
+          <Icon
+            name="mdi:facebook-box"
+            size="1.5rem"
+            class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
+          />
+        </NuxtLink>
+        <NuxtLink
+          target="_blank"
+          external
+          aria-label="link"
+          :to="`https://www.instagram.com/isp.harma?igsh=MXB3bjlnMzFjZWl2bg==`"
+        >
+          <Icon
+            name="mingcute:instagram-fill"
+            size="1.5rem"
+            class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
+          />
+        </NuxtLink>
+        <NuxtLink
+          target="_blank"
+          external
+          aria-label="link"
+          :to="`https://www.linkedin.com/company/idealstores/`"
+        >
+          <Icon
+            name="cib:linkedin"
+            size="1.25rem"
+            class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
+          />
+        </NuxtLink>
+        <NuxtLink
+          target="_blank"
+          external
+          aria-label="link"
+          :to="`https://youtube.com/@idealstorespharma?si=k5FvHEvranctwxwq`"
+        >
+          <Icon
+            name="uil:youtube"
+            size="1.5rem"
+            class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
+          />
+        </NuxtLink>
+        <NuxtLink
+          target="_blank"
+          external
+          aria-label="link"
+          :to="`https://x.com/isp_healthcare?s=21`"
+        >
+          <Icon
+            name="line-md:twitter-x"
+            size="1.5rem"
+            class="hover:text-zero3 transition-all duration-300 cursor-pointer object-contain"
+          />
+        </NuxtLink>
       </div>
     </div>
   </div>

@@ -16,17 +16,17 @@
       >
         {{ $t("footer.aboutUs") }}
       </NuxtLink>
-      <NuxtLink
+      <!-- <NuxtLink
         :to="localePath('/products')"
         class="linkClass font-medium text-base text-white"
       >
         {{ $t("products") }}
-      </NuxtLink>
+      </NuxtLink> -->
       <NuxtLink
         :to="localePath('/partners')"
         class="linkClass font-medium text-base text-white"
       >
-        {{ $t("Clients & Partners") }}
+        {{ $t("Partners and Customers") }}
       </NuxtLink>
       <NuxtLink
         :to="localePath('/careers')"

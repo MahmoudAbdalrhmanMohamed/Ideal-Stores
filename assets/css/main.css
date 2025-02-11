@@ -29,13 +29,11 @@ header .router-link-active {
   }
 
   *::-webkit-scrollbar-track {
-    background: #6e6e6e;
+    background: white;
   }
 
   *::-webkit-scrollbar-thumb {
-    background: #bdbdbd;
-    border-radius: 1rem;
-    transition: 1s;
+    @apply bg-zero3 transition-all duration-300 rounded-lg;
   }
 
   .smallScrollBar::-webkit-scrollbar {
@@ -44,13 +42,11 @@ header .router-link-active {
   }
 
   .smallScrollBar::-webkit-scrollbar-track {
-    background: #6e6e6e;
+    background: white;
   }
 
   .smallScrollBar::-webkit-scrollbar-thumb {
-    background: #bdbdbd;
-    border-radius: 0.5rem;
-    transition: 1s;
+    @apply bg-zero3 transition-all duration-300 rounded-lg;
   }
 }
 
@@ -58,11 +54,11 @@ header .router-link-active {
 @-moz-document url-prefix() {
   * {
     scrollbar-width: thin;
-    scrollbar-color: rgba(0, 0, 0, 0.05) transparent;
+    scrollbar-color: white #03c8bf;
   }
   .smallScrollBar {
     scrollbar-width: thin;
-    scrollbar-color: rgba(0, 0, 0, 0.05) transparent;
+    scrollbar-color: white #03c8bf;
   }
 }
 

@@ -81,7 +81,6 @@
               <USelectMenu
                 v-bind="field"
                 class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
-                searchable
                 :placeholder="$t('Mr')"
                 :popper="{ placement: 'bottom' }"
                 size="xl"
@@ -300,7 +299,7 @@
             {{ $t("Areas of Interest") }}
           </p>
           <div
-            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 flex-wrap w-full"
+            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 xl:gap-8 flex-wrap w-full"
           >
             <label
               v-for="(option, index) in checkboxOptions"
@@ -311,7 +310,7 @@
                   ? 'border-three3 bg-three3/10'
                   : 'border-e9 bg-white'
               "
-              class="relative md:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+              class="relative md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
               <VeeField
                 name="checkboxHH"
@@ -451,7 +450,7 @@
             {{ $t("Investment Timeline") }}
           </p>
           <div
-            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 flex-wrap w-full"
+            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 xl:gap-8 flex-wrap w-full"
           >
             <label
               for="radio"
@@ -460,7 +459,7 @@
                   ? 'border-three3 bg-three3/10'
                   : 'border-e9 bg-white'
               "
-              class="relative md:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+              class="relative md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
               <VeeField
                 name="radio"
@@ -489,7 +488,7 @@
                   ? 'border-three3 bg-three3/10'
                   : 'border-e9 bg-white'
               "
-              class="w-full md:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+              class="w-full md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
               <VeeField
                 name="radio"
@@ -673,7 +672,79 @@
           {{ $t("Meeting Preferences") }}:
         </div>
 
-        <div
+        <div v-auto-animate class="w-full">
+          <p class="text-one2 w-full flex text-sm font-medium">
+            {{ $t("Preferred Meeting Format") }}
+          </p>
+          <div
+            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 xl:gap-8 flex-wrap w-full"
+          >
+            <label
+              for="Virtual"
+              :class="
+                radioboxValue99 === 'Virtual'
+                  ? 'border-three3 bg-three3/10'
+                  : 'border-e9 bg-white'
+              "
+              class="relative md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+            >
+              <VeeField
+                name="Preferred Meeting Format"
+                id="Virtual"
+                type="radio"
+                rules="required"
+                v-model="radioboxValue99"
+                value="Virtual"
+                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+              />
+              <span
+                v-if="radioboxValue99 === 'Virtual'"
+                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              >
+                <Icon name="icon-park-solid:correct" size="1rem" />
+              </span>
+
+              <p class="font-noraml text-sm text-one2">
+                {{ $t("Virtual") }}
+              </p>
+            </label>
+            <label
+              for="In-Person"
+              :class="
+                radioboxValue99 === 'In-Person'
+                  ? 'border-three3 bg-three3/10'
+                  : 'border-e9 bg-white'
+              "
+              class="w-full md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+            >
+              <VeeField
+                name="Preferred Meeting Format"
+                rules="required"
+                id="In-Person"
+                type="radio"
+                value="In-Person"
+                v-model="radioboxValue99"
+                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+              />
+              <span
+                v-if="radioboxValue99 === 'In-Person'"
+                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              >
+                <Icon name="icon-park-solid:correct" size="1rem" />
+              </span>
+
+              <p class="font-noraml text-sm text-one2">
+                {{ $t("In-Person") }}
+              </p>
+            </label>
+          </div>
+          <VeeErrorMessage
+            name="Preferred Meeting Format"
+            class="text-red-500"
+          />
+        </div>
+
+        <!-- <div
           data-aos="fade-right"
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
@@ -709,12 +780,12 @@
             />
           </VeeField>
           <VeeErrorMessage name="Preferred" class="text-red-500 text-sm" />
-        </div>
+        </div> -->
 
         <div
           class="flex justify-center gap-4 xl:flex-row flex-col xl:gap-8 w-full"
         >
-          <div v-auto-animate class="w-full space-y-2">
+          <!-- <div v-auto-animate class="w-full space-y-2">
             <label
               data-aos="fade-right"
               data-aos-duration="300"
@@ -737,8 +808,34 @@
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
             <VeeErrorMessage name="Available" class="text-red-500 text-sm" />
+          </div> -->
+
+          <div v-auto-animate class="relative z-20 w-full space-y-2">
+            <label
+              data-aos="fade-right"
+              data-aos-duration="300"
+              data-aos-easing="ease-out-cubic"
+              data-aos-delay="200"
+              for="selectedDate"
+              class="text-three4 text-sm font-medium capitalize"
+              >{{ $t("Available Dates and Times") }}</label
+            >
+            <PublicDatePickerContanierV2 @newDate="selectedDate" />
+
+            <VeeField
+              id="selectedDate"
+              name="selectedDate"
+              rules="required"
+              v-model="selectedDateVal2"
+              class="hidden"
+            />
+            <VeeErrorMessage
+              name="selectedDate"
+              class="text-red-500 font-medium text-sm"
+            />
           </div>
-          <div v-auto-animate class="w-full space-y-2">
+
+          <!-- <div v-auto-animate class="w-full space-y-2">
             <label
               data-aos="fade-right"
               data-aos-duration="300"
@@ -761,10 +858,119 @@
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
             <VeeErrorMessage name="Available" class="text-red-500 text-sm" />
+          </div> -->
+          <div
+            data-aos="fade-right"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="100"
+            v-auto-animate
+            class="w-full relative z-10 space-y-2"
+          >
+            <label
+              data-aos="fade-right"
+              data-aos-duration="300"
+              data-aos-easing="ease-out-cubic"
+              data-aos-delay="200"
+              for="Time Zone"
+              class="text-three4 text-sm font-medium capitalize"
+              >{{ $t("Time Zone") }}</label
+            >
+            <VeeField
+              rules="required"
+              id="Time Zone"
+              v-slot="{ field }"
+              name="Time Zone"
+            >
+              <USelectMenu
+                v-bind="field"
+                searchable
+                class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
+                :placeholder="$t('Time Zone')"
+                :popper="{ placement: 'bottom' }"
+                size="xl"
+                :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
+                v-model="selectedTimes"
+                :options="josnDataV2"
+              />
+            </VeeField>
+            <VeeErrorMessage name="Time Zone" class="text-red-500 text-sm" />
           </div>
         </div>
 
-        <div
+        <div v-auto-animate class="w-full">
+          <p class="text-one2 w-full flex text-sm font-medium">
+            {{ $t("Preferred Contact Method") }}
+          </p>
+          <div
+            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 xl:gap-8 flex-wrap w-full"
+          >
+            <label
+              for="Phone"
+              :class="
+                radioboxValue88 === 'Phone'
+                  ? 'border-three3 bg-three3/10'
+                  : 'border-e9 bg-white'
+              "
+              class="relative md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+            >
+              <VeeField
+                name="Preferred Contact Method"
+                id="Phone"
+                type="radio"
+                rules="required"
+                v-model="radioboxValue88"
+                value="Phone"
+                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+              />
+              <span
+                v-if="radioboxValue88 === 'Phone'"
+                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              >
+                <Icon name="icon-park-solid:correct" size="1rem" />
+              </span>
+
+              <p class="font-noraml text-sm text-one2">
+                {{ $t("Phone") }}
+              </p>
+            </label>
+            <label
+              for="Email2"
+              :class="
+                radioboxValue88 === 'Email2'
+                  ? 'border-three3 bg-three3/10'
+                  : 'border-e9 bg-white'
+              "
+              class="w-full md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
+            >
+              <VeeField
+                name="Preferred Contact Method"
+                rules="required"
+                id="Email2"
+                type="radio"
+                value="Email2"
+                v-model="radioboxValue88"
+                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+              />
+              <span
+                v-if="radioboxValue88 === 'Email2'"
+                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+              >
+                <Icon name="icon-park-solid:correct" size="1rem" />
+              </span>
+
+              <p class="font-noraml text-sm text-one2">
+                {{ $t("Email") }}
+              </p>
+            </label>
+          </div>
+          <VeeErrorMessage
+            name="Preferred Contact Method"
+            class="text-red-500"
+          />
+        </div>
+
+        <!-- <div
           data-aos="fade-right"
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
@@ -800,7 +1006,7 @@
             />
           </VeeField>
           <VeeErrorMessage name="Method" class="text-red-500 text-sm" />
-        </div>
+        </div> -->
 
         <button
           data-aos="fade-up"
@@ -833,7 +1039,13 @@
 
 <script setup>
 import VLazyImage from "v-lazy-image";
-import icon from "@/assets/Icon.svg";
+import { format } from "date-fns";
+const formatForDisplay = (date) => format(date, "dd,MM,yyyy"); // Display format
+const formatForBackend = (date) => format(date, "yyyy-MM-dd"); // Backend format
+// import icon from "@/assets/Icon.svg";
+import jsonData from "@/assets/countries_with_timeZones.json";
+
+const josnDataV2 = ref(jsonData.map((i) => i.WindowsTimeZones[0].Name));
 const isDropdownOpen = ref(false);
 
 const selectedCountry = ref({
@@ -912,167 +1124,14 @@ useSeoMeta({
   fbAppId: "123456789",
 });
 
-const cities = ref([]);
-const selectedCities = ref();
-
-const Countries = ref([]);
-const selectedCountries = ref();
-
-const Degrees = ref([]);
-const selectedDegrees = ref();
-
-const Faculties = ref([]);
-const selectedFaculties = ref();
-
-const Institutes = ref([]);
-const selectedInstitutes = ref();
-
-const Years = ref([]);
-const selectedYears = ref();
-
-const toast = useToast();
-
-const Skills = ref();
-const SkillsToAdd = ref([]);
-const handleSkills = (event) => {
-  console.log(Skills.value, event);
-  if (SkillsToAdd.value.findIndex((skill) => skill === Skills.value) !== -1) {
-    toast.add({
-      title: t("Value Already Exists"),
-      type: "error",
-      icon: "i-icon-park-outline-error",
-      color: "red",
-    });
-    return;
-  }
-  if (Skills.value.trim() !== "") {
-    SkillsToAdd.value.push(Skills.value.trim());
-    Skills.value = "";
-  }
-};
-
-const removeSkills = (skillToRemove) => {
-  SkillsToAdd.value = SkillsToAdd.value.filter(
-    (skill) => skill !== skillToRemove
-  );
-};
-
-const Qualifications = ref();
-const QualificationsToAdd = ref([]);
-const handleQualifications = (event) => {
-  console.log(Qualifications.value, event);
-  if (
-    QualificationsToAdd.value.findIndex(
-      (skill) => skill === Qualifications.value
-    ) !== -1
-  ) {
-    toast.add({
-      title: $t("Value Already Exists"),
-      type: "error",
-      icon: "i-icon-park-outline-error",
-      color: "red",
-    });
-    return;
-  }
-  if (Qualifications.value.trim() !== "") {
-    QualificationsToAdd.value.push(Qualifications.value.trim());
-    Qualifications.value = "";
-  }
-};
-
-const removeQualifications = (skillToRemove) => {
-  QualificationsToAdd.value = QualificationsToAdd.value.filter(
-    (skill) => skill !== skillToRemove
-  );
-};
-
-const file = ref();
-const file3 = ref();
-const file4 = ref();
-const file5 = ref();
-const file6 = ref();
-const file7 = ref();
-
-const fileToShow = ref();
-const fileToShow3 = ref();
-const fileToShow4 = ref();
-const fileToShow5 = ref();
-const fileToShow6 = ref();
-const fileToShow7 = ref();
-const fileToShow2 = ref([]);
-const file2 = ref([]);
-const changeImg = (event) => {
-  const file = event.target.files[0];
-  if (file) {
-    fileToShow.value = file.name;
-  }
-};
-const changeImg3 = (event) => {
-  const file = event.target.files[0];
-  if (file) {
-    console.log(file);
-    fileToShow3.value = file3;
-  }
-};
-const changeImg4 = (event) => {
-  const file = event.target.files[0];
-  if (file) {
-    fileToShow4.value = file4;
-  }
-};
-const changeImg5 = (event) => {
-  const file = event.target.files[0];
-  if (file) {
-    fileToShow5.value = file5;
-  }
-};
-const changeImg6 = (event) => {
-  const file = event.target.files[0];
-  if (file) {
-    fileToShow6.value = file6;
-  }
-};
-const changeImg7 = (event) => {
-  const file = event.target.files[0];
-  if (file) {
-    fileToShow7.value = file7;
-  }
-};
-
-const changeImg2 = (event) => {
-  const file = event.target.files;
-  const test = event.target.files[0];
-  if (test) {
-    if (file.length > 5) {
-      toast.add({
-        title: t("can add up to 5 files"),
-        type: "error",
-        icon: "i-icon-park-outline-error",
-        color: "red",
-      });
-      return;
-    }
-    for (let i = 0; i < file.length; i++) {
-      fileToShow2.value.push(file[i]);
-      console.log(fileToShow2.value);
-    }
-  }
-};
-
 const Suffixes = ref(["Mr", "Mis"]);
 const selectedSuffixes = ref();
-const selectedPreferreds = ref([]);
-const Preferreds = ref([t("In-Person"), t("Virtual")]);
+
 const selectedTypes = ref();
 const Types = ref([t("Individual"), t("Corporate"), t("Institutional")]);
-const checkboxValue = ref(true);
-const checkboxValue2 = ref(true);
-const checkboxValue3 = ref(true);
-const checkboxValue4 = ref(true);
+
 const radioboxValue = ref(null);
 const radioboxValue3 = ref(null);
-const selectedMethods = ref();
-const Methods = ref([t("Email"), t("Phone")]);
 
 const checkboxOptions = ref([
   { label: "Medical Devices", value: "medical_devices" },
@@ -1081,6 +1140,24 @@ const checkboxOptions = ref([
   { label: "Healthcare IT", value: "healthcare_it" },
 ]);
 const selectedValues = ref(checkboxOptions.value.map(() => false));
+
+const radioboxValue99 = ref();
+const radioboxValue88 = ref();
+const selectedTimes = ref();
+
+const selectedDateVal = ref(null);
+const selectedDateVal2 = ref(null);
+
+const selectedDate = (val) => {
+  const date = new Date(val);
+  selectedDateVal2.value = date;
+
+  // Update the selected date for display and backend
+  selectedDateVal.value = {
+    display: formatForDisplay(date), // "dd,MM,yyyy"
+    backend: formatForBackend(date), // "dd-MM-yyyy"
+  };
+};
 </script>
 <style scoped>
 .test {

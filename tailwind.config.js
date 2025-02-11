@@ -99,6 +99,7 @@ export default {
         seven7: "#77797a",
         zero03: "#003C7A",
         five5: "#555555",
+        nine8: "#98A2B3",
       },
     },
   },

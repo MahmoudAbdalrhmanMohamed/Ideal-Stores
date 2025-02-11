@@ -60,130 +60,187 @@
         {{ $t("desthre") }}
       </p>
     </LazyPublicGarySetion>
-
-    <div class="bg-fb py-8 md:py-[104px]">
-      <div class="containerClass">
-        <p
-          data-aos="fade-left"
-          data-aos-duration="300"
-          data-aos-easing="ease-out-cubic"
-          data-aos-delay="100"
-          class="text-center font-semibold text-2xl text-zero3 capitalize"
-        >
-          {{ $t("Our Team") }}
-        </p>
-        <p
-          data-aos="fade-down"
-          data-aos-duration="300"
-          data-aos-easing="ease-out-cubic"
-          data-aos-delay="100"
-          class="text-center capitalize text-two9 text-xl font-semibold pt-4 pb-8 md:text-3xl"
-        >
-          {{ $t("Meet the team behind ISP") }}
-        </p>
-        <p
-          data-aos="fade-up"
-          data-aos-duration="300"
-          data-aos-easing="ease-out-cubic"
-          data-aos-delay="100"
-          class="text-center capitalize text-six6 max-w-[768px] mx-auto text-base font-[400] pb-8 md:text-lg"
-        >
-          {{ $t("desdes54") }}
-        </p>
-
-        <div
-          class="flex flex-warp pt-24 flex-col md:flex-row justify-center gap-4 md:gap-6"
-        >
-          <div
-            data-aos="fade-down"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="100"
-            class="space-y-2 text-center md:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
-          >
-            <v-lazy-image
-              :src="one1"
-              alt="img"
-              class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
-            />
-            <div class="space-y-1 text-center">
-              <p class="text-one0 font-semibold text-xl md:text-2xl">
-                John W Harrington
-              </p>
-              <p class="text-three3 font-medium text-lg md:text-xl">
-                {{ $t("Development Director") }}
-              </p>
-            </div>
-            <!-- <p class="text-six6 font-[400] text-sm md:text-base">
-              {{ $t("desabout") }}
-            </p> -->
-            <v-lazy-image
-              :src="four"
-              alt="img"
-              class="object-cover mx-auto py-4 rounded-bl-lg"
-            />
-          </div>
-          <div
+    <LazyPublicWhiteSetion>
+      <div
+        class="flex justify-center md:flex-row flex-col md:justify-between items-center gap-8"
+      >
+        <div class="max-w-[800px]">
+          <p
             data-aos="fade-up"
             data-aos-duration="300"
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
-            class="space-y-2 text-center relative md:-top-24 md:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+            class="text-zero3 capitalize font-semibold text-xl md:text-3xl"
           >
-            <v-lazy-image
-              :src="two2"
-              alt="img"
-              class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
-            />
-            <div class="space-y-1 text-center">
-              <p class="text-one0 font-semibold text-xl md:text-2xl">
-                Dr. Kamel Deraz
-              </p>
-              <p class="text-three3 font-medium text-lg md:text-xl">
-                {{ $t("Director General") }}
-              </p>
-            </div>
-            <!-- <p class="text-six6 font-[400] text-sm md:text-base">
-              {{ $t("KamalDes") }}
-            </p> -->
-            <v-lazy-image
-              :src="four"
-              alt="img"
-              class="object-cover mx-auto py-4 rounded-bl-lg"
-            />
-          </div>
-          <div
-            data-aos="fade-left"
+            Dr. Maher Saleh
+          </p>
+          <p
+            data-aos="fade-up"
             data-aos-duration="300"
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
-            class="space-y-2 text-center md:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+            class="text-two9 font-medium capitalize mt-2 mb-4 text-lg md:text-xl"
           >
-            <v-lazy-image
-              :src="three3"
-              alt="img"
-              class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
-            />
-            <div class="space-y-1 text-center">
-              <p class="text-one0 font-semibold text-xl md:text-2xl">
-                Dr. Ahmed Kamel
-              </p>
-              <p class="text-three3 font-medium text-lg md:text-xl">
-                {{ $t("Dental Line Manager") }}
-              </p>
-            </div>
-            <!-- <p class="text-six6 font-[400] text-sm md:text-base">
+            {{ $t("Founder & CEO") }}
+          </p>
+          <p
+            data-aos="fade-down"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="100"
+            class="text-two9 font-[300] text-base md:text-xl"
+          >
+            {{ $t("desthre") }}
+          </p>
+        </div>
+        <v-lazy-image
+          :src="seo"
+          class="object-cover rounded-lg mx-auto h-[600px]"
+        />
+      </div>
+    </LazyPublicWhiteSetion>
+    <LazyPublicGarySetion>
+      <p
+        data-aos="fade-left"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="text-center font-semibold text-2xl text-zero3 capitalize"
+      >
+        {{ $t("Our Team") }}
+      </p>
+      <p
+        data-aos="fade-down"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="text-center capitalize text-two9 text-xl font-semibold pt-4 pb-8 md:text-3xl"
+      >
+        {{ $t("Meet the team behind ISP") }}
+      </p>
+      <p
+        data-aos="fade-up"
+        data-aos-duration="300"
+        data-aos-easing="ease-out-cubic"
+        data-aos-delay="100"
+        class="text-center capitalize text-six6 max-w-[768px] mx-auto text-base font-[400] pb-8 md:text-lg"
+      >
+        {{ $t("desdes54") }}
+      </p>
+
+      <div
+        class="flex flex-warp pt-24 flex-col lg:flex-row justify-center gap-4 md:gap-6"
+      >
+        <div
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="space-y-2 text-center lg:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+        >
+          <v-lazy-image
+            :src="two2"
+            alt="img"
+            class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
+          />
+          <div class="space-y-1 text-center">
+            <p class="text-one0 font-semibold text-xl md:text-2xl">
+              Dr. Kamel Deraz
+            </p>
+            <p class="text-three3 font-medium text-lg md:text-xl">
+              {{ $t("Director General") }}
+            </p>
+          </div>
+          <!-- <p class="text-six6 font-[400] text-sm md:text-base">
               {{ $t("desabout") }}
             </p> -->
-            <v-lazy-image
-              :src="four"
-              alt="img"
-              class="object-cover mx-auto py-4 rounded-bl-lg"
+          <div class="flex items-center py-4 gap-2 justify-center">
+            <Icon
+              name="lineicons:linkedin"
+              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+              size="2rem"
+            />
+            <Icon
+              name="line-md:email-filled"
+              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+              size="2rem"
+            />
+          </div>
+        </div>
+        <div
+          data-aos="fade-up"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="space-y-2 text-center relative lg:-top-24 lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+        >
+          <v-lazy-image
+            :src="one1"
+            alt="img"
+            class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
+          />
+          <div class="space-y-1 text-center">
+            <p class="text-one0 font-semibold text-xl md:text-2xl">
+              Dr. Maher Saleh
+            </p>
+            <p class="text-three3 font-medium text-lg md:text-xl">
+              {{ $t("Founder & CEO") }}
+            </p>
+          </div>
+          <!-- <p class="text-six6 font-[400] text-sm md:text-base">
+              {{ $t("KamalDes") }}
+            </p> -->
+          <div class="flex items-center py-4 gap-2 justify-center">
+            <Icon
+              name="lineicons:linkedin"
+              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+              size="2rem"
+            />
+            <Icon
+              name="line-md:email-filled"
+              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+              size="2rem"
+            />
+          </div>
+        </div>
+        <div
+          data-aos="fade-left"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="space-y-2 text-center lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+        >
+          <v-lazy-image
+            :src="three3"
+            alt="img"
+            class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
+          />
+          <div class="space-y-1 text-center">
+            <p class="text-one0 font-semibold text-xl md:text-2xl">
+              Dr. Ahmed Kamel
+            </p>
+            <p class="text-three3 font-medium text-lg md:text-xl">
+              {{ $t("Dental Line Manager") }}
+            </p>
+          </div>
+          <!-- <p class="text-six6 font-[400] text-sm md:text-base">
+              {{ $t("desabout") }}
+            </p> -->
+          <div class="flex items-center py-4 gap-2 justify-center">
+            <Icon
+              name="lineicons:linkedin"
+              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+              size="2rem"
+            />
+            <Icon
+              name="line-md:email-filled"
+              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+              size="2rem"
             />
           </div>
         </div>
       </div>
-    </div>
+    </LazyPublicGarySetion>
   </section>
 </template>
 
@@ -197,6 +254,7 @@ const localePath = useLocalePath();
 import one1 from "@/assets/about/1.webp";
 import two2 from "@/assets/about/2.webp";
 import three3 from "@/assets/about/3.webp";
+import seo from "@/assets/about/seo.webp";
 import four from "@/assets/about/4.svg";
 
 useSeoMeta({

@@ -19,10 +19,8 @@
       {{ $t("Our friendly team would love to hear from you") }}
     </p>
 
-    <div class="lg:max-w-[730px] mx-auto">
-      <div
-        class="flex flex-wrap md:flex-row flex-col gap-4 items-center justify-center"
-      >
+    <div class="lg:max-w-[946px] mx-auto">
+      <div class="flex md:flex-row flex-col gap-4 items-stretch justify-center">
         <div
           data-aos="fade-down"
           data-aos-duration="300"
@@ -49,7 +47,7 @@
               external
               aria-label="link"
               to="mailto:info@idealstores.com.sa"
-              class="underline text-three3 font-semibold"
+              class="underline text-three3 font-semibold mt-auto"
               >info@idealstores.com.sa</NuxtLink
             >
           </div>
@@ -69,7 +67,7 @@
               name="material-symbols:location-on-outline-rounded"
             />
           </div>
-          <div class="mt-8 md:mt-16">
+          <div class="mt-8 md:mt-16 h-full">
             <p class="text-zero03 capitalize font-semibold text-xl">
               {{ $t("Visit us") }}
             </p>
@@ -98,13 +96,13 @@
               {{ $t("Call us") }}
             </p>
             <p class="text-five5 text-base font-normal pt-2 pb-8">
-              {{ $t("Sun-Thr from 9am to 5pm.") }}
+              {{ $t("Sun-Thr from 9am to 5pm For Customer Support.") }}
             </p>
             <NuxtLink
               external
               aria-label="link"
-              to="tel: +966563347296"
-              class="underline text-three3 font-semibold"
+              to="tel:+966563347296"
+              class="underline text-three3 font-semibold flex items-end"
             >
               +966 56 334 7296</NuxtLink
             >
@@ -146,7 +144,7 @@
             <USelectMenu
               v-bind="field"
               class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
-              searchable
+              
               :placeholder="$t('Mr')"
               :popper="{ placement: 'bottom' }"
               size="xl"
@@ -588,6 +586,7 @@ const options = ref([
   { label: "Dental Line" },
   { label: "Supplements" },
   { label: "Medical Devices" },
+  { label: "Medical consumables Service" },
 ]);
 const checkes = ref([]);
 

@@ -1,6 +1,6 @@
 <template>
   <header class="w-full absolute z-20">
-    <HeaderLargeHeaderTop class="hidden md:flex" />
+    <HeaderLargeHeaderTop class="hidden lg:flex" />
     <nav class="containerClass">
       <div
         class="border-b border-b-d9 pb-2 w-full flex items-center justify-between"
