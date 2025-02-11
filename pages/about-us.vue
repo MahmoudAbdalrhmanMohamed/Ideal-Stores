@@ -62,9 +62,9 @@
     </LazyPublicGarySetion>
     <LazyPublicWhiteSetion>
       <div
-        class="flex justify-center md:flex-row flex-col md:justify-between items-center gap-8"
+        class="flex justify-center lg:flex-row flex-col lg:justify-between items-center gap-8"
       >
-        <div class="max-w-[800px]">
+        <div class="max-w-[800px] order-2 lg:order-1">
           <p
             data-aos="fade-up"
             data-aos-duration="300"
@@ -95,7 +95,7 @@
         </div>
         <v-lazy-image
           :src="seo"
-          class="object-cover rounded-lg mx-auto h-[600px]"
+          class="object-cover order-1 lg:order-2 rounded-lg mx-auto h-[400px] md:h-[600px]"
         />
       </div>
     </LazyPublicWhiteSetion>
@@ -129,14 +129,14 @@
       </p>
 
       <div
-        class="flex flex-warp pt-24 flex-col lg:flex-row justify-center gap-4 md:gap-6"
+        class="flex flex-warp lg:pt-24 flex-col lg:flex-row justify-center gap-4 md:gap-6"
       >
         <div
           data-aos="fade-down"
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="space-y-2 text-center lg:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+          class="space-y-2 order-2 md:order-1 text-center lg:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
         >
           <v-lazy-image
             :src="two2"
@@ -172,7 +172,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="space-y-2 text-center relative lg:-top-24 lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+          class="space-y-2 text-center order-1 md:order-2 relative lg:-top-24 lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
         >
           <v-lazy-image
             :src="one1"
@@ -208,7 +208,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="space-y-2 text-center lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+          class="space-y-2 text-center order-3 md:order-3 lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
         >
           <v-lazy-image
             :src="three3"
