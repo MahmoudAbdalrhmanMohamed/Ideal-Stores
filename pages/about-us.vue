@@ -136,7 +136,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="space-y-2 order-2 md:order-1 text-center lg:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+          class="space-y-2 order-2 lg:order-1 text-center lg:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
         >
           <v-lazy-image
             :src="two2"
@@ -172,7 +172,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="space-y-2 text-center order-1 md:order-2 relative lg:-top-24 lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+          class="space-y-2 text-center order-1 lg:order-2 relative lg:-top-24 lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
         >
           <v-lazy-image
             :src="one1"
@@ -208,7 +208,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="space-y-2 text-center order-3 md:order-3 lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+          class="space-y-2 text-center order-3 lg:order-3 lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
         >
           <v-lazy-image
             :src="three3"
