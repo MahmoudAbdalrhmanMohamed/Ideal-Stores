@@ -20,13 +20,15 @@
     </p>
 
     <div class="lg:max-w-[946px] mx-auto">
-      <div class="flex md:flex-row flex-col gap-4 items-stretch justify-center">
+      <div
+        class="flex md:flex-row flex-col gap-4 lg:gap-8 items-stretch justify-center"
+      >
         <div
           data-aos="fade-down"
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="lg:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
+          class="md:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
         >
           <div
             class="bg-zero3 rounded-[10px] w-12 h-12 grid place-items-center place-content-center text-white"
@@ -36,7 +38,7 @@
               name="material-symbols-light:mail-outline-sharp"
             />
           </div>
-          <div class="mt-8 md:mt-16">
+          <div class="pt-8 md:pt-16">
             <p class="text-zero03 capitalize font-semibold text-xl">
               {{ $t("footer.contactUs") }}
             </p>
@@ -47,7 +49,7 @@
               external
               aria-label="link"
               to="mailto:info@idealstores.com.sa"
-              class="underline text-three3 font-semibold mt-auto"
+              class="underline text-three3 font-semibold"
               >info@idealstores.com.sa</NuxtLink
             >
           </div>
@@ -57,7 +59,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="lg:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
+          class="md:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
         >
           <div
             class="bg-zero3 rounded-[10px] w-12 h-12 grid place-items-center place-content-center text-white"
@@ -84,7 +86,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="lg:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
+          class="md:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
         >
           <div
             class="bg-zero3 rounded-[10px] w-12 h-12 grid place-items-center place-content-center text-white"
@@ -144,7 +146,6 @@
             <USelectMenu
               v-bind="field"
               class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
-              
               :placeholder="$t('Mr')"
               :popper="{ placement: 'bottom' }"
               size="xl"
@@ -637,35 +638,40 @@ onBeforeUnmount(() => {
   document.removeEventListener("click", handleClickOutside);
 });
 
-const submit = async (values) => {
+const submit = async (values, { resetForm }) => {
   /**/
+
+  // Company: "company"
+  // Email: "mail@mail.com"
+  // Position: "mahmoud test"
+  // Suffix: "Mr"
+  // checkboxTest: ['Pharmaceuticals']
+  // last: "last"
+  // mess: "kluyhkjhlkjhkjlhkljjhjklhjk"
+  // name: "mahmoud testing"
+  // phone:"01111725505"
+
+  console.log(values);
   try {
     loading.value = true;
 
-    // Create a new FormData instance
-    const formData = new FormData();
-
-    // Append the form fields to the FormData object
-    formData.append("username", form.name);
-    formData.append("email", form.email);
-    formData.append("password", form.newPassword);
-    formData.append("password_confirmation", form.confirmPassword);
-    formData.append("gender", String(selectedgenders.value).toLowerCase());
-    formData.append("birthday", selectedDateVal.value.backend);
-    formData.append("nationalty", values.lang);
-
-    // Append the image file if it exists
-    if (form.file) {
-      formData.append("image_file", form.file);
-    }
+    const formData = {
+      suffix: values.Suffix,
+      position: values.Position,
+      interests: values.checkboxTest,
+      last_name: values.last,
+      message: values.mess,
+      email: values.Email,
+      company: values.Company,
+      phone: values.phone,
+    };
 
     // Make the POST request with FormData
-    const response = await $fetch(`${url}/register`, {
+    const response = await $fetch(`${url}/contact-us`, {
       method: "POST",
       body: formData,
       headers: {
-        // 'Content-Type' should not be set manually when using FormData
-        // The browser will automatically set it to 'multipart/form-data'
+        "Content-Type": "Application/json",
       },
     });
 
@@ -675,6 +681,7 @@ const submit = async (values) => {
       icon: "i-heroicons-check-badge",
       color: "green",
     });
+    resetForm();
   } catch (error) {
     handleBackendErrors(error.data);
   }
@@ -686,10 +693,10 @@ const toggleDropdown = () => {
 const Suffixes = ref(["Mr", "Mis"]);
 const selectedSuffixes = ref();
 
-const checkboxValue = ref(true);
-const checkboxValue2 = ref(true);
-const checkboxValue3 = ref(true);
-const checkboxValue4 = ref(true);
+// const checkboxValue = ref(true);
+// const checkboxValue2 = ref(true);
+// const checkboxValue3 = ref(true);
+// const checkboxValue4 = ref(true);
 
 const handleBackendErrors = (response) => {
   if (response.errors) {

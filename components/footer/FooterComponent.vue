@@ -1,7 +1,7 @@
 <template>
   <footer class="bg-oned relative">
     <v-lazy-image :src="img" alt="img" class="absolute left-4 top-4" />
-    <div class="containerClass">
+    <div class="containerClass relative z-10">
       <div
         class="grid py-4 md:py-8 grid-cols-1 gap-6 md:gap-8 justify-center items-center md:items-start md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
       >
@@ -37,7 +37,7 @@
               external
               aria-labe="link"
               :to="`tel:+966563347296`"
-              class="flex items-center gap-1 text-seven7 transition-all duration-300 hover:opacity-50 font-[300] text-base"
+              class="flex items-center gap-1 text-seven7 transition-all duration-300 hover:text-zero3 font-[300] text-base"
             >
               <Icon name="material-symbols:call" size="1.5rem" />
               <p class="text-base font-[300]">+966 56 334 7296</p>
@@ -69,17 +69,17 @@
           </p>
           <div class="mt-4 md:mt-6 space-y-4">
             <div
-              class="text-seven7 font-[300] transition-all duration-300 hover:opacity-50 text-base"
+              class="text-seven7 font-[300] transition-all duration-300 hover:text-zero3 text-base"
             >
               {{ $t("Saudi Arabia") }}
             </div>
             <div
-              class="text-seven7 font-[300] transition-all duration-300 hover:opacity-50 text-base"
+              class="text-seven7 font-[300] transition-all duration-300 hover:text-zero3 text-base"
             >
               {{ $t("United Arab Emirates") }}
             </div>
             <div
-              class="text-seven7 font-[300] transition-all duration-300 hover:opacity-50 text-base"
+              class="text-seven7 font-[300] transition-all duration-300 hover:text-zero3 text-base"
             >
               {{ $t("Egypt") }}
             </div>
@@ -92,31 +92,31 @@
           <div class="mt-4 md:mt-6 space-y-4">
             <NuxtLink
               :to="localePath('/about-us')"
-              class="text-seven7 transition-all duration-300 block hover:opacity-50 font-[300] text-base"
+              class="text-seven7 font-[300] transition-all duration-300 block hover:text-zero3 text-base"
             >
               {{ $t("footer.aboutUs") }}
             </NuxtLink>
             <!-- <NuxtLink
               :to="localePath('/products')"
-              class="text-seven7 transition-all duration-300 block hover:opacity-50 font-[300] text-base"
+              class="text-seven7 font-[300] transition-all duration-300 block hover:text-zero3 text-base"
             >
               {{ $t("products") }}
             </NuxtLink> -->
             <NuxtLink
               :to="localePath('/partners')"
-              class="text-seven7 font-[300] transition-all duration-300 block hover:opacity-50 text-base"
+              class="text-seven7 font-[300] transition-all duration-300 block hover:text-zero3 text-base"
             >
               {{ $t("Partners and Customers") }}
             </NuxtLink>
             <NuxtLink
               :to="localePath('/contact-us')"
-              class="text-seven7 font-[300] transition-all duration-300 block hover:opacity-50 text-base"
+              class="text-seven7 font-[300] transition-all duration-300 block hover:text-zero3 text-base"
             >
               {{ $t("footer.contactUs") }}
             </NuxtLink>
             <NuxtLink
               :to="localePath('/invest-with-us')"
-              class="text-seven7 font-[300] transition-all duration-300 block hover:opacity-50 text-base"
+              class="text-seven7 font-[300] transition-all duration-300 block hover:text-zero3 text-base"
             >
               {{ $t("invest with us") }}
             </NuxtLink>

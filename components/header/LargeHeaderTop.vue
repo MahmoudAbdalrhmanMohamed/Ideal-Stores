@@ -18,10 +18,12 @@
         target="_blank"
         :to="`mailto:info@idealstores.com.sa`"
         aria-label="link"
-        class="flex items-center gap-1 text-white px-2 xl:px-4 border-x border-x-white transition-all duration-300 hover:text-zero3"
+        class="flex items-center gap-1 text-white px-2 group xl:px-4 border-x border-x-white transition-all duration-300 hover:text-zero3"
       >
         <Icon name="material-symbols:mail" size="1.5rem" />
-        <p class="text-base font-medium border-b border-b-white">
+        <p
+          class="text-base font-medium border-b group-hover:border-b-zero3 border-b-white"
+        >
           info@idealstores.com.sa
         </p>
       </NuxtLink>

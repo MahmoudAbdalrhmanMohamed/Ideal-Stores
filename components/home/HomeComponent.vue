@@ -14,7 +14,7 @@
     ></div>
     <div
       :class="locale === 'en' ? 'right-8' : 'left-8'"
-      class="absolute hidden md:block bottom-20 md:bottom-40 space-y-4 text-white"
+      class="absolute hidden lg:block bottom-20 md:bottom-40 space-y-4 text-white"
     >
       <Icon name="gg:mouse" size="2rem" />
       <p class="font-medium text-base">{{ $t("scroll down") }}</p>

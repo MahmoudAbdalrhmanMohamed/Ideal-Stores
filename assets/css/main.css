@@ -54,11 +54,11 @@ header .router-link-active {
 @-moz-document url-prefix() {
   * {
     scrollbar-width: thin;
-    scrollbar-color: white #03c8bf;
+    scrollbar-color: #03c8bf white;
   }
   .smallScrollBar {
     scrollbar-width: thin;
-    scrollbar-color: white #03c8bf;
+    scrollbar-color: #03c8bf white;
   }
 }
 

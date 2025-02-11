@@ -58,4 +58,9 @@ export default defineNuxtConfig({
   aos: {
     once: true,
   },
+  runtimeConfig: {
+    public: {
+      ConstUrl: process.env.NUXT_PUBLIC_CONSTURL,
+    },
+  },
 });

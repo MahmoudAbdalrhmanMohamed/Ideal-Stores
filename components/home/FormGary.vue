@@ -638,33 +638,38 @@ onBeforeUnmount(() => {
 
 const submit = async (values) => {
   /**/
+
+  // Company: "company"
+  // Email: "mail@mail.com"
+  // Position: "mahmoud test"
+  // Suffix: "Mr"
+  // checkboxTest: ['Pharmaceuticals']
+  // last: "last"
+  // mess: "kluyhkjhlkjhkjlhkljjhjklhjk"
+  // name: "mahmoud testing"
+  // phone:"01111725505"
+
+  console.log(values);
   try {
     loading.value = true;
 
-    // Create a new FormData instance
-    const formData = new FormData();
-
-    // Append the form fields to the FormData object
-    formData.append("username", form.name);
-    formData.append("email", form.email);
-    formData.append("password", form.newPassword);
-    formData.append("password_confirmation", form.confirmPassword);
-    formData.append("gender", String(selectedgenders.value).toLowerCase());
-    formData.append("birthday", selectedDateVal.value.backend);
-    formData.append("nationalty", values.lang);
-
-    // Append the image file if it exists
-    if (form.file) {
-      formData.append("image_file", form.file);
-    }
+    const formData = {
+      suffix: values.Suffix,
+      position: values.Position,
+      interests: values.checkboxTest,
+      last_name: values.last,
+      message: values.mess,
+      email: values.Email,
+      company: values.Company,
+      phone: values.phone,
+    };
 
     // Make the POST request with FormData
-    const response = await $fetch(`${url}/register`, {
+    const response = await $fetch(`${url}/contact-us`, {
       method: "POST",
       body: formData,
       headers: {
-        // 'Content-Type' should not be set manually when using FormData
-        // The browser will automatically set it to 'multipart/form-data'
+        "Content-Type": "Application/json",
       },
     });
 
