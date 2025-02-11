@@ -20,13 +20,15 @@
     </p>
 
     <div class="lg:max-w-[946px] mx-auto">
-      <div class="flex md:flex-row flex-col gap-4 items-stretch justify-center">
+      <div
+        class="flex md:flex-row flex-col gap-4 lg:gap-8 items-stretch justify-center"
+      >
         <div
           data-aos="fade-down"
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="lg:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
+          class="md:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
         >
           <div
             class="bg-zero3 rounded-[10px] w-12 h-12 grid place-items-center place-content-center text-white"
@@ -36,7 +38,7 @@
               name="material-symbols-light:mail-outline-sharp"
             />
           </div>
-          <div class="mt-8 md:mt-16">
+          <div class="pt-8 md:pt-16">
             <p class="text-zero03 capitalize font-semibold text-xl">
               {{ $t("footer.contactUs") }}
             </p>
@@ -47,7 +49,7 @@
               external
               aria-label="link"
               to="mailto:info@idealstores.com.sa"
-              class="underline text-three3 font-semibold mt-auto"
+              class="underline text-three3 font-semibold"
               >info@idealstores.com.sa</NuxtLink
             >
           </div>
@@ -57,7 +59,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="lg:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
+          class="md:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
         >
           <div
             class="bg-zero3 rounded-[10px] w-12 h-12 grid place-items-center place-content-center text-white"
@@ -84,7 +86,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="lg:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
+          class="md:basis-[calc(100%/3-1rem)] rounded-2xl p-6 bg-three3/[8%]"
         >
           <div
             class="bg-zero3 rounded-[10px] w-12 h-12 grid place-items-center place-content-center text-white"
@@ -636,7 +638,8 @@ onBeforeUnmount(() => {
   document.removeEventListener("click", handleClickOutside);
 });
 
-const submit = async (values) => {
+const loading = ref(false);
+const submit = async (values, { resetForm }) => {
   /**/
 
   // Company: "company"
@@ -649,7 +652,7 @@ const submit = async (values) => {
   // name: "mahmoud testing"
   // phone:"01111725505"
 
-  console.log(values);
+  console.log(values, `${url}/contact-us`);
   try {
     loading.value = true;
 
@@ -658,6 +661,7 @@ const submit = async (values) => {
       position: values.Position,
       interests: values.checkboxTest,
       last_name: values.last,
+      first_name: values.name,
       message: values.mess,
       email: values.Email,
       company: values.Company,
@@ -679,7 +683,9 @@ const submit = async (values) => {
       icon: "i-heroicons-check-badge",
       color: "green",
     });
+    resetForm();
   } catch (error) {
+    console.log(error.message);
     handleBackendErrors(error.data);
   }
 };
@@ -690,13 +696,13 @@ const toggleDropdown = () => {
 const Suffixes = ref(["Mr", "Mis"]);
 const selectedSuffixes = ref();
 
-const checkboxValue = ref(true);
-const checkboxValue2 = ref(true);
-const checkboxValue3 = ref(true);
-const checkboxValue4 = ref(true);
+// const checkboxValue = ref(true);
+// const checkboxValue2 = ref(true);
+// const checkboxValue3 = ref(true);
+// const checkboxValue4 = ref(true);
 
 const handleBackendErrors = (response) => {
-  if (response.errors) {
+  if (response?.errors) {
     let isFormFieldError = false;
 
     Object.entries(response.errors).forEach(([field, messages]) => {
@@ -725,7 +731,7 @@ const handleBackendErrors = (response) => {
       one.value = true;
       second.value = false;
     }
-  } else if (response.message) {
+  } else if (response?.message) {
     // Generic message
     toast.add({
       title: response.message,

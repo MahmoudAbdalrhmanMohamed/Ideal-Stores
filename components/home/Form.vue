@@ -638,6 +638,7 @@ onBeforeUnmount(() => {
   document.removeEventListener("click", handleClickOutside);
 });
 
+const loading = ref(false);
 const submit = async (values, { resetForm }) => {
   /**/
 
@@ -651,7 +652,7 @@ const submit = async (values, { resetForm }) => {
   // name: "mahmoud testing"
   // phone:"01111725505"
 
-  console.log(values);
+  console.log(values, `${url}/contact-us`);
   try {
     loading.value = true;
 
@@ -660,6 +661,7 @@ const submit = async (values, { resetForm }) => {
       position: values.Position,
       interests: values.checkboxTest,
       last_name: values.last,
+      first_name: values.name,
       message: values.mess,
       email: values.Email,
       company: values.Company,
@@ -683,6 +685,7 @@ const submit = async (values, { resetForm }) => {
     });
     resetForm();
   } catch (error) {
+    console.log(error.message);
     handleBackendErrors(error.data);
   }
 };
@@ -699,7 +702,7 @@ const selectedSuffixes = ref();
 // const checkboxValue4 = ref(true);
 
 const handleBackendErrors = (response) => {
-  if (response.errors) {
+  if (response?.errors) {
     let isFormFieldError = false;
 
     Object.entries(response.errors).forEach(([field, messages]) => {
@@ -728,7 +731,7 @@ const handleBackendErrors = (response) => {
       one.value = true;
       second.value = false;
     }
-  } else if (response.message) {
+  } else if (response?.message) {
     // Generic message
     toast.add({
       title: response.message,
