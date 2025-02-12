@@ -77,7 +77,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="name" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="name" class="text-red-500 text-sm" />
           </div>
           <div v-auto-animate class="w-full space-y-2">
             <label
@@ -101,7 +101,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="last" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="last" class="text-red-500 text-sm" />
           </div>
         </div>
 
@@ -127,7 +127,7 @@
             type="email"
             class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
-          <VeeErrorMessage name="Email" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="Email" class="text-red-500 text-sm" />
         </div>
 
         <!-- Phone Number Input with Country Code Dropdown -->
@@ -201,7 +201,7 @@
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
           </div>
-          <VeeErrorMessage name="phone" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="phone" class="text-red-500 text-sm" />
         </div>
 
         <div
@@ -213,7 +213,7 @@
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
             v-auto-animate
-            class="w-full relative z-40 space-y-2"
+            class="w-full relative z-50 space-y-2"
           >
             <label
               data-aos="fade-right"
@@ -235,7 +235,10 @@
                 class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
                 searchable
                 :placeholder="$t('select country')"
-                :popper="{ placement: 'bottom' }"
+                :popper="{
+                  placement: 'bottom-start',
+                  scroll: false,
+                }"
                 size="xl"
                 :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
                 v-model="selectedCountries"
@@ -244,7 +247,7 @@
               />
             </VeeField>
 
-            <VeeErrorMessage name="country" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="country" class="text-red-500 text-sm" />
           </div>
           <div
             data-aos="fade-left"
@@ -252,7 +255,7 @@
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
             v-auto-animate
-            class="w-full relative z-30 space-y-2"
+            class="w-full relative z-40 space-y-2"
           >
             <label
               data-aos="fade-right"
@@ -269,7 +272,10 @@
                 class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
                 searchable
                 :placeholder="$t('select city')"
-                :popper="{ placement: 'bottom' }"
+                :popper="{
+                  placement: 'bottom',
+                  scroll: false,
+                }"
                 size="xl"
                 :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
                 v-model="selectedCities"
@@ -277,7 +283,7 @@
               />
             </VeeField>
 
-            <VeeErrorMessage name="city" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="city" class="text-red-500 text-sm" />
           </div>
         </div>
 
@@ -310,7 +316,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="Degree" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="Degree" class="text-red-500 text-sm" />
           </div>
 
           <div
@@ -341,7 +347,7 @@
                 class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
                 searchable
                 :placeholder="$t('select year')"
-                :popper="{ placement: 'bottom' }"
+                :popper="{ placement: 'bottom', scroll: false }"
                 size="xl"
                 :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
                 v-model="selectedYears"
@@ -349,7 +355,7 @@
               />
             </VeeField>
 
-            <VeeErrorMessage name="Years" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="Years" class="text-red-500 text-sm" />
           </div>
         </div>
 
@@ -375,7 +381,7 @@
             type="text"
             class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
-          <VeeErrorMessage name="University" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="University" class="text-red-500 text-sm" />
         </div>
 
         <p class="text-seven2 flex w-full font-medium text-lg">
@@ -407,7 +413,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="job" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="job" class="text-red-500 text-sm" />
           </div>
           <div v-auto-animate class="w-full space-y-2">
             <label
@@ -431,7 +437,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="Company" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="Company" class="text-red-500 text-sm" />
           </div>
         </div>
         <div v-auto-animate class="w-full space-y-2">
@@ -456,7 +462,7 @@
             type="text"
             class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
-          <VeeErrorMessage name="Department" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="Department" class="text-red-500 text-sm" />
         </div>
 
         <div
@@ -484,10 +490,10 @@
             type="text"
             class="w-full resize-none h-[128px] text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
           />
-          <VeeErrorMessage name="mess" class="text-red-600 text-lg" />
+          <VeeErrorMessage name="mess" class="text-red-500 text-sm" />
         </div>
 
-        <div class="text-seven2 flex w-full font-medium text-lg">
+        <div class="text-seven2 flex items-center w-full font-medium text-lg">
           {{ $t("Skills & Qualifications") }}:
           <span class="font-normal text-base italic"
             >({{ $t("optional") }})</span
@@ -501,7 +507,7 @@
             data-aos-easing="ease-out-cubic"
             data-aos-delay="200"
             for="Skills"
-            class="text-three4 text-sm font-medium capitalize"
+            class="text-three4 text-sm flex items-center font-medium capitalize"
             >{{ $t("Skills") }}
             <span class="font-normal text-sm italic"
               >({{ $t("optional") }})</span
@@ -554,7 +560,7 @@
             data-aos-easing="ease-out-cubic"
             data-aos-delay="200"
             for="Qualifications"
-            class="text-three4 text-sm font-medium capitalize"
+            class="text-three4 text-sm flex items-center font-medium capitalize"
             >{{ $t("Qualifications") }}
             <span class="font-normal text-sm italic"
               >({{ $t("optional") }})</span
@@ -606,7 +612,7 @@
           </div>
         </div>
 
-        <div class="text-seven2 flex w-full font-medium text-lg">
+        <div class="text-seven2 flex items-center w-full font-medium text-lg">
           {{ $t("Reference Endearment") }}:
           <span class="font-normal text-base italic"
             >({{ $t("optional") }})</span
@@ -640,7 +646,7 @@
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="name2" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="name2" class="text-red-500 text-sm" />
           </div>
           <div v-auto-animate class="w-full space-y-2">
             <label
@@ -651,7 +657,7 @@
               for="Number"
               class="text-three4 text-sm font-medium capitalize"
               >{{ $t("Contact Number") }}
-              <span class="font-normal text-sm italic"
+              <span class="font-normal inline-block text-sm italic"
                 >({{ $t("optional") }})</span
               ></label
             >
@@ -661,24 +667,24 @@
               data-aos-easing="ease-out-cubic"
               data-aos-delay="200"
               :placeholder="$t('Contact Number')"
-              rules="alphaSpaces|min:4|max:50"
+              rules="numeric|min:4|max:50"
               name="Number"
               id="Number"
               type="text"
               class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
             />
-            <VeeErrorMessage name="Number" class="text-red-600 text-lg" />
+            <VeeErrorMessage name="Number" class="text-red-500 text-sm" />
           </div>
         </div>
 
-        <div class="text-seven2 flex w-full font-medium text-lg">
+        <div class="text-seven2 flex items-center w-full font-medium text-lg">
           {{ $t("Position") }}:
           <span class="font-normal text-base italic"
             >({{ $t("optional") }})</span
           >
         </div>
 
-        <div
+        <!-- <div
           data-aos="fade-left"
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
@@ -705,13 +711,40 @@
               class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
               searchable
               :placeholder="$t('Select position')"
-              :popper="{ placement: 'bottom' }"
+              :popper="{ placement: 'bottom',
+                  scroll: false,
+              
+              }"
               size="xl"
               :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
               v-model="selectedDegrees"
               :options="Degrees"
             />
           </VeeField>
+        </div> -->
+        <div v-auto-animate class="w-full z-0 relative space-y-2">
+          <label
+            data-aos="fade-up"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            for="Position"
+            class="text-three4 z-0 relative text-sm font-medium capitalize"
+            >{{ $t("Position") }}</label
+          >
+          <VeeField
+            data-aos="fade-down"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="200"
+            :placeholder="$t('Position')"
+            rules="alphaSpaces|min:4|max:50"
+            name="Position"
+            id="Position"
+            type="text"
+            class="w-full text-six6 z-0 relative font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+          />
+          <VeeErrorMessage name="Position" class="text-red-500 text-sm" />
         </div>
 
         <div class="text-seven2 flex w-full font-medium text-lg">
@@ -1127,6 +1160,7 @@
 import VLazyImage from "v-lazy-image";
 import icon from "@/assets/Icon.svg";
 import country22 from "@/assets/countries.json";
+import { _10 } from "#tailwind-config/theme/aspectRatio";
 const isDropdownOpen = ref(false);
 
 const selectedCountry = ref({
@@ -1176,8 +1210,71 @@ onBeforeUnmount(() => {
   document.removeEventListener("click", handleClickOutside);
 });
 
-const submit = (values) => {
+const submit = async (values) => {
   console.log(values);
+  /*
+Company: "company"
+Degree: "degree"
+Department: "depatment"
+Email: "mail@mail.com"
+Number: "asfsdfa"
+Position: undefined
+Qualifications: "" QualificationsToAdd.value
+Skills: "" SkillsToAdd.value
+University: "helwan"
+Years: 1980
+city: "Kabul"
+country: {label: 'Afghanistan', cities: Array(8)}
+file: undefined
+file3: undefined
+file4: undefined
+file5: undefined
+file6: undefined
+file7: undefined
+job: "mega"
+last: "last"
+mess: "depatment"
+name: "mahmoud"
+name2: "mmasd"
+phone: "01111725505" */
+  try {
+    loading.value = true;
+
+    const formData = {
+      suffix: values.Suffix,
+      position: values.Position,
+      interests: values.checkboxTest,
+      last_name: values.last,
+      first_name: values.name,
+      message: values.mess,
+      email: values.Email,
+      company: values.Company,
+      phone: values.phone,
+    };
+
+    // Make the POST request with FormData
+    const response = await $fetch(`${url}/contact-us`, {
+      method: "POST",
+      body: formData,
+      headers: {
+        "Content-Type": "Application/json",
+      },
+    });
+
+    toast.add({
+      title: response.message,
+      type: "success",
+      icon: "i-heroicons-check-badge",
+      color: "green",
+    });
+    resetForm();
+    loading.value = false;
+  } catch (error) {
+    loading.value = false;
+
+    console.log(error.message);
+    handleBackendErrors(error?.data || error?.message);
+  }
 };
 const toggleDropdown = () => {
   isDropdownOpen.value = !isDropdownOpen.value;
@@ -1415,6 +1512,58 @@ const changeImg2 = (event) => {
     }
   }
 };
+
+const handleBackendErrors = (response) => {
+  if (response?.errors) {
+    let isFormFieldError = false;
+
+    Object.entries(response.errors).forEach(([field, messages]) => {
+      messages.forEach((message) => {
+        toast.add({
+          title: message,
+          type: "error",
+          icon: "i-icon-park-outline-error",
+          color: "red",
+        });
+      });
+
+      // Check if the error field matches the form fields
+      if (
+        ["username", "email", "password", "password_confirmation"].includes(
+          field
+        )
+      ) {
+        isFormFieldError = true;
+      }
+    });
+
+    // If there are form field errors, reset the form state
+    if (isFormFieldError) {
+      secondShow.value = false;
+      one.value = true;
+      second.value = false;
+    }
+  } else if (response?.message) {
+    // Generic message
+    toast.add({
+      title: response.message,
+      type: "error",
+      icon: "i-icon-park-outline-error",
+      color: "red",
+    });
+  } else {
+    // Unknown error structure
+    toast.add({
+      title: "An unknown error occurred. Please try again.",
+      type: "error",
+      icon: "i-icon-park-outline-error",
+      color: "red",
+    });
+  }
+};
+const config = useRuntimeConfig();
+const url = config.public.ConstUrl;
+const loading = ref(false);
 </script>
 <style scoped>
 .test {

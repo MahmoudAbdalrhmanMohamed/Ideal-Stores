@@ -288,7 +288,7 @@
           <VeeErrorMessage name="Type" class="text-red-500 text-sm" />
         </div>
 
-        <div v-auto-animate class="w-full">
+        <div v-auto-animate class="w-full mb-4">
           <p
             data-aos="fade-down"
             data-aos-duration="300"
@@ -299,40 +299,40 @@
             {{ $t("Areas of Interest") }}
           </p>
           <div
-            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 xl:gap-8 flex-wrap w-full"
+            class="flex flex-col md:flex-row mt-2 gap-4 xl:gap-8 flex-wrap w-full"
           >
-            <label
-              v-for="(option, index) in checkboxOptions"
-              :key="index"
-              :for="`checkbox${index}`"
-              :class="
-                selectedValues.includes(option.value)
-                  ? 'border-three3 bg-three3/10'
-                  : 'border-e9 bg-white'
-              "
-              class="relative md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
-            >
-              <VeeField
-                name="checkboxHH"
-                :id="`checkbox${index}`"
-                type="checkbox"
-                rules="required"
-                :value="option.value"
-                v-model="selectedValues"
-                class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
-              />
-              <span
-                v-if="selectedValues.includes(option.value)"
-                class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+            <template v-for="(option, index) in checkboxOptions" :key="index">
+              <label
+                :for="`checkbox${index}`"
+                :class="
+                  selectedValues.includes(option.value)
+                    ? 'border-three3 bg-three3/10'
+                    : 'border-e9 bg-white'
+                "
+                class="relative md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
               >
-                <Icon name="icon-park-solid:correct" size="1rem" />
-              </span>
-              <p class="font-normal text-sm text-one2">
-                {{ $t(option.label) }}
-              </p>
-            </label>
+                <VeeField
+                  name="checkboxTest"
+                  :id="`checkbox${index}`"
+                  type="checkbox"
+                  rules="required"
+                  :value="option.value"
+                  v-model="selectedValues"
+                  class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
+                />
+                <span
+                  v-if="selectedValues.includes(option.value)"
+                  class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
+                >
+                  <Icon name="icon-park-solid:correct" size="1rem" />
+                </span>
+                <p class="font-normal text-sm text-one2">
+                  {{ $t(option.label) }}
+                </p>
+              </label>
+            </template>
           </div>
-          <VeeErrorMessage name="checkboxHH" class="text-sm text-red-500" />
+          <VeeErrorMessage name="checkboxTest" class="text-sm text-red-500" />
           <!-- <div class="flex flex-col md:flex-row my-4 gap-4 flex-wrap w-full">
           <label
             for="checkbox"
@@ -445,12 +445,12 @@
         </div> -->
         </div>
 
-        <div v-auto-animate class="w-full">
+        <div v-auto-animate class="w-full mb-4">
           <p class="text-one2 w-full flex text-sm font-medium">
             {{ $t("Investment Timeline") }}
           </p>
           <div
-            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 xl:gap-8 flex-wrap w-full"
+            class="flex flex-col md:flex-row mt-2 gap-4 xl:gap-8 flex-wrap w-full"
           >
             <label
               for="radio"
@@ -597,15 +597,13 @@
           <VeeErrorMessage name="Healthcare" class="text-red-500 text-sm" />
         </div>
 
-        <div v-auto-animate class="w-full">
+        <div v-auto-animate class="w-full my-4">
           <p class="text-one2 w-full flex text-sm font-medium">
             {{
               $t("Have you invested in the telecom/healthcare industry before?")
             }}
           </p>
-          <div
-            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 flex-wrap w-full"
-          >
+          <div class="flex flex-col md:flex-row mt-2 gap-4 flex-wrap w-full">
             <label
               for="radio3"
               :class="
@@ -672,12 +670,12 @@
           {{ $t("Meeting Preferences") }}:
         </div>
 
-        <div v-auto-animate class="w-full">
+        <div v-auto-animate class="w-full mb-4">
           <p class="text-one2 w-full flex text-sm font-medium">
             {{ $t("Preferred Meeting Format") }}
           </p>
           <div
-            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 xl:gap-8 flex-wrap w-full"
+            class="flex flex-col md:flex-row mt-2 gap-4 xl:gap-8 flex-wrap w-full"
           >
             <label
               for="Virtual"
@@ -887,7 +885,7 @@
                 searchable
                 class="w-full bg-white border rounded-lg border-d0 text-base text-six6 font-normal shadow-form ring-0"
                 :placeholder="$t('Time Zone')"
-                :popper="{ placement: 'bottom' }"
+                :popper="{ placement: 'bottom', scroll: false }"
                 size="xl"
                 :ui="{ color: { white: { outline: 'bg-white ring-0' } } }"
                 v-model="selectedTimes"
@@ -898,12 +896,12 @@
           </div>
         </div>
 
-        <div v-auto-animate class="w-full">
+        <div v-auto-animate class="w-full mb-4">
           <p class="text-one2 w-full flex text-sm font-medium">
             {{ $t("Preferred Contact Method") }}
           </p>
           <div
-            class="flex flex-col md:flex-row mt-2 mb-4 gap-4 xl:gap-8 flex-wrap w-full"
+            class="flex flex-col md:flex-row mt-2 gap-4 xl:gap-8 flex-wrap w-full"
           >
             <label
               for="Phone"
@@ -1139,7 +1137,7 @@ const checkboxOptions = ref([
   { label: "Pharmaceuticals", value: "pharmaceuticals" },
   { label: "Healthcare IT", value: "healthcare_it" },
 ]);
-const selectedValues = ref(checkboxOptions.value.map(() => false));
+const selectedValues = ref([]);
 
 const radioboxValue99 = ref();
 const radioboxValue88 = ref();
