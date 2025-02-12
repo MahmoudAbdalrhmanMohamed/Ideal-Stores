@@ -288,7 +288,7 @@
           <VeeErrorMessage name="Type" class="text-red-500 text-sm" />
         </div>
 
-        <div v-auto-animate class="w-full mb-4">
+        <div v-auto-animate class="w-full my-4">
           <p
             data-aos="fade-down"
             data-aos-duration="300"
@@ -455,7 +455,7 @@
             <label
               for="radio"
               :class="
-                radioboxValue === 'short'
+                radioboxValue === 'short-term'
                   ? 'border-three3 bg-three3/10'
                   : 'border-e9 bg-white'
               "
@@ -466,12 +466,12 @@
                 id="radio"
                 type="radio"
                 rules="required"
-                value="short"
+                value="short-term"
                 v-model="radioboxValue"
                 class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
               />
               <span
-                v-if="radioboxValue === 'short'"
+                v-if="radioboxValue === 'short-term'"
                 class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
               >
                 <Icon name="icon-park-solid:correct" size="1rem" />
@@ -484,7 +484,7 @@
             <label
               for="radio2"
               :class="
-                radioboxValue === 'long'
+                radioboxValue === 'long-term'
                   ? 'border-three3 bg-three3/10'
                   : 'border-e9 bg-white'
               "
@@ -494,13 +494,13 @@
                 name="radio"
                 id="radio2"
                 type="radio"
-                value="long"
+                value="long-term"
                 rules="required"
                 v-model="radioboxValue"
                 class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
               />
               <span
-                v-if="radioboxValue === 'long'"
+                v-if="radioboxValue === 'long-term'"
                 class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
               >
                 <Icon name="icon-park-solid:correct" size="1rem" />
@@ -558,7 +558,7 @@
               data-aos-easing="ease-out-cubic"
               data-aos-delay="200"
               :placeholder="$t('Currency')"
-              rules="required|numeric|min:2|max:15"
+              rules="required|alphaSpaces|min:2|max:15"
               name="Currency"
               id="Currency"
               type="text"
@@ -680,23 +680,23 @@
             <label
               for="Virtual"
               :class="
-                radioboxValue99 === 'Virtual'
+                radioboxValue99 === 'virtual'
                   ? 'border-three3 bg-three3/10'
                   : 'border-e9 bg-white'
               "
               class="relative md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
               <VeeField
-                name="Preferred Meeting Format"
+                name="Meeting"
                 id="Virtual"
                 type="radio"
                 rules="required"
                 v-model="radioboxValue99"
-                value="Virtual"
+                value="virtual"
                 class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
               />
               <span
-                v-if="radioboxValue99 === 'Virtual'"
+                v-if="radioboxValue99 === 'virtual'"
                 class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
               >
                 <Icon name="icon-park-solid:correct" size="1rem" />
@@ -709,23 +709,23 @@
             <label
               for="In-Person"
               :class="
-                radioboxValue99 === 'In-Person'
+                radioboxValue99 === 'in-person'
                   ? 'border-three3 bg-three3/10'
                   : 'border-e9 bg-white'
               "
               class="w-full md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
               <VeeField
-                name="Preferred Meeting Format"
+                name="Meeting"
                 rules="required"
                 id="In-Person"
                 type="radio"
-                value="In-Person"
+                value="in-person"
                 v-model="radioboxValue99"
                 class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
               />
               <span
-                v-if="radioboxValue99 === 'In-Person'"
+                v-if="radioboxValue99 === 'in-person'"
                 class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
               >
                 <Icon name="icon-park-solid:correct" size="1rem" />
@@ -736,10 +736,7 @@
               </p>
             </label>
           </div>
-          <VeeErrorMessage
-            name="Preferred Meeting Format"
-            class="text-red-500"
-          />
+          <VeeErrorMessage name="Meeting" class="text-red-500" />
         </div>
 
         <!-- <div
@@ -870,16 +867,11 @@
               data-aos-duration="300"
               data-aos-easing="ease-out-cubic"
               data-aos-delay="200"
-              for="Time Zone"
+              for="Zone"
               class="text-three4 text-sm font-medium capitalize"
               >{{ $t("Time Zone") }}</label
             >
-            <VeeField
-              rules="required"
-              id="Time Zone"
-              v-slot="{ field }"
-              name="Time Zone"
-            >
+            <VeeField rules="required" id="Zone" v-slot="{ field }" name="Zone">
               <USelectMenu
                 v-bind="field"
                 searchable
@@ -892,7 +884,7 @@
                 :options="josnDataV2"
               />
             </VeeField>
-            <VeeErrorMessage name="Time Zone" class="text-red-500 text-sm" />
+            <VeeErrorMessage name="Zone" class="text-red-500 text-sm" />
           </div>
         </div>
 
@@ -906,23 +898,23 @@
             <label
               for="Phone"
               :class="
-                radioboxValue88 === 'Phone'
+                radioboxValue88 === 'phone'
                   ? 'border-three3 bg-three3/10'
                   : 'border-e9 bg-white'
               "
               class="relative md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] w-full cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
               <VeeField
-                name="Preferred Contact Method"
+                name="PreferredContactMethod"
                 id="Phone"
                 type="radio"
                 rules="required"
                 v-model="radioboxValue88"
-                value="Phone"
+                value="phone"
                 class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
               />
               <span
-                v-if="radioboxValue88 === 'Phone'"
+                v-if="radioboxValue88 === 'phone'"
                 class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
               >
                 <Icon name="icon-park-solid:correct" size="1rem" />
@@ -935,23 +927,23 @@
             <label
               for="Email2"
               :class="
-                radioboxValue88 === 'Email2'
+                radioboxValue88 === 'email'
                   ? 'border-three3 bg-three3/10'
                   : 'border-e9 bg-white'
               "
               class="w-full md:basis-[calc(100%/2-0.5rem)] xl:basis-[calc(100%/2-1rem)] relative cursor-pointer transition-all duration-300 flex items-center gap-3 md:gap-4 rounded-lg border px-3 py-2 md:p-[12px]"
             >
               <VeeField
-                name="Preferred Contact Method"
+                name="PreferredContactMethod"
                 rules="required"
                 id="Email2"
                 type="radio"
-                value="Email2"
+                value="email"
                 v-model="radioboxValue88"
                 class="w-6 h-6 shadow appearance-none checked:bg-three3 checked:border-three3 outline-none rounded border border-d1"
               />
               <span
-                v-if="radioboxValue88 === 'Email2'"
+                v-if="radioboxValue88 === 'email'"
                 class="z-10 left-4 absolute text-white grid place-items-center place-content-center text-lg font-bold transition-all duration-200"
               >
                 <Icon name="icon-park-solid:correct" size="1rem" />
@@ -962,10 +954,7 @@
               </p>
             </label>
           </div>
-          <VeeErrorMessage
-            name="Preferred Contact Method"
-            class="text-red-500"
-          />
+          <VeeErrorMessage name="PreferredContactMethod" class="text-red-500" />
         </div>
 
         <!-- <div
@@ -1093,13 +1082,74 @@ onBeforeUnmount(() => {
   document.removeEventListener("click", handleClickOutside);
 });
 
-const submit = (values) => {
+const submit = async (values, { resetForm }) => {
   console.log(values);
+  /*
+  Amount: "5000"
+Company: "company"
+Currency: "545"
+Email: "mail@mail.com"
+Healthcare: "asdfasdfasdfasd"
+Preferred Contact Method: "Phone"
+Preferred Meeting Format: "Virtual"
+Suffix: "Mr"
+Zone: "(UTC+01:00) Belgrade, Bratislava, Budapest, Ljubljana, Prague"
+Type: "Individual"
+checkboxTest: ['medical_devices']
+name: "mahmoud fthythfghfghfg"
+phone: "01111725505"
+radio: "long"
+radio5: "yes"
+selectedDate: Sat Feb 08 2025 15:56:42 GMT+0200 (Eastern European Standard Time) {}
+  */
+  try {
+    loading.value = true;
+
+    const formData = {
+      suffix: values.Suffix,
+      fullname: values.name,
+      email: values.Email,
+      phone: values.phone,
+      company: values.Company,
+      type: values.Type,
+      area: values.checkboxTest,
+      timeline: values.radio,
+      currency: values.Currency,
+      attract_quastion: values.Healthcare,
+      invested_before: values.radio5,
+      meeting_format: values.Meeting,
+      available: selectedDateVal.value.backend,
+      timezone: values.Zone,
+      contact_method: values.PreferredContactMethod,
+      amount: values.Amount,
+    };
+
+    // Make the POST request with FormData
+    const response = await $fetch(`${url}/invests`, {
+      method: "POST",
+      body: formData,
+      headers: {
+        "Content-Type": "Application/json",
+      },
+    });
+
+    toast.add({
+      title: response.message,
+      type: "success",
+      icon: "i-heroicons-check-badge",
+      color: "green",
+    });
+    resetForm();
+    await navigateTo(localePath("/"));
+  } catch (error) {
+    console.log(error.message);
+    handleBackendErrors(error.data);
+  }
 };
 const toggleDropdown = () => {
   isDropdownOpen.value = !isDropdownOpen.value;
 };
-
+const localePath = useLocalePath();
 const { t, locale } = useI18n();
 useSeoMeta({
   title: t("seoMega.invest.title"), // Dynamically set based on language
@@ -1156,6 +1206,58 @@ const selectedDate = (val) => {
     backend: formatForBackend(date), // "dd-MM-yyyy"
   };
 };
+const handleBackendErrors = (response) => {
+  if (response?.errors) {
+    let isFormFieldError = false;
+
+    Object.entries(response.errors).forEach(([field, messages]) => {
+      messages.forEach((message) => {
+        toast.add({
+          title: message,
+          type: "error",
+          icon: "i-icon-park-outline-error",
+          color: "red",
+        });
+      });
+
+      // Check if the error field matches the form fields
+      if (
+        ["username", "email", "password", "password_confirmation"].includes(
+          field
+        )
+      ) {
+        isFormFieldError = true;
+      }
+    });
+
+    // If there are form field errors, reset the form state
+    if (isFormFieldError) {
+      secondShow.value = false;
+      one.value = true;
+      second.value = false;
+    }
+  } else if (response?.message) {
+    // Generic message
+    toast.add({
+      title: response.message,
+      type: "error",
+      icon: "i-icon-park-outline-error",
+      color: "red",
+    });
+  } else {
+    // Unknown error structure
+    toast.add({
+      title: "An unknown error occurred. Please try again.",
+      type: "error",
+      icon: "i-icon-park-outline-error",
+      color: "red",
+    });
+  }
+};
+const config = useRuntimeConfig();
+const url = config.public.ConstUrl;
+const loading = ref(false);
+const toast = useToast();
 </script>
 <style scoped>
 .test {

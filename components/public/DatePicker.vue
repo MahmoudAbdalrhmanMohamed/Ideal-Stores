@@ -26,7 +26,6 @@ defineOptions({
 
 const props = defineProps({
   modelValue: {
-    type: [Date, Object],
     default: null,
   },
 });

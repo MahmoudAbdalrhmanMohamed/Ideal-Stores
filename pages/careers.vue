@@ -795,6 +795,7 @@
           class="hidden"
           name="file"
           id="resume"
+          accept=".pdf,.doc,.docx"
         />
 
         <!-- <div
@@ -842,7 +843,9 @@
                 x
               </button>
 
-              <p class="text-base text-center font-medium text-black">
+              <p
+                class="text-base text-wrap break-all text-center font-medium text-black"
+              >
                 {{ file3.name }}
               </p>
             </div>
@@ -872,6 +875,7 @@
             class="hidden"
             name="file3"
             id="resume3"
+            accept=".pdf,.doc,.docx"
           />
 
           <label
@@ -920,6 +924,7 @@
             </div>
           </label>
           <VeeField
+            accept=".pdf,.doc,.docx"
             key="resumeField"
             @change="changeImg4"
             v-model="file4"
@@ -975,6 +980,7 @@
             </div>
           </label>
           <VeeField
+            accept=".pdf,.doc,.docx"
             key="resumeField5"
             @change="changeImg5"
             v-model="file5"
@@ -1030,6 +1036,7 @@
             </div>
           </label>
           <VeeField
+            accept=".pdf,.doc,.docx"
             key="resumeField6"
             @change="changeImg6"
             v-model="file6"
@@ -1085,6 +1092,7 @@
             </div>
           </label>
           <VeeField
+            accept=".pdf,.doc,.docx"
             key="resumeField7"
             @change="changeImg7"
             v-model="file7"
@@ -1152,6 +1160,7 @@
           {{ $t("Send message") }}
         </button>
       </VeeForm>
+      <LazyPublicLoading :loading="loading" />
     </LazyPublicGarySetion>
   </section>
 </template>
@@ -1210,7 +1219,7 @@ onBeforeUnmount(() => {
   document.removeEventListener("click", handleClickOutside);
 });
 
-const submit = async (values) => {
+const submit = async (values, { resetForm }) => {
   console.log(values);
   /*
 Company: "company"
@@ -1240,25 +1249,53 @@ phone: "01111725505" */
   try {
     loading.value = true;
 
-    const formData = {
-      suffix: values.Suffix,
-      position: values.Position,
-      interests: values.checkboxTest,
-      last_name: values.last,
-      first_name: values.name,
-      message: values.mess,
-      email: values.Email,
-      company: values.Company,
-      phone: values.phone,
-    };
+    const formData = new FormData();
+    formData.append("first_name", values.name);
+    formData.append("last_name", values.last);
+    formData.append("email", values.Email);
+    formData.append("phone", values.phone);
+    formData.append("country", values.country.label);
+    formData.append("city", values.city);
+    formData.append("degree", values.Degree);
+    formData.append("graduation_year", values.Years);
+    formData.append("university", values.University);
+    formData.append("recent_job", values.job);
+    formData.append("company", values.Company);
+    formData.append("department", values.Department);
+    formData.append("description", values.mess);
+    formData.append("skills[]", Array.from(SkillsToAdd.value));
+    formData.append("qualifications[]", Array.from(QualificationsToAdd.value));
+    formData.append("name", values.name2);
+    formData.append("contact_number", values.Number);
+    formData.append("position", values.Position);
+    formData.append("resume_file", values.file);
+    // formData.append("files", [
+    //   values.file3,
+    //   values.file4,
+    //   values.file5,
+    //   values.file6,
+    //   values.file7,
+    // ]);
+    const filesArray = [
+      values.file3,
+      values.file4,
+      values.file5,
+      values.file6,
+      values.file7,
+    ];
+    filesArray.forEach((file, index) => {
+      if (file) {
+        formData.append(`files[${index}]`, file);
+      }
+    });
 
     // Make the POST request with FormData
-    const response = await $fetch(`${url}/contact-us`, {
+    const response = await $fetch(`${url}/careers`, {
       method: "POST",
       body: formData,
-      headers: {
-        "Content-Type": "Application/json",
-      },
+      // headers: {
+      //   "Content-Type": "Application/json",
+      // },
     });
 
     toast.add({
@@ -1269,6 +1306,7 @@ phone: "01111725505" */
     });
     resetForm();
     loading.value = false;
+    router.push(localePath("/"));
   } catch (error) {
     loading.value = false;
 
@@ -1279,7 +1317,8 @@ phone: "01111725505" */
 const toggleDropdown = () => {
   isDropdownOpen.value = !isDropdownOpen.value;
 };
-
+const router = useRouter();
+const localePath = useLocalePath();
 const { t, locale } = useI18n();
 useSeoMeta({
   title: t("seoMega.careers.title"), // Dynamically set based on language

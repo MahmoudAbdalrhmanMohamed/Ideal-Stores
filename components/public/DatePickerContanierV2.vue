@@ -17,16 +17,9 @@
 </template>
 
 <script setup>
-const props = defineProps({
-  dateing: {
-    type: Date,
-    default: () => new Date(),
-  },
-});
-
 const emit = defineEmits(["newDate"]);
 import { format } from "date-fns";
-const date = ref(props.dateing);
+const date = ref(null);
 const attrs = {
   color: "primary",
   "first-day-of-week": 1,
