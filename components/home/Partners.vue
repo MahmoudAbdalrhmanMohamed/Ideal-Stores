@@ -122,13 +122,6 @@
 
 <script setup>
 import VLazyImage from "v-lazy-image";
-import w from "@/assets/anywebp/w.webp";
-// import a from "@/assets/anywebp/a.webp";
-// import e from "@/assets/anywebp/e.webp";
-// import g from "@/assets/anywebp/g.webp";
-// import o from "@/assets/anywebp/o.webp";
-// import z from "@/assets/anywebp/z.webp";
-
 const config = useRuntimeConfig();
 const url = config.public.ConstUrl;
 const nuxtApp = useNuxtApp();

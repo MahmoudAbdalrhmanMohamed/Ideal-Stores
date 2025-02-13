@@ -249,13 +249,13 @@ import one from "@/assets/1.webp";
 import two from "@/assets/2.webp";
 const { locale, t } = useI18n();
 import VLazyImage from "v-lazy-image";
-const localePath = useLocalePath();
+// const localePath = useLocalePath();
 
 import one1 from "@/assets/about/1.webp";
 import two2 from "@/assets/about/2.webp";
 import three3 from "@/assets/about/3.webp";
 import seo from "@/assets/about/seo.webp";
-import four from "@/assets/about/4.svg";
+// import four from "@/assets/about/4.svg";
 
 useSeoMeta({
   title: t("seoMega.about.title"), // Dynamically set based on language
