@@ -35,7 +35,7 @@
       :spaceBetween="20"
       :modules="[Navigation, Autoplay]"
     >
-      <SwiperSlide v-for="(slide, index) in 5" :key="index">
+      <SwiperSlide v-for="(slide, index) in dataVal.data" :key="index">
         <div
           data-aos="fade-up"
           :data-aos-duration="index * 100"
@@ -44,7 +44,7 @@
           class="bg-white h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
         >
           <v-lazy-image
-            :src="al"
+            :src="slide.image"
             alt="slide"
             class="min-w-[162px] object-cover min-h-[66px] max-w-[162px] max-h-[66px]"
           />
@@ -77,7 +77,7 @@ const { data: dataVal } = await useLazyFetch(`${url}/clients`, {
     return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
   },
 });
-console.log("clients:" + dataVal.value);
+
 </script>
 <style>
 .alx {

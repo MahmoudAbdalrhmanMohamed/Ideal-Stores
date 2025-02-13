@@ -7,16 +7,16 @@
         external
         target="_blank"
         aria-labe="link"
-        :to="`tel:+966563347296`"
+        :to="`tel:${data.data.phone_sa}`"
         class="flex items-center gap-1 text-white transition-all duration-300 hover:text-zero3"
       >
         <Icon name="material-symbols:call" size="1.5rem" />
-        <p class="text-base font-medium">+966 56 334 7296</p>
+        <p class="text-base font-medium">{{ data.data.phone_sa }}</p>
       </NuxtLink>
       <NuxtLink
         external
         target="_blank"
-        :to="`mailto:info@idealstores.com.sa`"
+        :to="`mailto:${data.data.email}`"
         aria-label="link"
         class="flex items-center gap-1 text-white px-2 group xl:px-4 border-x border-x-white transition-all duration-300 hover:text-zero3"
       >
@@ -24,7 +24,7 @@
         <p
           class="text-base font-medium border-b group-hover:border-b-zero3 border-b-white"
         >
-          info@idealstores.com.sa
+          {{ data.data.email }}
         </p>
       </NuxtLink>
       <div class="relative hidden xl:flex items-center gap-1">
@@ -129,7 +129,7 @@
           external
           target="_blank"
           aria-label="link"
-          :to="`https://www.facebook.com/profile.php?id=61572927509317`"
+          :to="`${data.data.facebook}`"
         >
           <Icon
             name="mdi:facebook-box"
@@ -141,7 +141,7 @@
           target="_blank"
           external
           aria-label="link"
-          :to="`https://www.instagram.com/isp.harma?igsh=MXB3bjlnMzFjZWl2bg==`"
+          :to="`${data.data.instagram}`"
         >
           <Icon
             name="mingcute:instagram-fill"
@@ -153,7 +153,7 @@
           target="_blank"
           external
           aria-label="link"
-          :to="`https://www.linkedin.com/company/idealstores/`"
+          :to="`${data.data.linkedin}`"
         >
           <Icon
             name="cib:linkedin"
@@ -165,7 +165,7 @@
           target="_blank"
           external
           aria-label="link"
-          :to="`https://youtube.com/@idealstorespharma?si=k5FvHEvranctwxwq`"
+          :to="`${data.data.youtube}`"
         >
           <Icon
             name="uil:youtube"
@@ -177,7 +177,7 @@
           target="_blank"
           external
           aria-label="link"
-          :to="`https://x.com/isp_healthcare?s=21`"
+          :to="`${data.data.twitter}`"
         >
           <Icon
             name="line-md:twitter-x"
@@ -231,6 +231,16 @@ const setActiveCountry = (key) => {
   active.value = key;
   show.value = false;
 };
+
+const config = useRuntimeConfig();
+const url = config.public.ConstUrl;
+const nuxtApp = useNuxtApp();
+const { data } = await useLazyFetch(`${url}/settings`, {
+  getCachedData: (key) => {
+    return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
+  },
+});
+
 </script>
 
 <style scoped>

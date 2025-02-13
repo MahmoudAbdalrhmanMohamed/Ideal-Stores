@@ -20,7 +20,7 @@
       <p class="font-medium text-base">{{ $t("scroll down") }}</p>
     </div>
     <NuxtLink
-      :to="`https://wa.me/966563347296`"
+      :to="data.data.whatsapp"
       external
       target="_blank"
       aria-label="link"
@@ -106,6 +106,14 @@ useHead({
 
 const localePath = useLocalePath();
 const { locale } = useI18n();
+const config = useRuntimeConfig();
+const url = config.public.ConstUrl;
+const nuxtApp = useNuxtApp();
+const { data } = await useLazyFetch(`${url}/settings`, {
+  getCachedData: (key) => {
+    return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
+  },
+});
 </script>
 
 <style scoped>

@@ -7,14 +7,15 @@
       class="grid grid-cols-1 NotTooSmall:grid-cols-2 place-items-center sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 px-6 lg:px-16 xl:px-24 my-8"
     >
       <div
-        v-for="da in 15"
+        v-for="da in data.data"
+        :key="da"
         data-aos="zoom-in-down"
         data-aos-duration="300"
         data-aos-easing="ease-out-cubic"
         data-aos-delay="200"
         class="bg-white rounded-lg w-[148px] h-[148px] max-w-[148px] max-h-[148px] grid place-items-center place-content-center md:basis-[calc(100%/6-2rem)]"
       >
-        <v-lazy-image :src="w" alt="img" class="object-cover" />
+        <v-lazy-image :src="da.image" alt="img" class="object-cover" />
       </div>
       <!-- <div
         data-aos="zoom-in-down"
@@ -136,5 +137,5 @@ const { data } = await useLazyFetch(`${url}/partners`, {
     return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
   },
 });
-console.log("parteners:" + data.value);
+
 </script>

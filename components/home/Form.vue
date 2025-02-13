@@ -48,9 +48,9 @@
             <NuxtLink
               external
               aria-label="link"
-              to="mailto:info@idealstores.com.sa"
+              :to="`mailto:${data.data.email}`"
               class="underline text-three3 font-semibold"
-              >info@idealstores.com.sa</NuxtLink
+              >{{ data.data.email }}</NuxtLink
             >
           </div>
         </div>
@@ -77,7 +77,7 @@
               {{ $t("See you at our location!") }}
             </p>
             <div class="underline text-three3 font-semibold">
-              {{ $t("Al Morabaa District, Riyadh") }}
+              {{ data.data.address }}
             </div>
           </div>
         </div>
@@ -103,10 +103,10 @@
             <NuxtLink
               external
               aria-label="link"
-              to="tel:+966563347296"
+              :to="`tel:${data.data.phone_sa}`"
               class="underline text-three3 font-semibold flex items-end"
             >
-              +966 56 334 7296</NuxtLink
+              {{ data.data.phone_sa }}</NuxtLink
             >
           </div>
         </div>
@@ -751,6 +751,14 @@ const handleBackendErrors = (response) => {
   }
 };
 const toast = useToast();
+
 const config = useRuntimeConfig();
 const url = config.public.ConstUrl;
+const nuxtApp = useNuxtApp();
+const { data } = await useLazyFetch(`${url}/settings`, {
+  getCachedData: (key) => {
+    return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
+  },
+});
+
 </script>

@@ -36,30 +36,30 @@
             <NuxtLink
               external
               aria-labe="link"
-              :to="`tel:+966563347296`"
+              :to="`tel:${data.data.phone_sa}`"
               class="flex items-center gap-1 text-seven7 transition-all duration-300 hover:text-zero3 font-[300] text-base"
             >
               <Icon name="material-symbols:call" size="1.5rem" />
-              <p class="text-base font-[300]">+966 56 334 7296</p>
+              <p class="text-base font-[300]">{{ data.data.phone_sa }}</p>
             </NuxtLink>
             <NuxtLink
               external
               aria-labe="link"
-              :to="`tel:+201010641600`"
+              :to="`tel:${data.data.phone_eg}`"
               class="flex items-center gap-1 text-seven7 font-[300] transition-all duration-300 hover:text-zero3 text-base"
             >
               <Icon name="material-symbols:call" size="1.5rem" />
-              <p class="text-base font-[300]">+20 1010 64 1600</p>
+              <p class="text-base font-[300]">{{ data.data.phone_eg }}</p>
             </NuxtLink>
 
             <NuxtLink
               external
-              :to="`mailto:info@idealstores.com.sa`"
+              :to="`mailto:${data.data.email}`"
               aria-label="link"
               class="flex items-center gap-1 text-seven7 font-[300] transition-all duration-300 hover:text-zero3 text-base"
             >
               <Icon name="material-symbols:mail" size="1.5rem" />
-              <p class="text-base font-[300]">info@idealstores.com.sa</p>
+              <p class="text-base font-[300]">{{ data.data.email }}</p>
             </NuxtLink>
           </div>
         </div>
@@ -134,7 +134,7 @@
               external
               target="_blank"
               aria-label="link"
-              :to="`https://www.facebook.com/profile.php?id=61572927509317`"
+              :to="data.data.facebook"
             >
               <Icon
                 name="mdi:facebook-box"
@@ -146,7 +146,7 @@
               target="_blank"
               external
               aria-label="link"
-              :to="`https://www.instagram.com/isp.harma?igsh=MXB3bjlnMzFjZWl2bg==`"
+              :to="data.data.instagram"
             >
               <Icon
                 name="mingcute:instagram-fill"
@@ -158,7 +158,7 @@
               target="_blank"
               external
               aria-label="link"
-              :to="`https://www.linkedin.com/company/idealstores/`"
+              :to="data.data.linkedin"
             >
               <Icon
                 name="cib:linkedin"
@@ -170,7 +170,7 @@
               target="_blank"
               external
               aria-label="link"
-              :to="`https://youtube.com/@idealstorespharma?si=k5FvHEvranctwxwq`"
+              :to="data.data.youtube"
             >
               <Icon
                 name="uil:youtube"
@@ -182,7 +182,7 @@
               target="_blank"
               external
               aria-label="link"
-              :to="`https://x.com/isp_healthcare?s=21`"
+              :to="data.data.twitter"
             >
               <Icon
                 name="line-md:twitter-x"
@@ -231,6 +231,16 @@ import img from "@/assets/footer/footer.webp";
 const localePath = useLocalePath();
 const { locale } = useI18n();
 import logo from "@/assets/logo.webp";
+
+const config = useRuntimeConfig();
+const url = config.public.ConstUrl;
+const nuxtApp = useNuxtApp();
+const { data } = await useLazyFetch(`${url}/settings`, {
+  getCachedData: (key) => {
+    return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
+  },
+});
+
 </script>
 
 <style>
