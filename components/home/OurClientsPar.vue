@@ -124,15 +124,15 @@
 </template>
 
 <script setup>
-import al from "@/assets/clients/al.webp";
-import ald from "@/assets/clients/ald.webp";
-import et from "@/assets/clients/et.webp";
-import me from "@/assets/clients/me.webp";
-import alm from "@/assets/clients/alm.webp";
-import bo from "@/assets/clients/bo.webp";
-import na from "@/assets/clients/na.webp";
-import qa from "@/assets/clients/qa.webp";
-import ta from "@/assets/clients/ta.webp";
+  // import al from "@/assets/clients/al.webp";
+  // import ald from "@/assets/clients/ald.webp";
+  // import et from "@/assets/clients/et.webp";
+  // import me from "@/assets/clients/me.webp";
+  // import alm from "@/assets/clients/alm.webp";
+  // import bo from "@/assets/clients/bo.webp";
+  // import na from "@/assets/clients/na.webp";
+  // import qa from "@/assets/clients/qa.webp";
+  // import ta from "@/assets/clients/ta.webp";
 
 import VLazyImage from "v-lazy-image";
 
