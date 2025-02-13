@@ -127,13 +127,14 @@ import g from "@/assets/anywebp/g.webp";
 import o from "@/assets/anywebp/o.webp";
 import z from "@/assets/anywebp/z.webp";
 
-/*const config = useRuntimeConfig();
-const url = config.public.ConstUrl;
-const nuxtApp = useNuxtApp();
-const { data } = useLazyFetch(`${url}/partners`, {
-  getCacheData: (key) => {
-    return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
-  },
-});
-console.log(data.value);*/
+// const config = useRuntimeConfig();
+// const url = config.public.ConstUrl;
+// const nuxtApp = useNuxtApp();
+// const { data } = useLazyFetch(`${url}/partners`, {
+//   getCacheData: (key) => {
+//     return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
+//   },
+// });
+// console.log(data.value);
+
 </script>

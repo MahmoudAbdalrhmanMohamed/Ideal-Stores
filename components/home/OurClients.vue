@@ -76,15 +76,16 @@ import ta from "@/assets/clients/ta.webp";
 const data = ref([al, na, ta, alm, qa, bo, al, na, ta, alm, qa, bo]);
 import VLazyImage from "v-lazy-image";
 
-/*const config = useRuntimeConfig();
-const url = config.public.ConstUrl;
-const nuxtApp = useNuxtApp();
-const { data: dataVal } = useLazyFetch(`${url}/clients`, {
-  getCachedData: (key) => {
-    return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
-  },
-});
-console.log(dataVal.value);*/
+// const config = useRuntimeConfig();
+// const url = config.public.ConstUrl;
+// const nuxtApp = useNuxtApp();
+// const { data: dataVal } = useLazyFetch(`${url}/clients`, {
+//   getCachedData: (key) => {
+//     return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
+//   },
+// });
+// console.log(dataVal.value);
+
 </script>
 <style>
 .alx {

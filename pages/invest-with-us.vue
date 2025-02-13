@@ -145,77 +145,78 @@
 
         <!-- Phone Number Input with Country Code Dropdown -->
         <div v-auto-animate class="w-full relative z-50 space-y-2">
-          <label
+        <label
+          data-aos="fade-right"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
+          for="phone"
+          class="text-three4 text-sm font-medium capitalize"
+          >{{ $t("Phone Number") }}</label
+        >
+        <div
+          data-aos="fade-left"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="200"
+          class="flex gap-2"
+        >
+          <!-- Country Code Dropdown -->
+          <div class="relative w-1/3">
+            <button
+              type="button"
+              @click="toggleDropdown"
+              class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4 flex items-center justify-between"
+            >
+              {{ selectedCountry.short }}
+              <svg
+                class="w-4 h-4 ml-2"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                ></path>
+              </svg>
+            </button>
+            <div
+              v-if="isDropdownOpen"
+              class="absolute z-[9999] mt-1 w-full bg-white border border-d0 shadow-form rounded-lg"
+            >
+              <ul>
+                <li
+                  v-for="country in countries"
+                  :key="country.code"
+                  @click="selectCountry(country)"
+                  class="px-4 py-2 hover:bg-gray-100 cursor-pointer"
+                >
+                  {{ country.name }} ({{ country.code }})
+                </li>
+              </ul>
+            </div>
+          </div>
+          <!-- Phone Number Input -->
+          <VeeField
             data-aos="fade-right"
             data-aos-duration="300"
             data-aos-easing="ease-out-cubic"
             data-aos-delay="200"
-            for="phone"
-            class="text-three4 text-sm font-medium capitalize"
-            >{{ $t("Phone Number") }}</label
-          >
-          <div
-            data-aos="fade-left"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="200"
-            class="flex gap-2"
-          >
-            <!-- Country Code Dropdown -->
-            <div class="relative w-1/3">
-              <button
-                type="button"
-                @click="toggleDropdown"
-                class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4 flex items-center justify-between"
-              >
-                {{ selectedCountry.short }}
-                <svg
-                  class="w-4 h-4 ml-2"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M19 9l-7 7-7-7"
-                  ></path>
-                </svg>
-              </button>
-              <div
-                v-if="isDropdownOpen"
-                class="absolute z-[9999] mt-1 w-full bg-white border border-d0 shadow-form rounded-lg"
-              >
-                <ul>
-                  <li
-                    v-for="country in countries"
-                    :key="country.code"
-                    @click="selectCountry(country)"
-                    class="px-4 py-2 hover:bg-gray-100 cursor-pointer"
-                  >
-                    {{ country.name }} ({{ country.code }})
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <!-- Phone Number Input -->
-            <VeeField
-              data-aos="fade-right"
-              data-aos-duration="300"
-              data-aos-easing="ease-out-cubic"
-              data-aos-delay="200"
-              :placeholder="selectedCountry.placeholder"
-              rules="required|numeric|min:8|max:15"
-              name="phone"
-              id="phone"
-              type="tel"
-              class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
-            />
-          </div>
-          <VeeErrorMessage name="phone" class="text-red-500 text-sm" />
+            :placeholder="selectedCountry.placeholder"
+            rules="required|min:8|max:15"
+            name="phone"
+            v-model="selectedCountry.code"
+            id="phone"
+            type="tel"
+            class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
+          />
         </div>
+        <VeeErrorMessage name="phone" class="text-red-500 text-sm" />
+      </div>
 
         <div v-auto-animate class="w-full space-y-2">
           <label

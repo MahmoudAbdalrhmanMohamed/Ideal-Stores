@@ -350,6 +350,7 @@
             :placeholder="selectedCountry.placeholder"
             rules="required|min:8|max:15"
             name="phone"
+            v-model="selectedCountry.code"
             id="phone"
             type="tel"
             class="w-full text-six6 font-normal text-base placeholder:text-base placeholder:text-six6 placeholder:font-normal outline-none bg-white border border-d0 shadow-form rounded-lg py-3 px-4"
