@@ -61,7 +61,7 @@
 
 <script setup>
 import { Swiper, SwiperSlide } from "swiper/vue";
-import { Navigation, Autoplay, EffectFade } from "swiper/modules";
+import { Navigation, Autoplay } from "swiper/modules";
 import "swiper/css";
 
 import VLazyImage from "v-lazy-image";
