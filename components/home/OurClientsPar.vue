@@ -20,105 +20,14 @@
         data-aos-duration="300"
         data-aos-easing="ease-out-cubic"
         data-aos-delay="100"
-        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
+        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] rounded-lg shadow-slide grid place-items-center place-content-center"
       >
         <v-lazy-image
           :src="data.image"
           alt="slide"
-          class="object-cover min-w-[168px] min-h-[64px] max-w-[168px] max-h-[64px]"
+          class="object-contain h-[148px] rounded-lg"
         />
       </div>
-      <!-- <div
-        data-aos="fade-right"
-        data-aos-duration="300"
-        data-aos-easing="ease-out-cubic"
-        data-aos-delay="100"
-        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
-      >
-        <v-lazy-image
-          :src="na"
-          alt="slide"
-          class="object-cover min-w-[112px] min-h-[72px] max-w-[112px] max-h-[72px]"
-        />
-      </div>
-      <div
-        data-aos="fade-left"
-        data-aos-duration="300"
-        data-aos-easing="ease-out-cubic"
-        data-aos-delay="100"
-        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
-      >
-        <v-lazy-image
-          :src="ta"
-          alt="slide"
-          class="object-cover min-w-[140px] min-h-[67px] max-w-[140px] max-h-[67px]"
-        />
-      </div>
-      <div
-        data-aos="fade-right"
-        data-aos-duration="300"
-        data-aos-easing="ease-out-cubic"
-        data-aos-delay="100"
-        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
-      >
-        <v-lazy-image
-          :src="alm"
-          alt="slide"
-          class="object-cover min-w-[142px] min-h-[80px] max-w-[142px] max-h-[80px]"
-        />
-      </div>
-      <div
-        data-aos="fade-left"
-        data-aos-duration="300"
-        data-aos-easing="ease-out-cubic"
-        data-aos-delay="100"
-        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
-      >
-        <v-lazy-image
-          :src="me"
-          alt="slide"
-          class="object-cover min-w-[158px] min-h-[86px] max-w-[158px] max-h-[86px]"
-        />
-      </div>
-      <div
-        data-aos="fade-right"
-        data-aos-duration="300"
-        data-aos-easing="ease-out-cubic"
-        data-aos-delay="100"
-        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
-      >
-        <v-lazy-image
-          :src="et"
-          alt="slide"
-          class="object-cover min-w-[126px] min-h-[68px] max-w-[126px] max-h-[68px]"
-        />
-      </div>
-      <div
-        data-aos="fade-left"
-        data-aos-duration="300"
-        data-aos-easing="ease-out-cubic"
-        data-aos-delay="100"
-        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
-      >
-        <v-lazy-image
-          :src="bo"
-          alt="slide"
-          class="object-cover min-w-[104px] min-h-[66px] max-w-[104px] max-h-[66px]"
-        />
-      </div>
-      <div
-        data-aos="fade-right"
-        data-aos-duration="300"
-        data-aos-easing="ease-out-cubic"
-        data-aos-delay="100"
-        class="bg-white w-[141px] md:basis-[calc(100%/4-2rem)] h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
-      >
-        <v-lazy-image
-          :src="ald"
-          alt="slide"
-          class="object-contain min-w-[141px] min-h-[57px] max-w-[141px] max-h-[57px]"
-        />
-      </div> -->
     </div>
   </LazyPublicGarySetion>
 </template>

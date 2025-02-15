@@ -4,7 +4,7 @@
       {{ $t("Our Partners") }}
     </p>
     <div
-      class="grid grid-cols-1 NotTooSmall:grid-cols-2 place-items-center sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 px-6 lg:px-16 xl:px-24 my-8"
+      class="grid grid-cols-1 NotTooSmall:grid-cols-2 place-items-center sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-8 px-6 lg:px-16 xl:px-24 my-8"
     >
       <div
         v-for="da in data.data"
@@ -15,7 +15,7 @@
         data-aos-delay="200"
         class="bg-white rounded-lg w-[148px] h-[148px] max-w-[148px] max-h-[148px] grid place-items-center place-content-center md:basis-[calc(100%/6-2rem)]"
       >
-        <v-lazy-image :src="da.image" alt="img" class="object-cover" />
+        <v-lazy-image :src="da.image" alt="img" class="object-contain" />
       </div>
       <!-- <div
         data-aos="zoom-in-down"
@@ -130,5 +130,4 @@ const { data } = await useLazyFetch(`${url}/partners`, {
     return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
   },
 });
-
 </script>

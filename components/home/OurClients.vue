@@ -41,13 +41,18 @@
           :data-aos-duration="index * 100"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="200"
-          class="bg-white h-[80px] rounded-full shadow-slide grid place-items-center place-content-center"
+          class="bg-white rounded-lg shadow-slide grid place-items-center place-content-center"
         >
           <v-lazy-image
             :src="slide.image"
             alt="slide"
-            class="min-w-[162px] object-cover min-h-[66px] max-w-[162px] max-h-[66px]"
+            class="object-contain rounded-lg h-[148px]"
           />
+          <!-- <v-lazy-image
+            :src="slide.image"
+            alt="slide"
+            class="min-w-[162px] object-contain min-h-[66px] max-w-[162px] max-h-[66px]"
+          /> -->
         </div>
       </SwiperSlide>
     </Swiper>
@@ -69,7 +74,6 @@ const { data: dataVal } = await useLazyFetch(`${url}/clients`, {
     return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
   },
 });
-
 </script>
 <style>
 .alx {
