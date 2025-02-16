@@ -92,6 +92,15 @@
           >
             {{ $t("ceoTitle") }}
           </p>
+          <p
+            data-aos="fade-down"
+            data-aos-duration="300"
+            data-aos-easing="ease-out-cubic"
+            data-aos-delay="100"
+            class="text-two9 font-[300] text-base pt-4 md:text-xl"
+          >
+            {{ $t("desthre") }}
+          </p>
         </div>
         <v-lazy-image
           :src="seo"
@@ -168,7 +177,7 @@
               />
             </NuxtLink>
             <NuxtLink
-              :to="`https://www.linkedin.com/in/kamel-deraz-9335b928/`"
+              :to="`mailto:Kderaz@idealstores.com.sa`"
               external
               target="_blank"
               aria-label="link"
@@ -191,7 +200,7 @@
           <v-lazy-image
             :src="john"
             alt="img"
-            class="rounded-full bg-white object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
+            class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
           />
           <div class="space-y-1 text-center">
             <p class="text-one0 font-semibold text-xl md:text-2xl">
@@ -205,27 +214,20 @@
               {{ $t("KamalDes") }}
             </p> -->
           <div class="flex items-center py-4 gap-2 justify-center">
+            <Icon
+              name="lineicons:linkedin"
+              class="rounded block text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+              size="2rem"
+            />
             <NuxtLink
-              :to="`https://www.linkedin.com/in/maher-moazin-209aa4282/`"
-              external
-              target="_blank"
-              aria-label="link"
-            >
-              <Icon
-                name="lineicons:linkedin"
-                class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
-                size="2rem"
-              />
-            </NuxtLink>
-            <NuxtLink
-              :to="`mailto:info@idealstores.com.sa`"
+              :to="`mailto:john@osichicago.com`"
               external
               target="_blank"
               aria-label="link"
             >
               <Icon
                 name="line-md:email-filled"
-                class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+                class="rounded block text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
                 size="2rem"
               />
             </NuxtLink>
@@ -268,7 +270,7 @@
               />
             </NuxtLink>
             <NuxtLink
-              :to="`https://www.linkedin.com/in/ahmed-kamel-33917b233/`"
+              :to="`mailto:akamil@idealstores.com.sa`"
               external
               target="_blank"
               aria-label="link"
