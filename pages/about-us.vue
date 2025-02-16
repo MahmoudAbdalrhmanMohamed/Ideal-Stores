@@ -29,7 +29,7 @@
           data-aos-delay="100"
           :src="one"
           alt="img"
-          class="rounded-[12px] w-full md:h-[350px] lg:h-[514px]"
+          class="rounded-[12px] w-full object-cover md:h-[350px] lg:h-[514px]"
         />
         <v-lazy-image
           data-aos="fade-left"
@@ -88,9 +88,9 @@
             data-aos-duration="300"
             data-aos-easing="ease-out-cubic"
             data-aos-delay="100"
-            class="text-two9 font-[300] text-base md:text-xl"
+            class="text-gray-400 font-[300] text-base md:text-xl"
           >
-            {{ $t("desthre") }}
+            {{ $t("ceoTitle") }}
           </p>
         </div>
         <v-lazy-image
@@ -136,7 +136,7 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="space-y-2 order-2 lg:order-1 text-center lg:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+          class="space-y-2 order-1 lg:order-2 relative lg:-top-24 text-center lg:basis-[calc(100%/3-12px)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
         >
           <v-lazy-image
             :src="two2"
@@ -155,16 +155,30 @@
               {{ $t("desabout") }}
             </p> -->
           <div class="flex items-center py-4 gap-2 justify-center">
-            <Icon
-              name="lineicons:linkedin"
-              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
-              size="2rem"
-            />
-            <Icon
-              name="line-md:email-filled"
-              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
-              size="2rem"
-            />
+            <NuxtLink
+              :to="`https://www.linkedin.com/in/kamel-deraz-9335b928/`"
+              external
+              target="_blank"
+              aria-label="link"
+            >
+              <Icon
+                name="lineicons:linkedin"
+                class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+                size="2rem"
+              />
+            </NuxtLink>
+            <NuxtLink
+              :to="`https://www.linkedin.com/in/kamel-deraz-9335b928/`"
+              external
+              target="_blank"
+              aria-label="link"
+            >
+              <Icon
+                name="line-md:email-filled"
+                class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+                size="2rem"
+              />
+            </NuxtLink>
           </div>
         </div>
         <div
@@ -172,35 +186,49 @@
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
           data-aos-delay="100"
-          class="space-y-2 text-center order-1 lg:order-2 relative lg:-top-24 lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
+          class="space-y-2 text-center order-2 lg:order-1 lg:basis-[calc(100%/3-1.5rem)] transition-all duration-300 hover:shadow-lg rounded-lg p-4"
         >
           <v-lazy-image
-            :src="one1"
+            :src="john"
             alt="img"
-            class="rounded-full object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
+            class="rounded-full bg-white object-cover w-[200px] h-[200px] mx-auto md:w-[300px] md:h-[300px]"
           />
           <div class="space-y-1 text-center">
             <p class="text-one0 font-semibold text-xl md:text-2xl">
-              Dr. Maher Saleh
+              John W Harrington
             </p>
             <p class="text-three3 font-medium text-lg md:text-xl">
-              {{ $t("Founder & CEO") }}
+              {{ $t("Development Director") }}
             </p>
           </div>
           <!-- <p class="text-six6 font-[400] text-sm md:text-base">
               {{ $t("KamalDes") }}
             </p> -->
           <div class="flex items-center py-4 gap-2 justify-center">
-            <Icon
-              name="lineicons:linkedin"
-              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
-              size="2rem"
-            />
-            <Icon
-              name="line-md:email-filled"
-              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
-              size="2rem"
-            />
+            <NuxtLink
+              :to="`https://www.linkedin.com/in/maher-moazin-209aa4282/`"
+              external
+              target="_blank"
+              aria-label="link"
+            >
+              <Icon
+                name="lineicons:linkedin"
+                class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+                size="2rem"
+              />
+            </NuxtLink>
+            <NuxtLink
+              :to="`mailto:info@idealstores.com.sa`"
+              external
+              target="_blank"
+              aria-label="link"
+            >
+              <Icon
+                name="line-md:email-filled"
+                class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+                size="2rem"
+              />
+            </NuxtLink>
           </div>
         </div>
         <div
@@ -227,16 +255,30 @@
               {{ $t("desabout") }}
             </p> -->
           <div class="flex items-center py-4 gap-2 justify-center">
-            <Icon
-              name="lineicons:linkedin"
-              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
-              size="2rem"
-            />
-            <Icon
-              name="line-md:email-filled"
-              class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
-              size="2rem"
-            />
+            <NuxtLink
+              :to="`https://www.linkedin.com/in/ahmed-kamel-33917b233/`"
+              external
+              target="_blank"
+              aria-label="link"
+            >
+              <Icon
+                name="lineicons:linkedin"
+                class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+                size="2rem"
+              />
+            </NuxtLink>
+            <NuxtLink
+              :to="`https://www.linkedin.com/in/ahmed-kamel-33917b233/`"
+              external
+              target="_blank"
+              aria-label="link"
+            >
+              <Icon
+                name="line-md:email-filled"
+                class="rounded text-white bg-nine8 hover:bg-zero3 transition-all duration-300"
+                size="2rem"
+              />
+            </NuxtLink>
           </div>
         </div>
       </div>
@@ -255,6 +297,7 @@ import one1 from "@/assets/about/1.webp";
 import two2 from "@/assets/about/2.webp";
 import three3 from "@/assets/about/3.webp";
 import seo from "@/assets/about/seo.webp";
+import john from "@/assets/about/john.webp";
 // import four from "@/assets/about/4.svg";
 
 useSeoMeta({
