@@ -1,7 +1,7 @@
 <template>
   <section class="w-screen relative h-screen">
     <video
-      :src="home"
+      :src="isMobile ? homeV2 : home"
       class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
       autoplay
       muted
@@ -82,27 +82,49 @@
 </template>
 
 <script setup>
+import homeV2 from "@/assets/home.mp4";
 import home from "@/assets/home.webm";
 import whatsapp from "@/assets/whatsapp.webm";
-
-useHead({
-  link: [
-    {
-      rel: "preload",
-      fetchpriority: "high",
-      as: "video",
-      href: home,
-      type: "video/webm",
-    },
-    {
-      rel: "preload",
-      fetchpriority: "high",
-      as: "video",
-      href: whatsapp,
-      type: "video/webm",
-    },
-  ],
-});
+const { isMobile } = useDevice();
+if (isMobile) {
+  useHead({
+    link: [
+      {
+        rel: "preload",
+        fetchpriority: "high",
+        as: "video",
+        href: homeV2,
+        type: "video/mp4",
+      },
+      {
+        rel: "preload",
+        fetchpriority: "high",
+        as: "video",
+        href: whatsapp,
+        type: "video/mp4",
+      },
+    ],
+  });
+} else {
+  useHead({
+    link: [
+      {
+        rel: "preload",
+        fetchpriority: "high",
+        as: "video",
+        href: home,
+        type: "video/mp4",
+      },
+      {
+        rel: "preload",
+        fetchpriority: "high",
+        as: "video",
+        href: whatsapp,
+        type: "video/mp4",
+      },
+    ],
+  });
+}
 
 const localePath = useLocalePath();
 const { locale } = useI18n();

@@ -29,6 +29,8 @@ export default defineNuxtConfig({
     "@nuxt/ui",
     "nuxt-aos",
     "@vueuse/nuxt",
+    "@nuxtjs/seo",
+    "@nuxtjs/device",
   ],
 
   devServer: {
@@ -48,7 +50,18 @@ export default defineNuxtConfig({
     },
     pageTransition: { name: "page", mode: "out-in" },
   },
-
+  routeRules: {
+    "/": { prerender: true },
+    "/careers": { prerender: true },
+    "/about-us": { prerender: true },
+    "/contact-us": { prerender: true },
+    "/partners": { prerender: true },
+  },
+  nitro: {
+    prerender: {
+      routes: ["/", "/partners", "/about-us", "/contact-us", "/careers"],
+    },
+  },
   colorMode: {
     preference: "light",
   },
