@@ -6,10 +6,9 @@
       class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
       autoplay
       muted
-      loading="eager"
+      loading="lazy"
       loop
-      preload
-      fetchpriority="high"
+      preload="auto"
     ></video>
     <div
       class="test w-full h-full object-cover -z-10 absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2"
@@ -59,7 +58,7 @@
         {{ $t("innovatingHealthcare") }}
       </div>
       <h1
-        class="mt-2 mb-8 max-w-[300px]  md:max-w-[709px] mx-auto md:mx-0 text-white font-[300] text-center md:text-start text-lg md:text-2xl"
+        class="mt-2 mb-8 max-w-[300px] md:max-w-[709px] mx-auto md:mx-0 text-white font-[300] text-center md:text-start text-lg md:text-2xl"
       >
         {{ $t("Delivering") }}
       </h1>
