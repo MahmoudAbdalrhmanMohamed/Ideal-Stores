@@ -9,7 +9,6 @@
     <!-- <LazyHomeProducts /> -->
     <LazyHomeGallery />
     <LazyHomeForm />
-    
   </div>
 </template>
 <script setup>
@@ -33,5 +32,9 @@ useSeoMeta({
   twitterImage: "https://medical-lake-pi.vercel.app/logo.webp",
   twitterCard: "summary",
   fbAppId: "123456789",
+});
+
+defineRouteRules({
+  prerender: true,
 });
 </script>

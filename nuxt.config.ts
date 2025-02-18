@@ -81,4 +81,7 @@ export default defineNuxtConfig({
     trailingSlash: true,
     canonical: "https://www.idealstores.com.sa",
   },
+  experimental: {
+    inlineRouteRules: true,
+  },
 });

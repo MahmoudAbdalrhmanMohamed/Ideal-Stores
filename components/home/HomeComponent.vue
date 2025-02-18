@@ -6,14 +6,16 @@
       class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
       autoplay
       muted
+      loading="eager"
       loop
-      preload="auto"
+      preload
       fetchpriority="high"
     ></video>
     <div
       class="test w-full h-full object-cover -z-10 absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2"
     ></div>
     <div
+      v-if="$device.isDesktop"
       :class="locale === 'en' ? 'right-8' : 'left-8'"
       class="absolute hidden lg:block bottom-20 md:bottom-40 space-y-4 text-white"
     >
