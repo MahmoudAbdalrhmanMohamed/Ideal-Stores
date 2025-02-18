@@ -6,10 +6,12 @@
       class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
       autoplay
       muted
-      loading="lazy"
+      :loading="$device.isMobile ? 'lazy' : 'eager'"
       loop
-      preload="none"
+      :fetchpriority="$device.isMobile ? 'low' : 'high'"
+      :preload="$device.isMobile ? 'none' : 'auto'"
     ></video>
+
     <div
       class="test w-full h-full object-cover -z-10 absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2"
     ></div>
