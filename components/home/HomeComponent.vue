@@ -10,6 +10,8 @@
         playsinline
         preload="metadata"
         autoplay
+        loading="eager"
+        fetchpriority="high"
       ></video>
     </template>
 
@@ -23,6 +25,8 @@
         muted
         preload="metadata"
         loop
+        loading="eager"
+        fetchpriority="high"
         playsinline
       ></video>
     </template>

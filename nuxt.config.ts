@@ -61,7 +61,7 @@ export default defineNuxtConfig({
     preference: "light",
   },
   delayHydration: {
-    mode: "mount",
+    mode: "init",
   },
   aos: {
     once: true,
