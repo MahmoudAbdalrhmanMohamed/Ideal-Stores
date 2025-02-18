@@ -132,7 +132,7 @@ if (!isMobile) {
 } else {
   onMounted(() => {
     test.value.play();
-    // console.log(test.value.play());
+    console.log("test");
   }),
     useHead({
       link: [
