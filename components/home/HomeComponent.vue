@@ -8,7 +8,7 @@
         muted
         loop
         playsinline
-        preload="auto"
+        preload="metadata"
         autoplay
       ></video>
     </template>
@@ -21,7 +21,7 @@
         class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
         autoplay
         muted
-        preload="auto"
+        preload="metadata"
         loop
         playsinline
       ></video>
@@ -127,6 +127,13 @@ if (!isMobile) {
 } else {
   useHead({
     link: [
+      {
+        rel: "preload",
+        fetchpriority: "high",
+        as: "video",
+        href: homeV2,
+        type: "video/webm",
+      },
       {
         rel: "preload",
         fetchpriority: "high",
