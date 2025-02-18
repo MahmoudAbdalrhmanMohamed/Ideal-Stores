@@ -1326,18 +1326,18 @@ useSeoMeta({
   description: t("seoMega.careers.description"), // Dynamically set based on language
   ogTitle: t("seoMega.careers.title"),
   ogDescription: t("seoMega.careers.description"),
-  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}/careers`,
-  ogImage: "https://medical-lake-pi.vercel.app/logo.webp",
+  ogUrl: `https://www.idealstores.com.sa/${locale.value}/careers`,
+  ogImage: "https://www.idealstores.com.sa/logo.webp",
   ogImageAlt: t("altText.logo"),
   ogSiteName: t("seoMega.careers.title"),
   ogType: "website",
   ogImageType: "image/webp",
-  ogImageUrl: "https://medical-lake-pi.vercel.app/logo.webp",
+  ogImageUrl: "https://www.idealstores.com.sa/logo.webp",
   ogLocale: locale.value,
   ogLocaleAlternate: locale.value === "en" ? "ar" : "en", // Alternate language
   twitterTitle: t("seoMega.careers.title"),
   twitterDescription: t("seoMega.careers.description"),
-  twitterImage: "https://medical-lake-pi.vercel.app/logo.webp",
+  twitterImage: "https://www.idealstores.com.sa/logo.webp",
   twitterCard: "summary",
   fbAppId: "123456789",
 });

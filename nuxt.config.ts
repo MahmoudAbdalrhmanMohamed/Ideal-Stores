@@ -29,7 +29,6 @@ export default defineNuxtConfig({
     "@nuxt/ui",
     "nuxt-aos",
     "@vueuse/nuxt",
-    "@nuxtjs/seo",
     "@nuxtjs/device",
   ],
 
@@ -71,15 +70,6 @@ export default defineNuxtConfig({
     public: {
       ConstUrl: process.env.NUXT_PUBLIC_CONSTURL,
     },
-  },
-  site: {
-    name: "Innovating Healthcare Solutions Ideal Stores",
-    description: "Innovating Healthcare Solutions Ideal Stores",
-    url: "https://www.idealstores.com.sa",
-    defaultLocale: "en",
-    indexable: true,
-    trailingSlash: true,
-    canonical: "https://www.idealstores.com.sa",
   },
   experimental: {
     inlineRouteRules: true,

@@ -29,18 +29,18 @@ useSeoMeta({
   description: t("seoMega.contact.description"), // Dynamically set based on language
   ogTitle: t("seoMega.contact.title"),
   ogDescription: t("seoMega.contact.description"),
-  ogUrl: `https://medical-lake-pi.vercel.app/${locale.value}/contact-us`,
-  ogImage: "https://medical-lake-pi.vercel.app/logo.webp",
+  ogUrl: `https://www.idealstores.com.sa/${locale.value}/contact-us`,
+  ogImage: "https://www.idealstores.com.sa/logo.webp",
   ogImageAlt: t("altText.logo"),
   ogSiteName: t("seoMega.contact.title"),
   ogType: "website",
   ogImageType: "image/webp",
-  ogImageUrl: "https://medical-lake-pi.vercel.app/logo.webp",
+  ogImageUrl: "https://www.idealstores.com.sa/logo.webp",
   ogLocale: locale.value,
   ogLocaleAlternate: locale.value === "en" ? "ar" : "en", // Alternate language
   twitterTitle: t("seoMega.contact.title"),
   twitterDescription: t("seoMega.contact.description"),
-  twitterImage: "https://medical-lake-pi.vercel.app/logo.webp",
+  twitterImage: "https://www.idealstores.com.sa/logo.webp",
   twitterCard: "summary",
   fbAppId: "123456789",
 });
