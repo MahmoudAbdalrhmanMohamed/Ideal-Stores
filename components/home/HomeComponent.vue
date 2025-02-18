@@ -156,6 +156,18 @@ const { data } = await useLazyFetch(`${url}/settings`, {
     return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
   },
 });
+
+const videoRef = ref(null);
+const videoLoaded = ref(false);
+const onVideoLoaded = () => {
+  if (isMobile) {
+    videoLoaded.value = true;
+    videoRef.value?.play().catch(() => {
+      // Fallback to poster image if video fails to play
+      videoLoaded.value = false;
+    });
+  }
+};
 </script>
 
 <style scoped>
