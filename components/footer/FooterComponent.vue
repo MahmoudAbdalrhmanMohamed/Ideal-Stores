@@ -35,7 +35,7 @@
           <div class="mt-4 md:mt-6 space-y-4">
             <NuxtLink
               external
-              aria-labe="link"
+              aria-label="link"
               :to="`tel:${data.data.phone_sa}`"
               class="flex items-center gap-1 text-seven7 transition-all duration-300 hover:text-zero3 font-[300] text-base"
             >
@@ -44,7 +44,7 @@
             </NuxtLink>
             <NuxtLink
               external
-              aria-labe="link"
+              aria-label="link"
               :to="`tel:${data.data.phone_eg}`"
               class="flex items-center gap-1 text-seven7 font-[300] transition-all duration-300 hover:text-zero3 text-base"
             >

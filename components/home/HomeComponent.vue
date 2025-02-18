@@ -13,7 +13,7 @@
         ref="videoRef"
         :src="homeV2"
         :poster="poster"
-        class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
+        class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-30"
         :class="{ 'opacity-0': !videoLoaded }"
         muted
         playsinline
@@ -133,18 +133,19 @@ if (!isMobile) {
       },
     ],
   });
+} else {
+  useHead({
+    link: [
+      {
+        rel: "preload",
+        fetchpriority: "high",
+        as: "image",
+        href: poster,
+        type: "image/webp",
+      },
+    ],
+  });
 }
-useHead({
-  link: [
-    {
-      rel: "preload",
-      fetchpriority: "high",
-      as: "image",
-      href: poster,
-      type: "image/webp",
-    },
-  ],
-});
 const localePath = useLocalePath();
 const { locale } = useI18n();
 const config = useRuntimeConfig();
