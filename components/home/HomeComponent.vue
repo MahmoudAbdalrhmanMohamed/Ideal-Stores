@@ -59,11 +59,9 @@
         {{ $t("innovatingHealthcare") }}
       </div>
       <h1
-        class="mt-2 mb-8 text-white font-[300] text-center md:text-start text-lg md:text-2xl"
+        class="mt-2 mb-8 max-w-[709px] mx-auto md:mx-0 text-white font-[300] text-center md:text-start text-lg md:text-2xl"
       >
-        {{ $t("Delivering high-quality pharmaceuticals, medical supplies, and")
-        }}<br class="hidden md:block" />
-        {{ $t("innovative healthcare solutions across the MENA region.") }}
+        {{ $t("Delivering") }}
       </h1>
 
       <div class="flex md:flex-row flex-col items-center gap-4">
