@@ -52,21 +52,17 @@ export default defineNuxtConfig({
   },
   routeRules: {
     "/": { prerender: true },
-    "/careers": { prerender: true },
-    "/about-us": { prerender: true },
-    "/contact-us": { prerender: true },
-    "/partners": { prerender: true },
   },
   nitro: {
     prerender: {
-      routes: ["/", "/partners", "/about-us", "/contact-us", "/careers"],
+      routes: ["/"],
     },
   },
   colorMode: {
     preference: "light",
   },
   delayHydration: {
-    mode: "mount",
+    mode: "init",
   },
   aos: {
     once: true,

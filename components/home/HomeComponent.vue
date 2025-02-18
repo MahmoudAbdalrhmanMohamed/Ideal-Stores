@@ -5,9 +5,7 @@
       class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
       autoplay
       muted
-      playsinline
       loop
-      preload="auto"
     ></video>
     <div
       class="test w-full h-full object-cover -z-10 absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2"
