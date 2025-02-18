@@ -33,6 +33,7 @@
 
           <NuxtLink
             :to="localePath('/about-us')"
+            aria-label="about-us"
             class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
             @click="toggleMenu"
           >

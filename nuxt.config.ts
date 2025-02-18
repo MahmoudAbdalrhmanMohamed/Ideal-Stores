@@ -72,4 +72,13 @@ export default defineNuxtConfig({
       ConstUrl: process.env.NUXT_PUBLIC_CONSTURL,
     },
   },
+  site: {
+    name: "Innovating Healthcare Solutions - Ideal Stores",
+    description: "This is a description of my awesome site.",
+    url: "https://www.idealstores.com.sa",
+    defaultLocale: "en",
+    indexable: true,
+    trailingSlash: true,
+    canonical: "https://www.idealstores.com.sa",
+  },
 });

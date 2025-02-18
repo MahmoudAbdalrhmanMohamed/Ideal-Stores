@@ -12,6 +12,7 @@
       </NuxtLink>
       <NuxtLink
         :to="localePath('/about-us')"
+        aria-label="about-us"
         class="linkClass font-medium text-base text-white"
       >
         {{ $t("footer.aboutUs") }}

@@ -92,6 +92,7 @@
           <div class="mt-4 md:mt-6 space-y-4">
             <NuxtLink
               :to="localePath('/about-us')"
+              aria-label="about-us"
               class="text-seven7 font-[300] transition-all duration-300 block hover:text-zero3 text-base"
             >
               {{ $t("footer.aboutUs") }}
@@ -240,7 +241,6 @@ const { data } = await useLazyFetch(`${url}/settings`, {
     return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
   },
 });
-
 </script>
 
 <style>
