@@ -8,7 +8,7 @@
       muted
       loading="lazy"
       loop
-      preload="auto"
+      preload="none"
     ></video>
     <div
       class="test w-full h-full object-cover -z-10 absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2"
@@ -91,13 +91,13 @@ const { isMobile } = useDevice();
 if (isMobile) {
   useHead({
     link: [
-      {
-        rel: "preload",
-        fetchpriority: "high",
-        as: "video",
-        href: homeV2,
-        type: "video/mp4",
-      },
+      // {
+      //   rel: "preload",
+      //   fetchpriority: "high",
+      //   as: "video",
+      //   href: homeV2,
+      //   type: "video/mp4",
+      // },
       {
         rel: "preload",
         fetchpriority: "high",
