@@ -6,10 +6,8 @@
       class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
       autoplay
       muted
-      :loading="$device.isMobile ? 'lazy' : 'eager'"
+      preload="auto"
       loop
-      :fetchpriority="$device.isMobile ? 'low' : 'high'"
-      :preload="$device.isMobile ? 'none' : 'auto'"
     ></video>
 
     <div
@@ -37,9 +35,7 @@
         muted
         playsinline
         loop
-        :loading="$device.isMobile ? 'lazy' : 'eager'"
-        :fetchpriority="$device.isMobile ? 'low' : 'high'"
-        :preload="$device.isMobile ? 'none' : 'auto'"
+        preload="auto"
       ></video>
     </NuxtLink>
     <div
@@ -98,9 +94,9 @@ if (isMobile) {
       {
         rel: "preload",
         fetchpriority: "high",
-        as: "image",
-        href: poster,
-        type: "image/webp",
+        as: "video",
+        href: homeV2,
+        type: "video/webm",
       },
     ],
   });
@@ -114,24 +110,27 @@ if (isMobile) {
         href: home,
         type: "video/webm",
       },
-      {
-        rel: "preload",
-        fetchpriority: "high",
-        as: "video",
-        href: whatsapp,
-        type: "video/webm",
-      },
-      {
-        rel: "preload",
-        fetchpriority: "high",
-        as: "image",
-        href: poster,
-        type: "image/webp",
-      },
     ],
   });
 }
-
+useHead({
+  link: [
+    {
+      rel: "preload",
+      fetchpriority: "high",
+      as: "video",
+      href: whatsapp,
+      type: "video/webm",
+    },
+    {
+      rel: "preload",
+      fetchpriority: "high",
+      as: "image",
+      href: poster,
+      type: "image/webp",
+    },
+  ],
+});
 const localePath = useLocalePath();
 const { locale } = useI18n();
 const config = useRuntimeConfig();
