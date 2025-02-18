@@ -2,10 +2,13 @@
   <section class="w-screen relative h-screen">
     <video
       :src="$device.isMobile ? homeV2 : home"
+      :poster="poster"
       class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
       autoplay
       muted
       loop
+      preload="auto"
+      fetchpriority="high"
     ></video>
     <div
       class="test w-full h-full object-cover -z-10 absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2"
@@ -31,7 +34,7 @@
         muted
         playsinline
         loop
-        preload="auto"
+        preload="none"
       ></video>
     </NuxtLink>
     <div
@@ -54,7 +57,7 @@
         {{ $t("innovatingHealthcare") }}
       </div>
       <h1
-        class="mt-2 mb-8 text-black font-[300] text-center md:text-start text-lg md:text-2xl"
+        class="mt-2 mb-8 text-white font-[300] text-center md:text-start text-lg md:text-2xl"
       >
         {{ $t("Delivering high-quality pharmaceuticals, medical supplies, and")
         }}<br class="hidden md:block" />
@@ -83,6 +86,8 @@
 import homeV2 from "@/assets/homeV2.mp4";
 import home from "@/assets/home.webm";
 import whatsapp from "@/assets/whatsapp.webm";
+import poster from "@/assets/poster.webp";
+
 const { isMobile } = useDevice();
 if (isMobile) {
   useHead({
@@ -97,9 +102,9 @@ if (isMobile) {
       {
         rel: "preload",
         fetchpriority: "high",
-        as: "video",
-        href: whatsapp,
-        type: "video/mp4",
+        as: "image",
+        href: poster,
+        type: "image/webp",
       },
     ],
   });
@@ -111,14 +116,7 @@ if (isMobile) {
         fetchpriority: "high",
         as: "video",
         href: home,
-        type: "video/mp4",
-      },
-      {
-        rel: "preload",
-        fetchpriority: "high",
-        as: "video",
-        href: whatsapp,
-        type: "video/mp4",
+        type: "video/webm",
       },
     ],
   });

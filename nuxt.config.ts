@@ -73,8 +73,8 @@ export default defineNuxtConfig({
     },
   },
   site: {
-    name: "Innovating Healthcare Solutions - Ideal Stores",
-    description: "This is a description of my awesome site.",
+    name: "Innovating Healthcare Solutions Ideal Stores",
+    description: "Innovating Healthcare Solutions Ideal Stores",
     url: "https://www.idealstores.com.sa",
     defaultLocale: "en",
     indexable: true,
