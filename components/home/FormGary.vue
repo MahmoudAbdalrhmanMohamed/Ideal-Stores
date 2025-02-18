@@ -46,6 +46,7 @@
               {{ $t("You can reach us anytime via") }}
             </p>
             <NuxtLink
+              v-if="data"
               external
               aria-label="link"
               :to="`mailto:${data.data.email}`"
@@ -76,7 +77,8 @@
             <p class="text-five5 text-base font-normal pt-2 pb-8">
               {{ $t("See you at our location!") }}
             </p>
-            <div class="underline text-three3 font-semibold">
+
+            <div v-if="data" class="underline text-three3 font-semibold">
               {{ data.data.address }}
             </div>
           </div>
@@ -104,6 +106,7 @@
               external
               aria-label="link"
               :to="`tel:${data.data.phone_sa}`"
+              v-if="data"
               class="underline text-three3 font-semibold flex items-end"
             >
               {{ data.data.phone_sa }}</NuxtLink
@@ -760,5 +763,4 @@ const { data } = await useLazyFetch(`${url}/settings`, {
     return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
   },
 });
-
 </script>

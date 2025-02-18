@@ -11,6 +11,7 @@
     </p>
 
     <div
+      v-if="dataVal"
       class="flex md:flex-row flex-col justify-center items-center flex-wrap gap-6 md:gap-8"
     >
       <div

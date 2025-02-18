@@ -35,7 +35,7 @@
       :spaceBetween="20"
       :modules="[Navigation, Autoplay]"
     >
-      <SwiperSlide v-for="(slide, index) in dataVal.data" :key="index">
+      <SwiperSlide v-for="(slide, index) in dataVal?.data || []" :key="index">
         <div
           data-aos="fade-up"
           :data-aos-duration="index * 100"

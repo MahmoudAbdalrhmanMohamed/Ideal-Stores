@@ -23,7 +23,7 @@
       <p class="font-medium text-base">{{ $t("scroll down") }}</p>
     </div>
     <NuxtLink
-      :to="data.data.whatsapp"
+      :to="data?.data?.whatsapp"
       external
       target="_blank"
       aria-label="link"
@@ -59,7 +59,7 @@
         {{ $t("innovatingHealthcare") }}
       </div>
       <h1
-        class="mt-2 mb-8 max-w-[709px] mx-auto md:mx-0 text-white font-[300] text-center md:text-start text-lg md:text-2xl"
+        class="mt-2 mb-8 max-w-[300px]  md:max-w-[709px] mx-auto md:mx-0 text-white font-[300] text-center md:text-start text-lg md:text-2xl"
       >
         {{ $t("Delivering") }}
       </h1>
