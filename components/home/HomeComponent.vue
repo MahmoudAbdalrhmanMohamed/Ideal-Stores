@@ -1,14 +1,40 @@
 <template>
   <section class="w-screen relative h-screen">
-    <video
-      :src="$device.isMobile ? homeV2 : home"
-      :poster="poster"
-      class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
-      autoplay
-      muted
-      preload="auto"
-      loop
-    ></video>
+    <template v-if="$device.isMobile">
+      <img
+        :src="poster"
+        class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
+        :class="{ hidden: videoLoaded }"
+        alt="Hero background"
+        loading="eager"
+      />
+
+      <video
+        ref="videoRef"
+        :src="homeV2"
+        :poster="poster"
+        class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
+        :class="{ 'opacity-0': !videoLoaded }"
+        muted
+        playsinline
+        preload="metadata"
+        @loadeddata="onVideoLoaded"
+      ></video>
+    </template>
+
+    <!-- Desktop remains unchanged for optimal performance -->
+    <template v-else>
+      <video
+        :src="home"
+        :poster="poster"
+        class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
+        autoplay
+        muted
+        preload="auto"
+        loop
+        playsinline
+      ></video>
+    </template>
 
     <div
       class="test w-full h-full object-cover -z-10 absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2"
@@ -88,19 +114,7 @@ import whatsapp from "@/assets/whatsapp.webm";
 import poster from "@/assets/poster.webp";
 
 const { isMobile } = useDevice();
-if (isMobile) {
-  useHead({
-    link: [
-      {
-        rel: "preload",
-        fetchpriority: "high",
-        as: "video",
-        href: homeV2,
-        type: "video/webm",
-      },
-    ],
-  });
-} else {
+if (!isMobile) {
   useHead({
     link: [
       {
@@ -110,18 +124,18 @@ if (isMobile) {
         href: home,
         type: "video/webm",
       },
+      {
+        rel: "preload",
+        fetchpriority: "high",
+        as: "video",
+        href: whatsapp,
+        type: "video/webm",
+      },
     ],
   });
 }
 useHead({
   link: [
-    {
-      rel: "preload",
-      fetchpriority: "high",
-      as: "video",
-      href: whatsapp,
-      type: "video/webm",
-    },
     {
       rel: "preload",
       fetchpriority: "high",
