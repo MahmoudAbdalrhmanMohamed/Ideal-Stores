@@ -2,6 +2,7 @@
   <section class="w-screen relative h-screen">
     <template v-if="$device.isMobile">
       <video
+        ref="test"
         :src="homeV2"
         :poster="poster"
         class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
@@ -9,7 +10,6 @@
         loop
         playsinline
         preload="metadata"
-        autoplay
         loading="eager"
         fetchpriority="high"
       ></video>
@@ -108,6 +108,7 @@ import home from "@/assets/home.webm";
 import whatsapp from "@/assets/whatsapp.webm";
 import poster from "@/assets/poster.webp";
 
+const test = ref(null);
 const { isMobile } = useDevice();
 if (!isMobile) {
   useHead({
@@ -129,24 +130,28 @@ if (!isMobile) {
     ],
   });
 } else {
-  useHead({
-    link: [
-      {
-        rel: "preload",
-        fetchpriority: "high",
-        as: "video",
-        href: homeV2,
-        type: "video/webm",
-      },
-      {
-        rel: "preload",
-        fetchpriority: "high",
-        as: "image",
-        href: poster,
-        type: "image/webp",
-      },
-    ],
-  });
+  onMounted(() => {
+    test.value.play();
+    // console.log(test.value.play());
+  }),
+    useHead({
+      link: [
+        {
+          rel: "preload",
+          fetchpriority: "high",
+          as: "video",
+          href: homeV2,
+          type: "video/webm",
+        },
+        {
+          rel: "preload",
+          fetchpriority: "high",
+          as: "image",
+          href: poster,
+          type: "image/webp",
+        },
+      ],
+    });
 }
 const localePath = useLocalePath();
 const { locale } = useI18n();
