@@ -1,24 +1,14 @@
 <template>
   <section class="w-screen relative h-screen">
     <template v-if="$device.isMobile">
-      <img
-        :src="poster"
-        class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
-        alt="Hero background"
-        loading="eager"
-        v-if="!videoLoaded"
-      />
-
       <video
-        v-else
-        ref="videoRef"
         :src="homeV2"
         :poster="poster"
         class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
         muted
         loop
         playsinline
-        preload="metadata"
+        preload="auto"
         autoplay
       ></video>
     </template>
@@ -156,21 +146,6 @@ const { data } = await useLazyFetch(`${url}/settings`, {
   getCachedData: (key) => {
     return nuxtApp.payload.data[key] || nuxtApp.static.data[key];
   },
-});
-
-const videoRef = ref(null);
-const videoLoaded = ref(false);
-
-onMounted(() => {
-  if (isMobile) {
-    console.log(videoRef.value);
-
-    videoLoaded.value = true;
-    videoRef.value?.play().catch(() => {
-      // Fallback to poster image if video fails to play
-      videoLoaded.value = false;
-    });
-  }
 });
 </script>
 
