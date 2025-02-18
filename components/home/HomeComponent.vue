@@ -37,7 +37,9 @@
         muted
         playsinline
         loop
-        preload="none"
+        :loading="$device.isMobile ? 'lazy' : 'eager'"
+        :fetchpriority="$device.isMobile ? 'low' : 'high'"
+        :preload="$device.isMobile ? 'none' : 'auto'"
       ></video>
     </NuxtLink>
     <div
@@ -93,13 +95,6 @@ const { isMobile } = useDevice();
 if (isMobile) {
   useHead({
     link: [
-      // {
-      //   rel: "preload",
-      //   fetchpriority: "high",
-      //   as: "video",
-      //   href: homeV2,
-      //   type: "video/mp4",
-      // },
       {
         rel: "preload",
         fetchpriority: "high",
@@ -118,6 +113,20 @@ if (isMobile) {
         as: "video",
         href: home,
         type: "video/webm",
+      },
+      {
+        rel: "preload",
+        fetchpriority: "high",
+        as: "video",
+        href: whatsapp,
+        type: "video/webm",
+      },
+      {
+        rel: "preload",
+        fetchpriority: "high",
+        as: "image",
+        href: poster,
+        type: "image/webp",
       },
     ],
   });
