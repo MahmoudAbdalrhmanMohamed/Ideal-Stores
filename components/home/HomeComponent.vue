@@ -1,7 +1,7 @@
 <template>
   <section class="w-screen relative h-screen">
     <video
-      :src="isMobile ? homeV2 : home"
+      :src="$device.isMobile ? homeV2 : home"
       class="w-full h-full absolute top-1/2 -translate-x-1/2 -translate-y-1/2 left-1/2 object-cover -z-20"
       autoplay
       muted
@@ -82,7 +82,7 @@
 </template>
 
 <script setup>
-import homeV2 from "@/assets/home.mp4";
+import homeV2 from "@/assets/homeV2.mp4";
 import home from "@/assets/home.webm";
 import whatsapp from "@/assets/whatsapp.webm";
 const { isMobile } = useDevice();
