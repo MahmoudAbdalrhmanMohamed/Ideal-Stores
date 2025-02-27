@@ -28,6 +28,12 @@ useHead({
   htmlAttrs: {
     lang: locale,
   },
+  meta: [
+    {
+      name: "google-site-verification",
+      content: "9H6Kj-xBCncY4t6h80O7AoLpo6uIw0FuN2zwoDnUFFw",
+    },
+  ],
 });
 </script>
 
