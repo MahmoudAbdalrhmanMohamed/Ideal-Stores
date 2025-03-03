@@ -11,9 +11,9 @@
           <p class="font-[400] text-white text-xl md:text-2xl tracking-[-1%]">
             {{ $t("pp3") }}
           </p>
-          <p class="font-[500] text-white text-3xl md:text-5xl tracking-[-1%]">
+          <h1 class="font-[500] text-white text-3xl md:text-5xl tracking-[-1%]">
             {{ $t("footer.aboutUs") }}
-          </p>
+          </h1>
         </div>
       </div>
     </div>
@@ -41,7 +41,7 @@
           class="rounded-r-[12px] absolute border-l-[10px] border-l-white -bottom-0 -right-0 border-t-[10px] border-t-white w-[200px] z-10 md:w-[302px] aspect-square"
         />
       </div>
-      <p
+      <h2
         data-aos="fade-up"
         data-aos-duration="300"
         data-aos-easing="ease-out-cubic"
@@ -49,23 +49,43 @@
         class="text-two9 font-medium text-xl pb-2 md:pb-4 pt-6 md:pt-8 md:text-3xl"
       >
         {{ $t("Healthcare Innovation Leader") }}
-      </p>
-      <p
-        data-aos="fade-down"
-        data-aos-duration="300"
-        data-aos-easing="ease-out-cubic"
-        data-aos-delay="100"
-        class="max-w-[1280px] text-two9 font-[300] text-lg md:text-2xl"
-      >
-        {{ $t("desthre") }}
-      </p>
+      </h2>
+      <div class="space-y-4">
+        <p
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="text-two9 font-[300] text-lg md:text-2xl"
+        >
+          {{ $t("desthre") }}
+        </p>
+        <p
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="text-two9 font-[300] text-lg md:text-2xl"
+        >
+          {{ $t("desthre2") }}
+        </p>
+        <p
+          data-aos="fade-down"
+          data-aos-duration="300"
+          data-aos-easing="ease-out-cubic"
+          data-aos-delay="100"
+          class="text-two9 font-[300] text-lg md:text-2xl"
+        >
+          {{ $t("desthre3") }}
+        </p>
+      </div>
     </LazyPublicGarySetion>
     <LazyPublicWhiteSetion>
       <div
         class="flex justify-center lg:flex-row flex-col lg:justify-between items-center gap-8"
       >
         <div class="max-w-[800px] order-2 lg:order-1">
-          <p
+          <h2
             data-aos="fade-up"
             data-aos-duration="300"
             data-aos-easing="ease-out-cubic"
@@ -73,7 +93,7 @@
             class="text-zero3 capitalize font-semibold text-xl md:text-3xl"
           >
             Dr. Maher Saleh
-          </p>
+          </h2>
           <p
             data-aos="fade-up"
             data-aos-duration="300"
@@ -83,24 +103,36 @@
           >
             {{ $t("Founder & CEO") }}
           </p>
-          <p
-            data-aos="fade-down"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="100"
-            class="text-gray-400 font-[300] text-base md:text-xl"
-          >
-            {{ $t("ceoTitle") }}
-          </p>
-          <p
-            data-aos="fade-down"
-            data-aos-duration="300"
-            data-aos-easing="ease-out-cubic"
-            data-aos-delay="100"
-            class="text-two9 font-[300] text-base pt-4 md:text-xl"
-          >
-            {{ $t("desthre") }}
-          </p>
+
+          <div class="space-y-2">
+            <p
+              data-aos="fade-down"
+              data-aos-duration="300"
+              data-aos-easing="ease-out-cubic"
+              data-aos-delay="100"
+              class="text-two9 font-[300] text-base pt-4 md:text-xl"
+            >
+              {{ $t("desthre4") }}
+            </p>
+            <p
+              data-aos="fade-down"
+              data-aos-duration="300"
+              data-aos-easing="ease-out-cubic"
+              data-aos-delay="100"
+              class="text-two9 font-[300] text-base pt-4 md:text-xl"
+            >
+              {{ $t("desthre5") }}
+            </p>
+            <p
+              data-aos="fade-down"
+              data-aos-duration="300"
+              data-aos-easing="ease-out-cubic"
+              data-aos-delay="100"
+              class="text-two9 font-[300] text-base pt-4 md:text-xl"
+            >
+              {{ $t("desthre6") }}
+            </p>
+          </div>
         </div>
         <v-lazy-image
           :src="seo"
@@ -109,7 +141,7 @@
       </div>
     </LazyPublicWhiteSetion>
     <LazyPublicGarySetion>
-      <p
+      <h2
         data-aos="fade-left"
         data-aos-duration="300"
         data-aos-easing="ease-out-cubic"
@@ -117,7 +149,7 @@
         class="text-center font-semibold text-2xl text-zero3 capitalize"
       >
         {{ $t("Our Team") }}
-      </p>
+      </h2>
       <p
         data-aos="fade-down"
         data-aos-duration="300"
