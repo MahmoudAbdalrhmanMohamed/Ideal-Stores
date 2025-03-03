@@ -75,6 +75,13 @@
           >
             {{ $t("herocontactUs") }}
           </NuxtLink>
+          <!-- <NuxtLink
+            :to="localePath('/blogs')"
+            class="py-2 px-4 text-white hover:text-zero3 transition-all duration-300"
+            @click="toggleMenu"
+          >
+            {{ $t("blogs") }}
+          </NuxtLink> -->
 
           <!-- Locale Switch -->
           <NuxtLink

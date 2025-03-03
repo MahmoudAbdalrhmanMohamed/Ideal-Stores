@@ -47,6 +47,12 @@
       >
         {{ $t("invest with us") }}
       </NuxtLink>
+      <!-- <NuxtLink
+        :to="localePath('/blogs')"
+        class="linkClass font-medium text-base text-white"
+      >
+        {{ $t("blogs") }}
+      </NuxtLink> -->
     </div>
   </div>
 </template>
