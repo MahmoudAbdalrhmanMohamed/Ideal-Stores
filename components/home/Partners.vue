@@ -1,8 +1,8 @@
 <template>
   <div>
-    <p class="text-center text-three3 font-semibold text-lg md:text-2xl">
+    <h2 class="text-center text-three3 font-semibold text-lg md:text-2xl">
       {{ $t("Our Partners") }}
-    </p>
+    </h2>
     <div
       v-if="data"
       class="grid grid-cols-1 NotTooSmall:grid-cols-2 place-items-center sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-8 px-6 lg:px-16 xl:px-24 my-8"

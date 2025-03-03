@@ -38,7 +38,7 @@
         >
           {{ $t("footer.aboutUs") }}
         </p>
-        <p
+        <h2
           data-aos="fade-left"
           data-aos-duration="300"
           data-aos-easing="ease-out-cubic"
@@ -46,8 +46,8 @@
           class="text-xl font-medium text-two9 md:text-3xl"
         >
           {{ $t("Healthcare Innovation Leader") }}
-        </p>
-        <div class="max-w-[650px] max-h-[315px] truncate text-wrap">
+        </h2>
+        <div class="max-w-[650px]">
           <p
             data-aos="fade-right"
             data-aos-duration="300"

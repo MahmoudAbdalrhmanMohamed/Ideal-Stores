@@ -8,7 +8,7 @@
     </NuxtLayout>
     <LazyUNotifications
       class="text-gray-50"
-      :class="'top-0 right-0'"
+      :class="'top-6 md:top-0 right-0'"
       :timeout="0"
       color="#111827"
     >

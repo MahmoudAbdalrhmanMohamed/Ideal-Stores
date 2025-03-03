@@ -1,6 +1,6 @@
 <template>
   <LazyPublicWhiteSetion>
-    <p
+    <h2
       data-aos="fade-up"
       data-aos-duration="300"
       data-aos-easing="ease-out-cubic"
@@ -8,7 +8,7 @@
       class="text-one0 text-xl font-semibold tracking-[-2%] text-center md:text-3xl"
     >
       {{ $t("Get in touch") }}
-    </p>
+    </h2>
     <p
       data-aos="fade-down"
       data-aos-duration="300"
@@ -39,9 +39,9 @@
             />
           </div>
           <div class="pt-8 md:pt-16">
-            <p class="text-zero03 capitalize font-semibold text-xl">
+            <h3 class="text-zero03 capitalize font-semibold text-xl">
               {{ $t("footer.contactUs") }}
-            </p>
+            </h3>
             <p class="text-five5 text-base font-normal pt-2 pb-8">
               {{ $t("You can reach us anytime via") }}
             </p>
@@ -71,9 +71,9 @@
             />
           </div>
           <div class="mt-8 md:mt-16 h-full">
-            <p class="text-zero03 capitalize font-semibold text-xl">
+            <h3 class="text-zero03 capitalize font-semibold text-xl">
               {{ $t("Visit us") }}
-            </p>
+            </h3>
             <p class="text-five5 text-base font-normal pt-2 pb-8">
               {{ $t("See you at our location!") }}
             </p>
@@ -95,9 +95,9 @@
             <Icon size="2rem" name="material-symbols:call" />
           </div>
           <div class="mt-8 md:mt-16">
-            <p class="text-zero03 capitalize font-semibold text-xl">
+            <h3 class="text-zero03 capitalize font-semibold text-xl">
               {{ $t("Call us") }}
-            </p>
+            </h3>
             <p class="text-five5 text-base font-normal pt-2 pb-8">
               {{ $t("Sun-Thr from 9am to 5pm For Customer Support.") }}
             </p>

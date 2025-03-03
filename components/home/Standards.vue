@@ -1,6 +1,6 @@
 <template>
   <LazyPublicWhiteSetion>
-    <p
+    <h2
       data-aos="zoom-in"
       data-aos-duration="300"
       data-aos-easing="ease-out-cubic"
@@ -8,7 +8,7 @@
       class="text-center font-semibold text-2xl text-zero3 capitalize"
     >
       {{ $t("Our Standards") }}
-    </p>
+    </h2>
     <p
       data-aos="fade-down"
       data-aos-duration="300"
@@ -45,12 +45,12 @@
             name="solar:info-circle-outline"
           />
         </div>
-        <p class="text-one0 text-lg font-medium text-center capitalize py-4">
+        <h2 class="text-one0 text-lg font-medium text-center capitalize py-4">
           {{ $t("Regulatory Compliance") }}
-        </p>
-        <p class="text-six6 text-center font-[400] text-base -tracking-[-2%]">
+        </h2>
+        <h3 class="text-six6 text-center font-[400] text-base -tracking-[-2%]">
           {{ $t("offerdes5") }}
-        </p>
+        </h3>
       </div>
 
       <div
@@ -65,12 +65,12 @@
         >
           <Icon size="2rem" class="text-three3" name="iconoir:flash" />
         </div>
-        <p class="text-one0 text-lg font-medium text-center capitalize py-4">
+        <h2 class="text-one0 text-lg font-medium text-center capitalize py-4">
           {{ $t("Operational Excellence") }}
-        </p>
-        <p class="text-six6 text-center font-[400] text-base -tracking-[-2%]">
+        </h2>
+        <h3 class="text-six6 text-center font-[400] text-base -tracking-[-2%]">
           {{ $t("offerdes6") }}
-        </p>
+        </h3>
       </div>
       <div
         data-aos="fade-left"
@@ -84,12 +84,12 @@
         >
           <Icon size="2rem" class="text-three3" name="ic:sharp-tag-faces" />
         </div>
-        <p class="text-one0 text-lg font-medium text-center capitalize py-4">
+        <h2 class="text-one0 text-lg font-medium text-center capitalize py-4">
           {{ $t("Customer-Centric Processes") }}
-        </p>
-        <p class="text-six6 text-center font-[400] text-base -tracking-[-2%]">
+        </h2>
+        <h3 class="text-six6 text-center font-[400] text-base -tracking-[-2%]">
           {{ $t("offerdes7") }}
-        </p>
+        </h3>
       </div>
       <div
         data-aos="fade-right"
@@ -103,12 +103,12 @@
         >
           <v-lazy-image :src="command" alt="img" />
         </div>
-        <p class="text-one0 text-lg font-medium text-center capitalize py-4">
+        <h2 class="text-one0 text-lg font-medium text-center capitalize py-4">
           {{ $t("Technological Integrations") }}
-        </p>
-        <p class="text-six6 text-center font-[400] text-base -tracking-[-2%]">
+        </h2>
+        <h3 class="text-six6 text-center font-[400] text-base -tracking-[-2%]">
           {{ $t("offerdes8") }}
-        </p>
+        </h3>
       </div>
       <div
         data-aos="fade-down"
@@ -126,12 +126,12 @@
             name="lucide-lab:flower-lotus"
           />
         </div>
-        <p class="text-one0 text-lg font-medium text-center capitalize py-4">
+        <h2 class="text-one0 text-lg font-medium text-center capitalize py-4">
           {{ $t("Sustainability Commitment") }}
-        </p>
-        <p class="text-six6 text-center font-[400] text-base -tracking-[-2%]">
+        </h2>
+        <h3 class="text-six6 text-center font-[400] text-base -tracking-[-2%]">
           {{ $t("offerdes9") }}
-        </p>
+        </h3>
       </div>
     </div>
   </LazyPublicWhiteSetion>

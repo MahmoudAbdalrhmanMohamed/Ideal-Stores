@@ -1,6 +1,6 @@
 <template>
   <LazyPublicGarySetion>
-    <p
+    <h2
       data-aos="fade-down"
       data-aos-duration="300"
       data-aos-easing="ease-out-cubic"
@@ -8,7 +8,7 @@
       class="text-center font-semibold text-2xl text-zero3 capitalize"
     >
       {{ $t("gallery") }}
-    </p>
+    </h2>
     <p
       data-aos="fade-left"
       data-aos-duration="300"

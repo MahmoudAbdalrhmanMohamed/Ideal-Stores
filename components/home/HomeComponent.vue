@@ -62,27 +62,28 @@
     <div
       class="containerClass flex flex-col items-center md:items-start justify-center md:justify-end md:pb-12 w-full h-full"
     >
-      <div
-        class="bg-black/50 text-white leading-4 md:leading-[34px] md:text-[28px] text-lg w-fit h-fit p-4"
-        :class="
-          locale === 'en'
-            ? 'border-l-[5px] border-l-zero1'
-            : 'border-l-[5px] border-l-zero1'
-        "
-      >
-        {{ $t("idealStores") }}
-      </div>
-
-      <div
-        class="text-white py-4 font-medium text-2xl text-center md:text-start md:text-[56px] md:leading-[68px]"
-      >
-        {{ $t("innovatingHealthcare") }}
-      </div>
-      <h1
+      <h1>
+        <div
+          class="bg-black/50 text-white leading-4 md:leading-[34px] md:text-[28px] text-lg w-fit h-fit p-4"
+          :class="
+            locale === 'en'
+              ? 'border-l-[5px] border-l-zero1'
+              : 'border-l-[5px] border-l-zero1'
+          "
+        >
+          {{ $t("idealStores") }}
+        </div>
+        <div
+          class="text-white py-4 font-medium text-2xl text-center md:text-start md:text-[56px] md:leading-[68px]"
+        >
+          {{ $t("innovatingHealthcare") }}
+        </div>
+      </h1>
+      <p
         class="mt-2 mb-8 max-w-[300px] md:max-w-[709px] mx-auto md:mx-0 text-white font-[300] text-center md:text-start text-lg md:text-2xl"
       >
         {{ $t("Delivering") }}
-      </h1>
+      </p>
 
       <div class="flex md:flex-row flex-col items-center gap-4">
         <NuxtLink

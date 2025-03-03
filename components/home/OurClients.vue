@@ -1,10 +1,10 @@
 <template>
   <LazyPublicGarySetion>
-    <p
+    <h2
       class="text-center alx mb-4 md:mb-8 text-zero3 font-[400] text-xl md:text-2xl capitalize"
     >
       {{ $t("Our Clients") }}
-    </p>
+    </h2>
 
     <Swiper
       :loop="true"

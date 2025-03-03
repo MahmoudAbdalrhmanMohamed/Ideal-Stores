@@ -21,9 +21,9 @@
               class="flex items-center gap-4 pt-8"
             >
               <v-lazy-image :src="vision" alt="img" />
-              <p class="font-medium text-two9 text-2xl md:text-3xl">
+              <h2 class="font-medium text-two9 text-2xl md:text-3xl">
                 {{ $t("Our Vision") }}
-              </p>
+              </h2>
             </div>
             <p
               data-aos="fade-left"
@@ -44,9 +44,9 @@
               class="flex items-center gap-4 pt-8"
             >
               <v-lazy-image :src="mission" alt="img" />
-              <p class="font-medium text-two9 text-2xl md:text-3xl">
+              <h2 class="font-medium text-two9 text-2xl md:text-3xl">
                 {{ $t("Our Mission") }}
-              </p>
+              </h2>
             </div>
             <p
               data-aos="fade-up"
