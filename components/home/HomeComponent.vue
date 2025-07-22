@@ -120,6 +120,7 @@ if (!isMobile) {
         as: "video",
         href: home,
         type: "video/webm",
+        tagPriority: "critical",
       },
       {
         rel: "preload",
@@ -127,6 +128,7 @@ if (!isMobile) {
         as: "video",
         href: whatsapp,
         type: "video/webm",
+        tagPriority: "critical",
       },
     ],
   });
@@ -143,6 +145,7 @@ if (!isMobile) {
           as: "video",
           href: homeV2,
           type: "video/webm",
+          tagPriority: "critical",
         },
         {
           rel: "preload",
@@ -150,6 +153,7 @@ if (!isMobile) {
           as: "image",
           href: poster,
           type: "image/webp",
+          tagPriority: "critical",
         },
       ],
     });
