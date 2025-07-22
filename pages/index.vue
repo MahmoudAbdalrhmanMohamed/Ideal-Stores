@@ -1,6 +1,6 @@
 <template>
   <div>
-    <HomeComponent />
+    <LazyHomeComponent />
     <LazyHomeAboutUs />
     <LazyHomeSquares />
     <LazyHomeOffer />
